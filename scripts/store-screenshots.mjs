@@ -2,7 +2,7 @@
 // Needs: local stack running (backend + a production build of beauty-flow served at BASE_URL),
 // the demo salon seeded, and Playwright with its Chromium installed (not a repo dependency).
 // Usage:
-//   DEMO_PASSWORD='…' [DEMO_EMAIL=demo@saloneo.app] [BASE_URL=http://localhost:3000] [SALON_SLUG=studio-lumiere-demo] \
+//   DEMO_PASSWORD='…' [DEMO_EMAIL=demo@saloneo.app] [BASE_URL=http://localhost:3000] [SALON_SLUG=studio-lumiere] \
 //   [DEVICES=iphone-6.9,ipad-13] [LANGS=fr,ar] [PLAYWRIGHT=/path/to/node_modules/playwright] \
 //   node scripts/store-screenshots.mjs
 // Output: docs/store/screenshots/<device>/<lang>/NN-name.png (gitignored).
@@ -19,7 +19,7 @@ const OUT = join(ROOT, 'docs/store/screenshots');
 const BASE = (process.env.BASE_URL || 'http://localhost:3000').replace(/\/$/, '');
 const EMAIL = process.env.DEMO_EMAIL || 'demo@saloneo.app';
 const PASSWORD = process.env.DEMO_PASSWORD;
-const SLUG = process.env.SALON_SLUG || 'studio-lumiere-demo';
+const SLUG = process.env.SALON_SLUG || 'studio-lumiere';
 if (!PASSWORD) { console.error('DEMO_PASSWORD is required'); process.exit(1); }
 
 // CSS viewport × scale = the exact pixel size each store asks for

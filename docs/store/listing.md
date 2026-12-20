@@ -466,7 +466,7 @@ What to try:
 1. Sign in. The Dashboard shows revenue and upcoming appointments.
 2. Appointments: browse the calendar, open an appointment, change its status, or create a new one.
 3. Clients, Services, Team: view and edit the sample data.
-4. Online booking as a client: open https://www.saloneo.app/salon/studio-lumiere-demo in any browser, pick a service, a professional and a free slot, enter a name and phone number, confirm. The appointment appears in the app under Appointments. No payment is asked.
+4. Online booking as a client: open https://www.saloneo.app/salon/studio-lumiere in any browser, pick a service, a professional and a free slot, enter a name and phone number, confirm. The appointment appears in the app under Appointments. No payment is asked.
 5. Notifications: allow them when asked; cancelling that booking from its confirmation link sends a notification to the app.
 6. Account deletion: My profile > Delete my account (password confirmation). The account is closed at once and erased after 30 days. Please do this last: it closes the demo account.
 
