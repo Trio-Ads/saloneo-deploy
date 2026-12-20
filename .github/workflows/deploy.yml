@@ -24,4 +24,4 @@ jobs:
           ssh-keyscan -H ${{ secrets.VPS_HOST }} >> ~/.ssh/known_hosts 2>/dev/null
 
       - name: Deploy (build on VPS, health check, auto-rollback)
-        run: ssh -i ~/.ssh/deploy_key root@${{ secrets.VPS_HOST }} 'bash -s' < scripts/vps-deploy.sh
+        run: ssh -i ~/.ssh/deploy_key saloneo@${{ secrets.VPS_HOST }} 'bash -s' < scripts/vps-deploy.sh
