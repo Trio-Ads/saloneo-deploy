@@ -22,3 +22,6 @@ clear-*.html
 .env
 beauty-flow-backend/.env
 beauty-flow-backend/.env.email
+
+# store screenshots (scripts/store-screenshots.mjs), too heavy for git
+docs/store/screenshots/

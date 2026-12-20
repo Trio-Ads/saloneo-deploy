@@ -22,7 +22,7 @@ const { Review } = m('Review');
 
 const { MONGODB_URI, DEMO_PASSWORD } = process.env;
 const DEMO_EMAIL = (process.env.DEMO_EMAIL || 'demo@saloneo.app').toLowerCase();
-const SALON = 'Studio Lumière (démo)';
+const SALON = 'Studio Lumière';
 if (!MONGODB_URI) { console.error('MONGODB_URI is required'); process.exit(1); }
 if (!DEMO_PASSWORD || DEMO_PASSWORD.length < 8) { console.error('DEMO_PASSWORD (8+ chars) is required'); process.exit(1); }
 

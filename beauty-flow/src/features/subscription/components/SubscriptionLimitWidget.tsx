@@ -4,6 +4,7 @@ import { useTranslation } from 'react-i18next';
 import { ExclamationTriangleIcon } from '@heroicons/react/24/outline';
 import clsx from 'clsx';
 import { hidePlanSales } from '../../../native';
+import { PLAN_KEY } from './PlanCardWithDuration';
 import { LimitCheck } from '../hooks/useSubscriptionLimits';
 
 interface SubscriptionLimitWidgetProps {
@@ -32,7 +33,8 @@ export const SubscriptionLimitWidget: React.FC<SubscriptionLimitWidgetProps> = (
   const percentage = isUnlimited || !limit ? 0 : (current / limit) * 100;
   const isAtLimit = !isUnlimited && (percentage >= 100 || !limitCheck.canAdd);
   const isNearLimit = !isUnlimited && percentage >= 80;
-  const vars = { plan: planName, current, limit, resource: resourceType };
+  const planKey = (PLAN_KEY as Record<string, string>)[planName];
+  const vars = { plan: planKey ? t(`plans.${planKey}.name`) : planName, current, limit, resource: resourceType };
 
   if (!isNearLimit) {
     return (

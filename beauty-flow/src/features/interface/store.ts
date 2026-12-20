@@ -263,7 +263,7 @@ export const useInterfaceStore = create<InterfaceStore>()(
           }
 
           // Charger les paramètres des services
-          const servicesResponse = await api.get('/services');
+          const servicesResponse = await api.get('/services', { params: { limit: 1000 } });
           const services = servicesResponse.data;
 
           if (services && Array.isArray(services)) {

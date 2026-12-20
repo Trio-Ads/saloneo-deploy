@@ -155,8 +155,11 @@ export const teamAccessAPI = {
   updateHr: (memberId: string, data: any) => api.put(`/team/${memberId}/hr`, data),
 };
 
+// shortcut: these lists have no paging UI and the server defaults to 10 rows, so ask for all of them; add real paging when a salon nears this many clients
+const ALL_ROWS = 1000;
+
 export const clientsAPI = {
-  getAll: (params?: any) => api.get('/clients', { params }),
+  getAll: (params?: any) => api.get('/clients', { params: { limit: ALL_ROWS, ...params } }),
   getById: (id: string) => api.get(`/clients/${id}`),
   create: (data: any) => api.post('/clients', data),
   update: (id: string, data: any) => api.put(`/clients/${id}`, data),
@@ -165,7 +168,7 @@ export const clientsAPI = {
 };
 
 export const servicesAPI = {
-  getAll: (params?: any) => api.get('/services', { params }),
+  getAll: (params?: any) => api.get('/services', { params: { limit: ALL_ROWS, ...params } }),
   getById: (id: string) => api.get(`/services/${id}`),
   create: (data: any) => api.post('/services', data),
   update: (id: string, data: any) => api.put(`/services/${id}`, data),
@@ -195,7 +198,7 @@ export const appointmentsAPI = {
 };
 
 export const teamAPI = {
-  getAll: (params?: any) => api.get('/team', { params }),
+  getAll: (params?: any) => api.get('/team', { params: { limit: ALL_ROWS, ...params } }),
   getById: (id: string) => api.get(`/team/${id}`),
   create: (data: any) => api.post('/team', data),
   update: (id: string, data: any) => api.put(`/team/${id}`, data),
