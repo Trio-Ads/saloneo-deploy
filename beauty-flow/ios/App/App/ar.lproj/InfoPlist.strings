@@ -1,0 +1,3 @@
+"NSCameraUsageDescription" = "يستخدم Saloneo الكاميرا لالتقاط صور لصالونك وخدماتك وملفك الشخصي.";
+"NSPhotoLibraryUsageDescription" = "يصل Saloneo إلى صورك لإضافة صور لصالونك وخدماتك وملفك الشخصي.";
+"NSPhotoLibraryAddUsageDescription" = "يحفظ Saloneo الصور في مكتبة صورك عندما تطلب ذلك.";

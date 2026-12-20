@@ -199,7 +199,8 @@
       "contact": "İletişim",
       "register": "Hesap oluştur",
       "faq": "Sık sorulan sorular",
-      "rights": "Tüm hakları saklıdır."
+      "rights": "Tüm hakları saklıdır.",
+      "privacy": "Gizlilik"
     }
   },
   "directory": {
@@ -284,6 +285,153 @@
       "salonTitleShort": "{{name}} | Çevrimiçi randevu",
       "salonDescription": "{{name}}, {{city}} için çevrimiçi randevu alın: hizmetler, fiyatlar ve uygun saatler.",
       "salonDescriptionShort": "{{name}} için çevrimiçi randevu alın: hizmetler, fiyatlar ve uygun saatler."
+    }
+  },
+  "privacy": {
+    "back": "Geri",
+    "contact": "Bize yazın",
+    "policies": {
+      "dz": {
+        "title": "Gizlilik politikası",
+        "updated": "Son güncelleme: 20 Aralık 2026",
+        "intro": "Bu sayfa, Saloneo'nun hangi kişisel verileri, neden ve hangi hukuki dayanakla işlediğini ve haklarınızı nasıl kullanabileceğinizi açıklar. saloneo.app sitesi ile iOS ve Android için Saloneo uygulamalarına uygulanır ve kişisel verilerin işlenmesinde gerçek kişilerin korunmasına ilişkin 10 Haziran 2018 tarihli ve 18-07 sayılı Cezayir Kanunu'na uygun olarak hazırlanmıştır.",
+        "sections": [
+          {
+            "title": "Veri sorumlusu",
+            "body": [
+              "Veri sorumlusu: {{name}}. Verilerinizle ilgili her türlü soru için iletişim: {{email}}.",
+              "Sicil kaydı: {{registration}}.",
+              "Merkez adresi: {{address}}.",
+              "Bir salonun müşterilerine ait veriler (ad, telefon, randevular) o salon adına işlenir: bu veriler için veri sorumlusu salondur; Saloneo ise yalnızca salonun talimatları doğrultusunda hareket eden veri işleyendir."
+            ]
+          },
+          {
+            "title": "Hukuki çerçeve",
+            "body": [
+              "Veri işleme faaliyetlerimiz 10 Haziran 2018 tarihli ve 18-07 sayılı Kanun'a ve Kişisel Verilerin Korunması Ulusal Otoritesi'nin (ANPDP) denetimine tabidir.",
+              "ANPDP'ye yaptığımız bildirimin veya ANPDP'den aldığımız iznin referansı: {{anpdp}}."
+            ]
+          },
+          {
+            "title": "Topladığımız veriler",
+            "list": [
+              "Hesabınız: ad, e-posta adresi, telefon numarası ve şifre (şifrelenmiş olarak saklanır, asla açık metin olarak değil).",
+              "Salonunuz: ad, adres, çalışma saatleri, hizmetler, fiyatlar, ekip ve randevu sayfanızın ayarları.",
+              "Randevular: tarih, hizmet, ekip üyesi, durum ve notlar.",
+              "Salonun müşterileri: salonun girdiği ya da müşterinin randevu alırken verdiği ad, telefon ve e-posta.",
+              "Yüklediğiniz fotoğraflar (logo, galeri, hizmetler, ürünler).",
+              "Bildirimleri etkinleştirirseniz cihazınızın bildirim belirteci (token)."
+            ]
+          },
+          {
+            "title": "Verileri neden kullanıyoruz",
+            "list": [
+              "Hesabınızı ve salonunuzun hesabını oluşturmak ve yönetmek.",
+              "Takvimi yönetmek, müşterilerin online randevu almasını sağlamak ve randevuları takip etmek.",
+              "Hizmetle ilgili onayları, hatırlatmaları ve bildirimleri göndermek.",
+              "Ödemeleri (abonelikler, kaporalar, siparişler) işlemek ve muhasebeyi tutmak.",
+              "Hesapları güvence altına almak, kötüye kullanımı önlemek ve taleplerinize yanıt vermek."
+            ]
+          },
+          {
+            "title": "Hangi hukuki dayanakla",
+            "list": [
+              "Hesap oluştururken, randevu alırken veya bildirimleri etkinleştirirken verdiğiniz açık rıza. Rızanızı istediğiniz zaman geri çekebilirsiniz.",
+              "Talep ettiğiniz hizmetin yerine getirilmesi (salon yönetimi, randevu alma).",
+              "Yasal yükümlülüklerimize, özellikle ödeme kayıtlarının saklanmasına uymak."
+            ]
+          },
+          {
+            "title": "Yapmadıklarımız",
+            "list": [
+              "Saloneo'da reklam yok.",
+              "Reklam amaçlı izleme yok; diğer sitelerdeki veya uygulamalardaki etkinliğiniz takip edilmez.",
+              "Verilerinizi kimseye satmayız veya kiralamayız.",
+              "Önceden onayınız olmadan ticari tanıtım yapılmaz."
+            ]
+          },
+          {
+            "title": "Verilerinizi kimler alır",
+            "list": [
+              "Bir müşterinin randevu aldığı salon, o randevuya ait veriler için.",
+              "SATIM, kartla yapılan ödemeler için.",
+              "Apple ve Google, bildirimleri telefonunuza iletmek için.",
+              "Yalnızca talimatlarımız doğrultusunda hareket eden barındırma (Hostinger) ve e-posta gönderimi alanındaki teknik hizmet sağlayıcılarımız.",
+              "Yetkili makamlar, yalnızca kanunen zorunlu olduğumuzda."
+            ]
+          },
+          {
+            "title": "Verilerin Cezayir dışına aktarılması",
+            "body": [
+              "Saloneo'nun sunucuları Fransa'da Hostinger tarafından barındırılmaktadır. Burada açıklanan tüm veriler, fotoğraflar dahil, orada saklanır: yani Cezayir dışına aktarılır. Fransa, Avrupa Birliği Genel Veri Koruma Tüzüğü'nü (GDPR) uygular. Bu aktarım, 18-07 sayılı Kanun'un öngördüğü çerçevede gerçekleştirilir."
+            ]
+          },
+          {
+            "title": "Ödemeler",
+            "body": [
+              "Kartla yapılan ödemeler SATIM tarafından, kendi ödeme sayfasında işlenir. Saloneo kart numaranızı hiçbir zaman görmez ve kaydetmez: yalnızca ödemenin sonucunu alırız."
+            ]
+          },
+          {
+            "title": "Bildirimler",
+            "body": [
+              "Bildirimler isteğe bağlıdır. Bunları istediğiniz zaman uygulamadan veya telefonunuzun ayarlarından kapatabilirsiniz; bu durumda ilgili belirteç artık kullanılmaz."
+            ]
+          },
+          {
+            "title": "Verileri ne kadar süre saklıyoruz",
+            "list": [
+              "Hesap ve salon verileri: hesap açık olduğu sürece.",
+              "Hesap silindikten sonra: hesap hemen kapatılır ve verileri 30 gün sonunda kalıcı olarak silinir.",
+              "Ödeme kayıtları: kanunun öngördüğü süre boyunca, isim ve iletişim bilgisi olmadan."
+            ]
+          },
+          {
+            "title": "Haklarınız",
+            "body": [
+              "18-07 sayılı Kanun size şu hakları tanır:"
+            ],
+            "list": [
+              "Bilgi alma: verilerinizi kimin, neden işlediğini ve kimlerle paylaşıldığını öğrenme (bu sayfanın amacı budur).",
+              "Erişim: verilerinizin işlenip işlenmediğine dair teyit alma ve bir kopyasını edinme.",
+              "Düzeltme: yanlış veya eksik verilerin düzeltilmesini isteme.",
+              "Silme: özellikle işlenmeleri artık gerekli olmadığında verilerinizin silinmesini isteme.",
+              "İtiraz: meşru bir gerekçeyle verilerinizin işlenmesine itiraz etme ve her türlü ticari tanıtımı reddetme."
+            ]
+          },
+          {
+            "title": "Haklarınızı nasıl kullanırsınız",
+            "body": [
+              "Hesabınızı uygulamadan kendiniz silebilir (Profil, ardından Hesabımı sil) ve verilerinizin çoğunu profilinizden düzeltebilirsiniz.",
+              "Diğer tüm talepler için hesabınıza bağlı e-posta adresinden {{email}} adresine yazın. Kimliğinizi kanıtlamanızı isteyebiliriz; size en kısa sürede yanıt veririz. Bir salonun müşterisiyseniz doğrudan o salona da başvurabilirsiniz."
+            ]
+          },
+          {
+            "title": "Şikâyet",
+            "body": [
+              "Haklarınıza uyulmadığını düşünüyorsanız Kişisel Verilerin Korunması Ulusal Otoritesi'ne (ANPDP) şikâyette bulunabilirsiniz."
+            ]
+          },
+          {
+            "title": "Güvenlik",
+            "body": [
+              "Saloneo ile yapılan veri alışverişi şifrelenir (HTTPS), şifreler şifrelenmiş olarak saklanır ve verilere erişim yalnızca bunlara ihtiyaç duyan kişiler ve hizmetlerle sınırlıdır."
+            ]
+          },
+          {
+            "title": "Reşit olmayanlar",
+            "body": [
+              "Saloneo güzellik profesyonellerine ve onların reşit müşterilerine yöneliktir. Reşit olmayan birinin verileri yalnızca yasal temsilcisinin onayıyla paylaşılmalıdır. Reşit olmayan birinin bu onay olmadan bize veri ilettiğini düşünüyorsanız bize yazın: bu verileri sileriz."
+            ]
+          },
+          {
+            "title": "Değişiklikler",
+            "body": [
+              "Bu politika değişirse bu sayfayı günceller ve en üstteki tarihi değiştiririz. Önemli bir değişiklik olduğunda sizi e-postayla veya uygulama içinden bilgilendiririz."
+            ]
+          }
+        ]
+      }
     }
   }
 }

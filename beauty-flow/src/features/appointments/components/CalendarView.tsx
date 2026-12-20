@@ -101,7 +101,7 @@ const CalendarView: React.FC<CalendarViewProps> = ({ appointments, onEdit }) => 
           const isPastDay = isPast(day) && !isCurrentDay;
 
           return (
-            <div key={day.toISOString()} className={clsx('min-w-0 p-3 md:min-h-[16rem]', isCurrentDay && 'bg-orange-50/40 dark:bg-orange-500/5')}>
+            <div key={day.toISOString()} className={clsx('min-w-0 p-3 md:min-h-[16rem] md:p-2 lg:p-3', isCurrentDay && 'bg-orange-50/40 dark:bg-orange-500/5')}>
               <div className="mb-2 flex items-baseline gap-2 md:flex-col md:items-start md:gap-0">
                 <span className={clsx('text-xs font-medium first-letter:uppercase', isCurrentDay ? 'text-orange-600 dark:text-orange-400' : 'text-gray-500 dark:text-gray-400')}>
                   {format(day, 'EEEE', { locale })}
@@ -129,9 +129,9 @@ const CalendarView: React.FC<CalendarViewProps> = ({ appointments, onEdit }) => 
                       key={`${appointment.id}-${index}`}
                       onClick={() => onEdit(appointment)}
                       title={t(`status.${statusKey(appointment.status)}`, appointment.status)}
-                      className={clsx('block w-full rounded-lg px-2.5 py-2 text-start transition-colors duration-150 ease-out', eventTone[tone])}
+                      className={clsx('block w-full rounded-lg px-2.5 py-2 md:px-2 lg:px-2.5 text-start transition-colors duration-150 ease-out', eventTone[tone])}
                     >
-                      <span className="flex items-center justify-between gap-1">
+                      <span className="flex flex-wrap items-center justify-between gap-1">
                         <span className="text-xs font-semibold tabular-nums text-gray-900 dark:text-gray-50">{appointment.startTime}</span>
                         {isOverdue && <Badge tone="amber" className="px-1.5">{t('calendar_view.overdue')}</Badge>}
                       </span>

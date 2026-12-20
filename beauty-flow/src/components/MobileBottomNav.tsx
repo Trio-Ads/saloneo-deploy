@@ -27,7 +27,7 @@ const MobileBottomNav: React.FC<MobileBottomNavProps> = ({ className = '' }) => 
 
   return (
     <nav
-      className={`fixed inset-x-0 bottom-0 z-50 border-t border-gray-200 bg-white dark:border-gray-800 dark:bg-gray-900 ${className}`}
+      className={`fixed inset-x-0 bottom-0 z-50 pl-[env(safe-area-inset-left)] pr-[env(safe-area-inset-right)] border-t border-gray-200 bg-white dark:border-gray-800 dark:bg-gray-900 ${className}`}
       style={{ paddingBottom: 'env(safe-area-inset-bottom)' }}
     >
       <div className="grid grid-cols-5 h-16">

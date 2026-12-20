@@ -68,7 +68,7 @@ const ClientList: React.FC<ClientListProps> = ({ clients, onEdit, onDelete }) =>
                   <span aria-hidden className="grid size-10 shrink-0 place-items-center rounded-full bg-gray-100 text-sm font-semibold text-gray-700 dark:bg-gray-800 dark:text-gray-300">
                     {initials}
                   </span>
-                  <div className="min-w-0 flex-1 sm:grid sm:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)_minmax(0,1.3fr)_6rem] sm:items-center sm:gap-4">
+                  <div className="min-w-0 flex-1 sm:grid sm:grid-cols-[minmax(0,1.5fr)_minmax(0,1fr)_6rem] lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)_minmax(0,1.3fr)_6rem] sm:items-center sm:gap-4">
                     <div className="flex min-w-0 items-center gap-2">
                       <p className="truncate font-medium text-gray-900 dark:text-gray-50">{client.firstName} {client.lastName}</p>
                       <Badge tone={loyalty.tone} className="hidden sm:inline-flex">{loyalty.level}</Badge>
@@ -77,7 +77,7 @@ const ClientList: React.FC<ClientListProps> = ({ clients, onEdit, onDelete }) =>
                       <p dir="ltr" className="truncate text-sm tabular-nums text-gray-500 dark:text-gray-400">{client.phone}</p>
                       <Badge tone={loyalty.tone} className="sm:hidden">{loyalty.level}</Badge>
                     </div>
-                    <p className="hidden truncate text-sm text-gray-500 dark:text-gray-400 sm:block">{client.email}</p>
+                    <p className="hidden truncate text-sm text-gray-500 dark:text-gray-400 lg:block">{client.email}</p>
                     <p className="hidden text-end text-sm tabular-nums text-gray-700 dark:text-gray-300 sm:block">
                       {t('client_list.points', { count: client.loyaltyPoints || 0 })}
                     </p>

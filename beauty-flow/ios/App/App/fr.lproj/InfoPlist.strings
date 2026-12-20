@@ -1,0 +1,3 @@
+"NSCameraUsageDescription" = "Saloneo utilise l'appareil photo pour prendre des photos de votre salon, de vos prestations et de votre profil.";
+"NSPhotoLibraryUsageDescription" = "Saloneo accède à vos photos pour ajouter des images de votre salon, de vos prestations et de votre profil.";
+"NSPhotoLibraryAddUsageDescription" = "Saloneo enregistre des images dans votre photothèque lorsque vous le demandez.";

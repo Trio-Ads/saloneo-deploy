@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { useTranslation } from 'react-i18next';
 import { PlanCardWithDuration, PLAN_KEY } from './components/PlanCardWithDuration';
-import { isIosApp } from '../../native';
+import { hidePlanSales } from '../../native';
 import { PaymentModal } from './components/PaymentModal';
 import { PaymentSuccess } from './components/PaymentSuccess';
 import { PaymentFailed } from './components/PaymentFailed';
@@ -121,8 +121,8 @@ export const SubscriptionPage: React.FC = () => {
     );
   }
 
-  // iOS app: show the current plan only (no sale outside Apple's in-app purchase)
-  if (isIosApp) {
+  // Store apps: show the current plan only (no sale outside the stores' own billing)
+  if (hidePlanSales) {
     return (
       <div className="py-6 sm:py-8">
         <PageHeader title={t('page.app_title')} />

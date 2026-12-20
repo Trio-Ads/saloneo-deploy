@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { useNavigate } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
 import { XMarkIcon } from '@heroicons/react/24/outline';
 import { IconButton, Panel } from '../../../components/ui';
 import { useToastStore } from '../../../components/Toast';
@@ -49,6 +49,7 @@ const DeleteAccountPanel: React.FC<{ audience: 'owner' | 'staff' | 'supplier'; c
     <>
       <Panel title={t(k('title'))} description={t(k('description'))} className={className}>
         <button type="button" className="btn-secondary !text-red-600 dark:!text-red-400" onClick={() => setOpen(true)}>{t(k('title'))}</button>
+        <Link to="/privacy" className="ms-4 text-sm text-gray-500 hover:text-gray-900 dark:text-gray-400 dark:hover:text-gray-50">{t('marketing:site.footer.privacy')}</Link>
       </Panel>
 
       {open && (

@@ -1,0 +1,3 @@
+"NSCameraUsageDescription" = "Saloneo uses the camera to take photos of your salon, your services and your profile.";
+"NSPhotoLibraryUsageDescription" = "Saloneo accesses your photos to add pictures of your salon, your services and your profile.";
+"NSPhotoLibraryAddUsageDescription" = "Saloneo saves images to your photo library when you ask it to.";

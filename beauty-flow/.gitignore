@@ -25,3 +25,8 @@ dist-ssr
 
 # Capacitor offline shell (built by npm run cap:sync)
 native-shell/
+
+# Android release signing (never commit)
+android/keystore.properties
+*.jks
+*.keystore

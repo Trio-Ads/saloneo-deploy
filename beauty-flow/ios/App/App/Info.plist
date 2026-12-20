@@ -55,6 +55,12 @@
 	<array>
 		<string>UIInterfaceOrientationPortrait</string>
 	</array>
+	<key>NSCameraUsageDescription</key>
+	<string>Saloneo utilise l'appareil photo pour prendre des photos de votre salon, de vos prestations et de votre profil.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Saloneo accède à vos photos pour ajouter des images de votre salon, de vos prestations et de votre profil.</string>
+	<key>NSPhotoLibraryAddUsageDescription</key>
+	<string>Saloneo enregistre des images dans votre photothèque lorsque vous le demandez.</string>
 	<key>ITSAppUsesNonExemptEncryption</key>
 	<false/>
 	<key>UISupportedInterfaceOrientations~ipad</key>

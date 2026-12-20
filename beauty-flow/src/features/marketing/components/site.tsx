@@ -96,6 +96,7 @@ export function SiteFooter() {
           <p className="text-sm font-semibold text-gray-900 dark:text-gray-50">{t('footer.contact')}</p>
           <ul className={clsx(col, 'mt-3')}>
             <li><a href={`mailto:${CONTACT_EMAIL}`} className={link}>{CONTACT_EMAIL}</a></li>
+            <li><Link to="/privacy" className={link}>{t('footer.privacy')}</Link></li>
           </ul>
         </div>
       </div>

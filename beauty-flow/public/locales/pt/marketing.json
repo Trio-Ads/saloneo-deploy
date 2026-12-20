@@ -199,7 +199,8 @@
       "contact": "Contacto",
       "register": "Criar uma conta",
       "faq": "Perguntas frequentes",
-      "rights": "Todos os direitos reservados."
+      "rights": "Todos os direitos reservados.",
+      "privacy": "Privacidade"
     }
   },
   "directory": {
@@ -284,6 +285,153 @@
       "salonTitleShort": "{{name}} | Reserva online",
       "salonDescription": "Reserve online em {{name}}, {{city}}: serviços, preços e disponibilidade.",
       "salonDescriptionShort": "Reserve online em {{name}}: serviços, preços e disponibilidade."
+    }
+  },
+  "privacy": {
+    "back": "Voltar",
+    "contact": "Escreva-nos",
+    "policies": {
+      "dz": {
+        "title": "Política de privacidade",
+        "updated": "Última atualização: 20 de dezembro de 2026",
+        "intro": "Esta página explica que dados pessoais o Saloneo trata, porquê, com que fundamento e como exercer os seus direitos. Aplica-se ao site saloneo.app e às aplicações Saloneo para iOS e Android, e foi elaborada em conformidade com a Lei n.º 18-07, de 10 de junho de 2018, relativa à proteção das pessoas singulares no tratamento de dados de caráter pessoal.",
+        "sections": [
+          {
+            "title": "Responsável pelo tratamento",
+            "body": [
+              "O responsável pelo tratamento é {{name}}. Contacto para qualquer questão sobre os seus dados: {{email}}.",
+              "Registo: {{registration}}.",
+              "Sede: {{address}}.",
+              "Os dados dos clientes de um salão (nome, telefone, marcações) são tratados por conta desse salão: para esses dados, o salão é o responsável pelo tratamento e o Saloneo atua como subcontratante, apenas segundo as suas instruções."
+            ]
+          },
+          {
+            "title": "Enquadramento legal",
+            "body": [
+              "Os nossos tratamentos estão sujeitos à Lei n.º 18-07, de 10 de junho de 2018, e ao controlo da Autoridade Nacional de Proteção de Dados de Caráter Pessoal (ANPDP).",
+              "Referência da nossa declaração ou autorização junto da ANPDP: {{anpdp}}."
+            ]
+          },
+          {
+            "title": "Os dados que recolhemos",
+            "list": [
+              "A sua conta: nome, endereço de e-mail, número de telefone e palavra-passe (guardada encriptada, nunca em texto simples).",
+              "O seu salão: nome, morada, horários, serviços, preços, equipa e definições da sua página de reservas.",
+              "As marcações: data, serviço, membro da equipa, estado e notas.",
+              "Os clientes do salão: nome, telefone e e-mail introduzidos pelo salão ou fornecidos pelo cliente no momento da reserva.",
+              "As fotos que carrega (logótipo, galeria, serviços, produtos).",
+              "O token de notificação do seu dispositivo, se ativar as notificações."
+            ]
+          },
+          {
+            "title": "Para que os utilizamos",
+            "list": [
+              "Criar e gerir a sua conta e a do seu salão.",
+              "Gerir a agenda, permitir que os clientes reservem online e acompanhar as marcações.",
+              "Enviar as confirmações, lembretes e notificações relacionados com o serviço.",
+              "Processar os pagamentos (subscrições, sinais, encomendas) e manter a contabilidade.",
+              "Proteger as contas, prevenir abusos e responder aos seus pedidos."
+            ]
+          },
+          {
+            "title": "Com que fundamento",
+            "list": [
+              "O seu consentimento, dado na criação da conta, ao fazer uma reserva ou ao ativar as notificações. Pode retirá-lo a qualquer momento.",
+              "A execução do serviço que pediu (gestão do salão, marcações).",
+              "O cumprimento das nossas obrigações legais, nomeadamente a conservação dos registos de pagamento."
+            ]
+          },
+          {
+            "title": "O que não fazemos",
+            "list": [
+              "Sem publicidade no Saloneo.",
+              "Sem rastreamento publicitário nem acompanhamento da sua atividade noutros sites ou aplicações.",
+              "Não vendemos nem alugamos os seus dados, a ninguém.",
+              "Sem prospeção comercial sem o seu acordo prévio."
+            ]
+          },
+          {
+            "title": "Quem recebe os seus dados",
+            "list": [
+              "O salão onde um cliente faz a reserva, para os dados dessa reserva.",
+              "A SATIM, para os pagamentos com cartão.",
+              "A Apple e a Google, para fazer chegar as notificações ao seu telemóvel.",
+              "Os nossos prestadores técnicos de alojamento (Hostinger) e de envio de e-mails, que só atuam segundo as nossas instruções.",
+              "As autoridades, apenas quando a lei nos obriga."
+            ]
+          },
+          {
+            "title": "Transferência de dados para fora da Argélia",
+            "body": [
+              "Os servidores do Saloneo estão alojados pela Hostinger em França. Todos os dados aqui descritos, incluindo as fotos, são lá guardados: são, portanto, transferidos para fora da Argélia. A França aplica o Regulamento Geral sobre a Proteção de Dados (RGPD) da União Europeia. Esta transferência é efetuada no quadro previsto pela Lei n.º 18-07."
+            ]
+          },
+          {
+            "title": "Pagamentos",
+            "body": [
+              "Os pagamentos com cartão são processados pela SATIM, na sua própria página de pagamento. O Saloneo nunca vê nem guarda o número do seu cartão: recebemos apenas o resultado do pagamento."
+            ]
+          },
+          {
+            "title": "Notificações",
+            "body": [
+              "As notificações são opcionais. Pode desativá-las a qualquer momento na aplicação ou nas definições do seu telemóvel; o token correspondente deixa então de ser utilizado."
+            ]
+          },
+          {
+            "title": "Durante quanto tempo os guardamos",
+            "list": [
+              "Os dados da conta e do salão: enquanto a conta estiver aberta.",
+              "Após a eliminação da conta: a conta é encerrada de imediato e os seus dados são apagados definitivamente ao fim de 30 dias.",
+              "Os registos de pagamento: durante o prazo imposto pela lei, sem nomes nem contactos."
+            ]
+          },
+          {
+            "title": "Os seus direitos",
+            "body": [
+              "A Lei n.º 18-07 confere-lhe os seguintes direitos:"
+            ],
+            "list": [
+              "Informação: saber quem trata os seus dados, porquê e com quem são partilhados (é esse o objetivo desta página).",
+              "Acesso: obter a confirmação de que os seus dados são tratados e receber uma cópia dos mesmos.",
+              "Retificação: corrigir dados inexatos ou incompletos.",
+              "Apagamento: eliminar os seus dados, nomeadamente quando o seu tratamento já não for necessário.",
+              "Oposição: opor-se, por motivo legítimo, ao tratamento dos seus dados e recusar qualquer prospeção comercial."
+            ]
+          },
+          {
+            "title": "Como exercer os seus direitos",
+            "body": [
+              "Pode eliminar a sua conta diretamente na aplicação (Perfil e, depois, Eliminar a minha conta) e corrigir a maior parte dos seus dados a partir do seu perfil.",
+              "Para qualquer outro pedido, escreva para {{email}} a partir do endereço associado à sua conta. Poderemos pedir-lhe que comprove a sua identidade, e respondemos-lhe com a maior brevidade possível. Se for cliente de um salão, também se pode dirigir diretamente a esse salão."
+            ]
+          },
+          {
+            "title": "Reclamação",
+            "body": [
+              "Se considerar que os seus direitos não são respeitados, pode apresentar uma reclamação junto da Autoridade Nacional de Proteção de Dados de Caráter Pessoal (ANPDP)."
+            ]
+          },
+          {
+            "title": "Segurança",
+            "body": [
+              "As comunicações com o Saloneo são encriptadas (HTTPS), as palavras-passe são guardadas encriptadas e o acesso aos dados está limitado às pessoas e aos serviços que dele precisam."
+            ]
+          },
+          {
+            "title": "Menores",
+            "body": [
+              "O Saloneo destina-se aos profissionais da beleza e aos seus clientes maiores de idade. Os dados de um menor só devem ser comunicados com o acordo do seu representante legal. Se pensa que um menor nos transmitiu dados sem esse acordo, escreva-nos: iremos apagá-los."
+            ]
+          },
+          {
+            "title": "Alterações",
+            "body": [
+              "Se esta política mudar, atualizamos esta página e alteramos a data no topo. Em caso de alteração importante, avisamo-lo por e-mail ou na aplicação."
+            ]
+          }
+        ]
+      }
     }
   }
 }

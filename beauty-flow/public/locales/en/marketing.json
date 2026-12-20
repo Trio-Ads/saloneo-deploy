@@ -199,7 +199,8 @@
       "contact": "Contact",
       "register": "Create an account",
       "faq": "FAQ",
-      "rights": "All rights reserved."
+      "rights": "All rights reserved.",
+      "privacy": "Privacy"
     }
   },
   "directory": {
@@ -284,6 +285,153 @@
       "salonTitleShort": "{{name}} | Online booking",
       "salonDescription": "Book online at {{name}}, {{city}}: services, prices and availability.",
       "salonDescriptionShort": "Book online at {{name}}: services, prices and availability."
+    }
+  },
+  "privacy": {
+    "back": "Back",
+    "contact": "Email us",
+    "policies": {
+      "dz": {
+        "title": "Privacy policy",
+        "updated": "Last updated: December 20, 2026",
+        "intro": "This page explains what personal data Saloneo processes, why, on what basis, and how to exercise your rights. It applies to saloneo.app and to the Saloneo apps for iOS and Android, and it is drawn up in accordance with Law no. 18-07 of 10 June 2018 on the protection of natural persons in the processing of personal data.",
+        "sections": [
+          {
+            "title": "Data controller",
+            "body": [
+              "The data controller is {{name}}. Contact for any question about your data: {{email}}.",
+              "Registration: {{registration}}.",
+              "Registered office: {{address}}.",
+              "The data of a salon's clients (name, phone, appointments) is processed on behalf of that salon: for this data, the salon is the data controller and Saloneo acts as a processor, only on its instructions."
+            ]
+          },
+          {
+            "title": "Legal framework",
+            "body": [
+              "Our processing is subject to Law no. 18-07 of 10 June 2018 and to the oversight of the National Authority for the Protection of Personal Data (ANPDP).",
+              "Reference of our declaration or authorization with the ANPDP: {{anpdp}}."
+            ]
+          },
+          {
+            "title": "Data we collect",
+            "list": [
+              "Your account: name, email address, phone number and password (stored encrypted, never in plain text).",
+              "Your salon: name, address, opening hours, services, prices, team and booking page settings.",
+              "Appointments: date, service, team member, status and notes.",
+              "The salon's clients: name, phone and email entered by the salon or given by the client when booking.",
+              "Photos you upload (logo, gallery, services, products).",
+              "Your device's notification token, if you turn notifications on."
+            ]
+          },
+          {
+            "title": "Why we use it",
+            "list": [
+              "Create and manage your account and your salon's account.",
+              "Manage the calendar, let clients book online and keep track of appointments.",
+              "Send confirmations, reminders and notifications related to the service.",
+              "Process payments (subscriptions, deposits, orders) and keep the accounts.",
+              "Keep accounts secure, prevent abuse and answer your requests."
+            ]
+          },
+          {
+            "title": "On what basis",
+            "list": [
+              "Your consent, given when you create your account, make a booking or turn on notifications. You can withdraw it at any time.",
+              "Performance of the service you requested (salon management, appointment booking).",
+              "Compliance with our legal obligations, in particular keeping payment records."
+            ]
+          },
+          {
+            "title": "What we don't do",
+            "list": [
+              "No ads in Saloneo.",
+              "No ad tracking and no tracking of your activity on other sites or apps.",
+              "We never sell or rent your data, to anyone.",
+              "No marketing messages without your prior consent."
+            ]
+          },
+          {
+            "title": "Who receives your data",
+            "list": [
+              "The salon a client books with, for the data of that booking.",
+              "SATIM, for card payments.",
+              "Apple and Google, to deliver notifications to your phone.",
+              "Our technical providers for hosting (Hostinger) and email delivery, who act only on our instructions.",
+              "The authorities, only when the law requires us to."
+            ]
+          },
+          {
+            "title": "Data transfer outside Algeria",
+            "body": [
+              "Saloneo's servers are hosted by Hostinger in France. All the data described here, including photos, is therefore stored there: it is transferred outside Algeria. France applies the European Union's General Data Protection Regulation (GDPR). This transfer is carried out within the framework provided by Law no. 18-07."
+            ]
+          },
+          {
+            "title": "Payments",
+            "body": [
+              "Card payments are processed by SATIM on its own payment page. Saloneo never sees or stores your card number: we only receive the payment result."
+            ]
+          },
+          {
+            "title": "Notifications",
+            "body": [
+              "Notifications are optional. You can turn them off at any time in the app or in your phone's settings; the matching token is then no longer used."
+            ]
+          },
+          {
+            "title": "How long we keep it",
+            "list": [
+              "Account and salon data: as long as the account is open.",
+              "After you delete your account: the account is closed right away and its data is permanently erased after 30 days.",
+              "Payment records: for the period required by law, without names or contact details."
+            ]
+          },
+          {
+            "title": "Your rights",
+            "body": [
+              "Law no. 18-07 gives you the following rights:"
+            ],
+            "list": [
+              "Information: know who processes your data, why, and who it is shared with (that is what this page is for).",
+              "Access: get confirmation that your data is being processed and receive a copy of it.",
+              "Rectification: have inaccurate or incomplete data corrected.",
+              "Erasure: have your data deleted, in particular when processing it is no longer necessary.",
+              "Objection: object, on legitimate grounds, to the processing of your data, and refuse any marketing messages."
+            ]
+          },
+          {
+            "title": "How to exercise your rights",
+            "body": [
+              "You can delete your account yourself in the app (Profile, then Delete my account), and correct most of your data from your profile.",
+              "For any other request, write to {{email}} from the address linked to your account. We may ask you to prove your identity, and we will reply as soon as possible. If you are a salon's client, you can also contact that salon directly."
+            ]
+          },
+          {
+            "title": "Complaints",
+            "body": [
+              "If you believe your rights are not being respected, you can file a complaint with the National Authority for the Protection of Personal Data (ANPDP)."
+            ]
+          },
+          {
+            "title": "Security",
+            "body": [
+              "Exchanges with Saloneo are encrypted (HTTPS), passwords are stored encrypted, and access to data is limited to the people and services that need it."
+            ]
+          },
+          {
+            "title": "Minors",
+            "body": [
+              "Saloneo is intended for beauty professionals and their adult clients. A minor's data should only be provided with the consent of their legal guardian. If you think a minor has sent us data without this consent, write to us: we will delete it."
+            ]
+          },
+          {
+            "title": "Changes",
+            "body": [
+              "If this policy changes, we update this page and the date at the top. If the change is significant, we will let you know by email or in the app."
+            ]
+          }
+        ]
+      }
     }
   }
 }

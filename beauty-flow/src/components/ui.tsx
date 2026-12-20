@@ -105,7 +105,7 @@ export const IconButton = React.forwardRef<HTMLButtonElement, React.ButtonHTMLAt
       aria-label={label}
       title={label}
       className={clsx(
-        'grid place-items-center size-10 sm:size-9 rounded-lg text-gray-500 transition-[background-color,color,transform] duration-150 ease-out active:scale-95 dark:text-gray-400',
+        'grid place-items-center size-10 sm:[@media(pointer:fine)]:size-9 rounded-lg text-gray-500 transition-[background-color,color,transform] duration-150 ease-out active:scale-95 dark:text-gray-400',
         tone === 'danger' ? 'hover:bg-red-50 hover:text-red-600 dark:hover:bg-red-500/10' : 'hover:bg-gray-100 hover:text-gray-900 dark:hover:bg-gray-800 dark:hover:text-gray-50',
         className,
       )}

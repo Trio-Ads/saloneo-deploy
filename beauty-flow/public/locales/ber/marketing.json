@@ -199,7 +199,8 @@
       "contact": "Anermis",
       "register": "Rnu amiḍan",
       "faq": "Isteqsiyen yettuɣalen",
-      "rights": "Akk izerfan ttwaḥerzen."
+      "rights": "Akk izerfan ttwaḥerzen.",
+      "privacy": "Tabaḍnit"
     }
   },
   "directory": {
@@ -284,6 +285,153 @@
       "salonTitleShort": "{{name}} | Aḥeǧǧez srid",
       "salonDescription": "Ṭṭef timlilit srid ɣer {{name}}, {{city}}: imeẓla, ssumat d wakud ilelli.",
       "salonDescriptionShort": "Ṭṭef timlilit srid ɣer {{name}}: imeẓla, ssumat d wakud ilelli."
+    }
+  },
+  "privacy": {
+    "back": "Uɣal",
+    "contact": "Aru-yaɣ-d",
+    "policies": {
+      "dz": {
+        "title": "Tasertit n tbaḍnit",
+        "updated": "Aleqqem aneggaru: 20 dujamber 2026",
+        "intro": "Asebter-a yessegzay-d acu n yisefka udmawanen i yesesfar Saloneo, ayɣer, ɣef wacu i yebna, d wamek ara tesseqdceḍ izerfan-ik. Yerza asmel saloneo.app d yisnasen n Saloneo i iOS d Android, yerna yettwaru akken yemmezg d usaḍuf uṭṭun 18-07 n 10 yunyu 2018 ɣef ummesten n yimdanen igamanen deg usesfer n yisefka udmawanen (loi n° 18-07 du 10 juin 2018 relative à la protection des personnes physiques dans le traitement des données à caractère personnel).",
+        "sections": [
+          {
+            "title": "Amasul ɣef usesfer",
+            "body": [
+              "Amasul ɣef usesfer d {{name}}. I yal asteqsi ɣef yisefka-k, aru ɣer: {{email}}.",
+              "Ajerred: {{registration}}.",
+              "Asqamu agejdan: {{address}}.",
+              "Isefka n yimsaɣen n usalun (isem, tiliɣri, timlilin) ttwasesfaren ɣef yisem n usalun-a: i yisefka-a, d asalun i d amasul ɣef usesfer, ma d Saloneo d amsesfer (sous-traitant), ur yettxeddim ala s yiwellihen n usalun."
+            ]
+          },
+          {
+            "title": "Asaḍuf",
+            "body": [
+              "Isesfar-nneɣ ddan s usaḍuf uṭṭun 18-07 n 10 yunyu 2018, s ddaw n usenqed n Tedbelt Taɣelnawt n Ummesten n Yisefka Udmawanen (Autorité nationale de protection des données à caractère personnel, ANPDP).",
+              "Uṭṭun n tmenna neɣ n turagt-nneɣ ɣer ANPDP: {{anpdp}}."
+            ]
+          },
+          {
+            "title": "Isefka i nleqqeḍ",
+            "list": [
+              "Amiḍan-ik: isem, tansa imayl, uṭṭun n tiliɣri d wawal uffir (yettwaskelsen yettwawgelhen, werǧin yettban).",
+              "Asalun-ik: isem, tansa, isragen, imeẓla, ssumat, tarbaɛt d yiɣewwaṛen n usebter-ik n uḥeǧǧez.",
+              "Timlilin: azemz, ameẓlu, aɛeggal n terbaɛt, addad d tezmilin.",
+              "Imsaɣen n usalun: isem, tiliɣri d imayl i d-yesekcem usalun neɣ i d-yefka umsaɣ mi ara yeḥeǧǧez.",
+              "Tiwlafin i d-tessaliḍ (alugu, tamidelt, imeẓla, ifarisen).",
+              "Ajiṭun n yilɣa n yibenk-ik, ma tremdeḍ ilɣa."
+            ]
+          },
+          {
+            "title": "Ayɣer i ten-nesseqdac",
+            "list": [
+              "Asnulfu d usefrek n umiḍan-ik d win n usalun-ik.",
+              "Asefrek n uwitay, akken ad zemren yimsaɣen ad ḥeǧǧzen srid, d uḍfar n tmlilin.",
+              "Tuzna n usentem, n usmekti d yilɣa i yeqqnen ɣer umeẓlu.",
+              "Asesfer n yixelṣen (ajerred, tiwsatin, tiludna) d uḥraz n lḥisab.",
+              "Taɣellist n yimiḍanen, akken ad nḥader seg useqdec ur nelhi, d tririt ɣef yisuturen-ik."
+            ]
+          },
+          {
+            "title": "Ɣef wacu i nebna",
+            "list": [
+              "Aqbal-ik, i d-tefkiḍ mi ara ternuḍ amiḍan, mi ara teḥeǧǧzeḍ neɣ mi ara tremdeḍ ilɣa. Tzemreḍ ad t-tekkseḍ melmi i tebɣiḍ.",
+              "Aselkem n umeẓlu i d-tsutreḍ (asefrek n usalun, aṭṭef n tmlilin).",
+              "Aqader n yiwajiben-nneɣ n usaḍuf, ladɣa aḥraz n yisefka n uxelleṣ."
+            ]
+          },
+          {
+            "title": "Ayen ur nxeddem ara",
+            "list": [
+              "Ulac adellel deg Saloneo.",
+              "Ulac aḍfar n udellel, ulac aḍfar n wayen txeddmeḍ deg yesmal neɣ deg yisnasen nniḍen.",
+              "Ur nettzenz ur nettekra isefka-k, i yiwen.",
+              "Ulac tuzna n udellel war ma tqebleḍ uqbel."
+            ]
+          },
+          {
+            "title": "Anwa i yettremsen isefka-k",
+            "list": [
+              "Asalun anida i yeḥeǧǧez umsaɣ, i yisefka n uḥeǧǧez-a.",
+              "SATIM, i yixelṣen s takarḍa.",
+              "Apple d Google, akken ad awḍen yilɣa ɣer tiliɣri-k.",
+              "Tikebbaniyin i ɣ-d-yettmudden imeẓla itiknikanen n usezdeɣ (Hostinger) d tuzna n yimaylen, ur nxeddmen ala s yiwellihen-nneɣ.",
+              "Tinbaḍin, ala mi ara aɣ-t-yesseḥtem usaḍuf."
+            ]
+          },
+          {
+            "title": "Tuzna n yisefka ɣer beṛṛa n Lezzayer",
+            "body": [
+              "Iqeddacen n Saloneo ttwasezdeɣen ɣer Hostinger deg Fransa. Akk isefka i d-nebder dagi, ula d tiwlafin, ttwaskelsen dinna: ttwaznen ihi ɣer beṛṛa n Lezzayer. Fransa tesseqdac Alugen Amatu n Ummesten n Yisefka (Règlement général sur la protection des données, RGPD) n Tdukli Tawrupit. Tuzna-a tettwag deg tesga i d-yefka usaḍuf uṭṭun 18-07."
+            ]
+          },
+          {
+            "title": "Ixelṣen",
+            "body": [
+              "Ixelṣen s takarḍa ttwasesfaren sɣur SATIM, deg usebter-ines n uxelleṣ. Saloneo werǧin ad iwali neɣ ad isekles uṭṭun n tkarḍa-k: nettremsen kan agmuḍ n uxelleṣ."
+            ]
+          },
+          {
+            "title": "Ilɣa",
+            "body": [
+              "Ilɣa ur ttuḥettmen ara. Tzemreḍ ad ten-tsenseḍ melmi i tebɣiḍ deg usnas neɣ deg yiɣewwaṛen n tiliɣri-k; ajiṭun-nsen ur yettwaseqdac ara syin d asawen."
+            ]
+          },
+          {
+            "title": "Acḥal n wakud i ten-neḥerrez",
+            "list": [
+              "Isefka n umiḍan d usalun: skud amiḍan yeldi.",
+              "Deffir tukksa n umiḍan: amiḍan ad yemdel imir, isefka-s ad ttwakksen i lebda deffir 30 wussan.",
+              "Isefka n uxelleṣ: deg tallit i d-yesseḥtem usaḍuf, war ismawen war tansiwin."
+            ]
+          },
+          {
+            "title": "Izerfan-ik",
+            "body": [
+              "Asaḍuf uṭṭun 18-07 yefka-yak-d izerfan-a:"
+            ],
+            "list": [
+              "Talɣut: ad tissineḍ anwa i yesesfaren isefka-k, ayɣer d wukud i ten-yettbeṭṭu (d wa i d iswi n usebter-a).",
+              "Anekcum: ad d-tawiḍ asentem belli isefka-k ttwasesfaren, ad d-tremseḍ anɣel-nsen.",
+              "Aseɣti: ad tesseɣtiḍ isefka ur neṣḥiḥ ara neɣ ur nemmid ara.",
+              "Tukksa: ad tekkseḍ isefka-k, ladɣa mi ara ur yili ara d ayen ilaqen usesfer-nsen.",
+              "Agi: ad tugiḍ, s ssebba yeṣḥan, asesfer n yisefka-k, d tugin n yal tuzna n udellel."
+            ]
+          },
+          {
+            "title": "Amek ara tesseqdceḍ izerfan-ik",
+            "body": [
+              "Tzemreḍ ad tekkseḍ amiḍan-ik s yiman-ik deg usnas (Amaɣnu, syin Kkes amiḍan-iw), d useɣti n tuget n yisefka-k seg umaɣnu-k.",
+              "I yal asuter nniḍen, aru ɣer {{email}} seg tansa yeqqnen ɣer umiḍan-ik. Nezmer ad ak-d-nsuter ad tesbeggneḍ timagit-ik, ad ak-d-nerr s lemɣawla. Ma d amsaɣ n usalun i telliḍ, tzemreḍ daɣen ad temmeslayeḍ srid d usalun-a."
+            ]
+          },
+          {
+            "title": "Acetki",
+            "body": [
+              "Ma twalaḍ belli izerfan-ik ur ttwaqadren ara, tzemreḍ ad tessekcmeḍ acetki ɣer Tedbelt Taɣelnawt n Ummesten n Yisefka Udmawanen (Autorité nationale de protection des données à caractère personnel, ANPDP)."
+            ]
+          },
+          {
+            "title": "Taɣellist",
+            "body": [
+              "Amyeɣbar gar-ak d Saloneo yettwawgelhen (HTTPS), awalen uffiren ttwaskelsen yettwawgelhen, anekcum ɣer yisefka yettwaḥbes i yimdanen d yimeẓla i ten-yesran kan."
+            ]
+          },
+          {
+            "title": "Imecṭaḥ",
+            "body": [
+              "Saloneo yettwaxdem i yimahilen n ccbaḥa d yimsaɣen-nsen imeqqranen (yewwḍen laɛmeṛ n usaḍuf). Isefka n umecṭuḥ ur ttwafkan ara ala s uqbal n umasul-is s usaḍuf. Ma twalaḍ belli amecṭuḥ yefka-yaɣ-d isefka war aqbal-a, aru-yaɣ-d: ad ten-nekkes."
+            ]
+          },
+          {
+            "title": "Isnifal",
+            "body": [
+              "Ma tettwabeddel tsertit-a, ad nleqqem asebter-a, ad nbeddel azemz s ufella. Ma yella ubeddel ameqqran, ad ak-d-nini s imayl neɣ deg usnas."
+            ]
+          }
+        ]
+      }
     }
   }
 }

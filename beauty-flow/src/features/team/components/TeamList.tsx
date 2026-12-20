@@ -78,7 +78,7 @@ const TeamList: React.FC<TeamListProps> = ({ members, onEdit, onDelete, onAdd })
               </div>
             </div>
 
-            <div className="flex flex-wrap items-center gap-1.5 sm:w-64 sm:justify-end">
+            <div className="flex flex-wrap items-center gap-1.5 sm:max-w-48 sm:justify-end lg:w-64 lg:max-w-none">
               {names.slice(0, MAX_SPECIALTIES).map((name) => (
                 <Badge key={name} className="max-w-[10rem] truncate">{name}</Badge>
               ))}

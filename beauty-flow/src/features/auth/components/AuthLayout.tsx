@@ -36,6 +36,7 @@ export const AuthLayout: React.FC<AuthLayoutProps> = ({ children, title, subtitl
         <footer className="flex flex-wrap items-center justify-between gap-2 text-xs text-gray-500 dark:text-gray-400">
           <span>© {new Date().getFullYear()} Saloneo</span>
           <span className="flex gap-4">
+            <Link to="/privacy" className="hover:text-gray-900 dark:hover:text-gray-50">{t('marketing:site.footer.privacy')}</Link>
             <Link to="/devenir-fournisseur" className="hover:text-gray-900 dark:hover:text-gray-50">{t('marketplace:apply.footer_link')}</Link>
             {!isNativeApp && <Link to="/" className="hover:text-gray-900 dark:hover:text-gray-50">{t('layout.backHome')}</Link>}
           </span>
