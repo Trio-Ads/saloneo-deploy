@@ -69,11 +69,19 @@ const SCREENS = [
     await form.waitFor();
     // A filled form reads better than placeholders: pick a client, service, stylist and a free slot
     await page.selectOption('#clientId', { index: 3 });
-    await page.selectOption('#serviceId', { index: 1 });
-    await page.selectOption('#stylistId', { index: 1 });
-    await page.waitForFunction(() => document.querySelector('#startTime')?.options.length > 1);
-    const free = await page.$$eval('#startTime option', (os) => os.filter((o) => /^\d\d:\d\d$/.test(o.textContent.trim())).map((o) => o.value));
-    if (free.length) await page.selectOption('#startTime', free[Math.min(2, free.length - 1)]);
+    // List order follows the data, so try service × stylist pairs until today has a free slot
+    const count = (sel) => page.$eval(sel, (el) => el.options.length);
+    let free = [];
+    for (let sv = 1; sv < (await count('#serviceId')) && !free.length; sv++) {
+      await page.selectOption('#serviceId', { index: sv });
+      for (let st = 1; st < (await count('#stylistId')) && !free.length; st++) {
+        await page.selectOption('#stylistId', { index: st });
+        await page.waitForTimeout(300);
+        free = await page.$$eval('#startTime option', (os) => os.filter((o) => /^\d\d:\d\d$/.test(o.textContent.trim())).map((o) => o.value));
+      }
+    }
+    if (!free.length) throw new Error('new-appointment: no free slot today for any service/stylist');
+    await page.selectOption('#startTime', free[Math.min(2, free.length - 1)]);
     await page.waitForTimeout(600); // the page smooth-scrolls to the form
     await scrollUnderNav(page, form);
   }],
