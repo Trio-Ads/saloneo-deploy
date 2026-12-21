@@ -16,12 +16,10 @@ export function usePageMeta(title?: string, description?: string, jsonLd?: strin
     const prevDescription = meta.content;
     document.title = title;
     if (description) meta.content = description;
-    const script = jsonLd ? Object.assign(document.createElement('script'), { type: 'application/ld+json', text: jsonLd }) : null;
-    if (script) {
-      // The server already put this page's JSON-LD in the HTML: ours replaces it, two copies would be flagged as duplicates
-      document.querySelectorAll('script[data-seo]').forEach((s) => s.remove());
-      document.head.appendChild(script);
-    }
+    // The server already put this page's JSON-LD in the HTML (data-seo): a second copy would be flagged as a duplicate
+    const script = jsonLd && !document.querySelector('script[data-seo]')
+      ? document.head.appendChild(Object.assign(document.createElement('script'), { type: 'application/ld+json', text: jsonLd }))
+      : null;
     return () => {
       document.title = prevTitle;
       meta!.content = prevDescription;
@@ -59,7 +57,8 @@ export function salonLd(card: DirectoryCard, extra: Record<string, unknown> = {}
 
 /** Salon page: "Nom — Coiffure à Alger | Réservation en ligne" + LocalBusiness JSON-LD. */
 export function useSalonSeo(slug: string, data: SalonPublicData | null) {
-  const { t } = useTranslation('marketing', { keyPrefix: 'directory' });
+  // Always French, like the server's HTML: a salon page has one URL, its title must not follow the browser language (Googlebot's is English)
+  const { t } = useTranslation('marketing', { keyPrefix: 'directory', lng: 'fr' });
   const [card, setCard] = useState<DirectoryCard | null>(null);
   useEffect(() => {
     setCard(null);
