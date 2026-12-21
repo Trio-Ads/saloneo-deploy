@@ -35,18 +35,18 @@ export function GuideCard({ slug, guide }: { slug: string; guide: Guide }) {
   );
 }
 
-/** Orange sign-up band, same as the pricing page. */
-export function GuidesCta() {
-  const { t } = useTranslation('guides');
+/** Orange sign-up band, same as the pricing page (the blog passes its own texts). */
+export function GuidesCta({ ns = 'guides', keyPrefix = 'ui' }: { ns?: string; keyPrefix?: string }) {
+  const { t } = useTranslation(ns, { keyPrefix });
   return (
     <section className="bg-orange-500">
       <div className={clsx(container, 'flex flex-col gap-6 py-14 sm:flex-row sm:items-center sm:justify-between')}>
         <div className="max-w-2xl">
-          <h2 className="font-display text-2xl sm:text-4xl font-semibold leading-tight tracking-[-0.025em] text-gray-900">{t('ui.ctaTitle')}</h2>
-          <p className="mt-2 text-gray-900/80">{t('ui.ctaBody')}</p>
+          <h2 className="font-display text-2xl sm:text-4xl font-semibold leading-tight tracking-[-0.025em] text-gray-900">{t('ctaTitle')}</h2>
+          <p className="mt-2 text-gray-900/80">{t('ctaBody')}</p>
         </div>
         <Link to="/auth/register" className="inline-flex shrink-0 items-center justify-center rounded-xl bg-gray-900 px-6 py-3.5 text-[0.9375rem] font-semibold text-white transition-[background-color,transform] duration-150 ease-out hover:bg-black active:scale-[0.98]">
-          {t('ui.ctaButton')}
+          {t('ctaButton')}
         </Link>
       </div>
     </section>

@@ -18,5 +18,9 @@
   "guides": {
     "title": "Guias para gerir e fazer crescer o seu salão de beleza",
     "description": "Conselhos práticos para gerir um cabeleireiro ou salão de beleza na Argélia: marcações, clientes, preços, equipa e stock. Leia os nossos guias e aplique-os."
+  },
+  "blog": {
+    "title": "Blog Saloneo: conselhos para cabeleireiros e salões",
+    "description": "Conselhos e novidades para cabeleireiros, barbearias e salões de beleza na Argélia: clientes, marcações, preços e equipa. Leia os nossos artigos e aplique-os."
   }
 }

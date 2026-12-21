@@ -18,5 +18,9 @@
   "guides": {
     "title": "Guides pour gérer et développer votre salon de beauté",
     "description": "Conseils pour gérer un salon de coiffure ou de beauté en Algérie : rendez-vous, clients, prix, équipe et stock. Lisez nos guides et appliquez-les dès demain."
+  },
+  "blog": {
+    "title": "Blog Saloneo : conseils pour salons de coiffure et beauté",
+    "description": "Conseils et nouveautés pour les salons de coiffure, barbiers et instituts en Algérie : clientes, agenda, prix et équipe. Lisez nos articles et appliquez-les."
   }
 }

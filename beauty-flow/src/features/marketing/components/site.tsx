@@ -87,6 +87,7 @@ export function SiteFooter() {
             <li><a href={lp('/pricing#faq')} className={link}>{t('footer.faq')}</a></li>
             <li><Link to={lp('/salons')} className={link}>{t('nav.directory')}</Link></li>
             <li><Link to={lp('/guides')} className={link}>{t('footer.guides')}</Link></li>
+            <li><Link to={lp('/blog')} className={link}>{t('footer.blog')}</Link></li>
           </ul>
         </div>
         <div>

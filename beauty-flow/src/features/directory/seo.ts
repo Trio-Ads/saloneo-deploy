@@ -29,7 +29,7 @@ export function usePageMeta(title?: string, description?: string, jsonLd?: strin
 }
 
 /** Title and description of a public page from seo.json (the same text the server puts in the HTML). */
-export function useSeoMeta(page: 'home' | 'pricing' | 'privacy' | 'directory' | 'guides') {
+export function useSeoMeta(page: 'home' | 'pricing' | 'privacy' | 'directory' | 'guides' | 'blog') {
   const { t, ready } = useTranslation('seo');
   usePageMeta(ready ? t(`${page}.title`) : undefined, ready ? t(`${page}.description`) : undefined);
 }

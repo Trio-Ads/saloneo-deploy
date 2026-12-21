@@ -203,7 +203,8 @@
       "faq": "Sık sorulan sorular",
       "rights": "Tüm hakları saklıdır.",
       "privacy": "Gizlilik",
-      "guides": "Rehberler"
+      "guides": "Rehberler",
+      "blog": "Blog"
     }
   },
   "directory": {
@@ -441,5 +442,20 @@
         ]
       }
     }
+  },
+  "blog": {
+    "h1": "Saloneo blogu",
+    "intro": "Cezayir'de kuaför, berber veya güzellik salonunuzu yönetmek için ipuçları, yenilikler ve gerçek deneyimler.",
+    "empty": "Henüz yayınlanmış yazı yok. Yakında tekrar uğrayın.",
+    "read": "Yazıyı oku",
+    "back": "Tüm yazılar",
+    "notFoundTitle": "Bu yazı bulunamadı",
+    "notFoundBody": "Kaldırılmış olabilir ya da henüz bu dile çevrilmemiş olabilir.",
+    "otherLangs": "Şu dillerde de mevcut:",
+    "loading": "Yükleniyor…",
+    "related": "Bunları da okuyun",
+    "ctaTitle": "Saloneo'yu salonunuzda deneyin",
+    "ctaBody": "Ücretsiz plan, banka kartı gerekmez. Rezervasyon sayfanız bugün yayında olabilir.",
+    "ctaButton": "Salonumu oluştur"
   }
 }

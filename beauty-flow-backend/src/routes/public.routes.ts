@@ -3,6 +3,7 @@ import { body } from 'express-validator';
 import * as publicController from '../controllers/public.controller';
 import { getPublicReviews } from '../controllers/review.controller';
 import * as directoryController from '../controllers/directory.controller';
+import * as blogController from '../controllers/blog.controller';
 import rateLimit from 'express-rate-limit';
 import { confirmDeposit, retryDeposit } from '../controllers/deposit.controller';
 
@@ -12,6 +13,10 @@ const router = Router();
 router.get('/directory', directoryController.listDirectory);
 router.get('/directory/facets', directoryController.directoryFacets);
 router.get('/directory/salon/:slug', directoryController.directoryCard);
+
+// Blog: published posts in one language (?lng=), one post
+router.get('/blog', blogController.listPublic);
+router.get('/blog/:slug', blogController.getPublic);
 
 // Get salon info by slug
 router.get('/salon/:slug', publicController.getSalonBySlug);

@@ -18,5 +18,9 @@
   "guides": {
     "title": "Guías para gestionar y hacer crecer tu salón de belleza",
     "description": "Consejos prácticos para gestionar una peluquería o un salón de belleza en Argelia: citas, clientes, precios, equipo y stock. Lee nuestras guías y aplícalas ya."
+  },
+  "blog": {
+    "title": "Blog de Saloneo: consejos para peluquerías y salones",
+    "description": "Consejos y novedades para peluquerías, barberías y salones de belleza en Argelia: clientes, citas, precios y equipo. Lea nuestros artículos y aplíquelos mañana."
   }
 }

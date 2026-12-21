@@ -7,8 +7,8 @@ export const URL_LANGS = ['en', 'ar', 'ber', 'es', 'pt', 'tr'];
 export const LANG_KEY = 'saloneo-language';
 
 const PREFIX = /^\/(en|ar|ber|es|pt|tr)(?=\/|$)/;
-// Indexable public pages: /, /pricing, /privacy…, /salons…, /guides…, each with an optional prefix
-const PUBLIC = /^(?:\/(?:en|ar|ber|es|pt|tr))?(?:\/?$|\/(?:pricing|privacy|salons|guides)(?:\/|$))/;
+// Indexable public pages: /, /pricing, /privacy…, /salons…, /guides…, /blog…, each with an optional prefix
+const PUBLIC = /^(?:\/(?:en|ar|ber|es|pt|tr))?(?:\/?$|\/(?:pricing|privacy|salons|guides|blog)(?:\/|$))/;
 
 /** URL language of a public page ("fr" when unprefixed), undefined for every other page. */
 export const publicLang = (pathname: string) => (!isNativeApp && PUBLIC.test(pathname) ? PREFIX.exec(pathname)?.[1] ?? 'fr' : undefined);

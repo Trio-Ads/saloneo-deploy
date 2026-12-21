@@ -42,6 +42,8 @@ const PrivacyPage = page(() => import('./features/marketing/pages/PrivacyPage'))
 const DirectoryPage = page(() => import('./features/directory/DirectoryPage'));
 const GuidesIndexPage = page(() => import('./features/guides/GuidesIndexPage'));
 const GuidePage = page(() => import('./features/guides/GuidePage'));
+const BlogIndexPage = page(() => import('./features/blog/BlogIndexPage'));
+const BlogPostPage = page(() => import('./features/blog/BlogPostPage'));
 const AdminPage = page(() => import('./features/admin/AdminPage'));
 const EmployeeFilePage = page(() => import('./features/team/EmployeeFilePage'));
 const InvitationPage = page(() => import('./features/staff/InvitationPage'));
@@ -63,6 +65,8 @@ const publicRoutes = (base: string) => [
   <Route key={`${base}/salons`} path={`${base}/salons/:a?/:b?`} element={DirectoryPage} />,
   <Route key={`${base}/guides`} path={`${base}/guides`} element={GuidesIndexPage} />,
   <Route key={`${base}/guides/:slug`} path={`${base}/guides/:slug`} element={GuidePage} />,
+  <Route key={`${base}/blog`} path={`${base}/blog`} element={BlogIndexPage} />,
+  <Route key={`${base}/blog/:slug`} path={`${base}/blog/:slug`} element={BlogPostPage} />,
 ];
 
 /** Public pages: the URL prefix sets the language (an unprefixed page is sent to the visitor's saved choice); other pages: the saved choice. */

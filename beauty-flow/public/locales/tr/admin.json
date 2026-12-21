@@ -77,7 +77,8 @@
   "sections": {
     "salons": "Salonlar",
     "deposits": "Kaporalar",
-    "marketplace": "Tedarikçi pazarı"
+    "marketplace": "Tedarikçi pazarı",
+    "blog": "Blog"
   },
   "deposits": {
     "load_error": "Kaporalar yüklenemedi.",
@@ -127,5 +128,43 @@
     "payout_error": "Ödeme kaydedilemedi.",
     "payout_done": "{{salon}} için ödeme kaydedildi.",
     "disabled_notice": "Çevrim içi kaporalar bu sunucuda kapalı: hiçbir rezervasyon ödeme istemiyor. Üretim SATIM bilgileri hazır olduğunda DEPOSITS_ENABLED=1 ayarlayın."
+  },
+  "blog": {
+    "title": "Blog yazıları",
+    "description": "Her yazının saloneo.app/blog üzerinde çevrildiği her dil için bir sayfası vardır.",
+    "new": "Yeni yazı",
+    "edit_title": "Yazıyı düzenle",
+    "empty": "Henüz yazı yok",
+    "empty_body": "İlk yazınızı yazın: yayınlanır yayınlanmaz blogda görünür.",
+    "load_error": "Yazılar yüklenemedi.",
+    "delete": "Sil",
+    "delete_title": "Bu yazı silinsin mi?",
+    "delete_confirm": "“{{title}}” tüm dillerde blogdan kaldırılacak. Bu işlem geri alınamaz.",
+    "deleted": "Yazı silindi.",
+    "delete_error": "Yazı silinemedi.",
+    "saved": "Yazı kaydedildi.",
+    "save_error": "Yazı kaydedilemedi.",
+    "status": "Durum",
+    "status_draft": "Taslak",
+    "status_published": "Yayında",
+    "not_published": "Yayınlanmadı",
+    "slug": "Adres (slug)",
+    "slug_help": "Küçük harfler, rakamlar ve tireler; tüm dillerde aynı.",
+    "cover": "Kapak görseli (URL)",
+    "missing": "Çevrilecek",
+    "required": "Zorunlu",
+    "fr_required": "Fransızca zorunludur (başlık ve içerik). Diğer diller isteğe bağlıdır: boş bir dilin sayfası olmaz.",
+    "meta_fallback": "Boş: başlık veya özet kullanılır.",
+    "too_long": "çok uzun, Google kesecek",
+    "google_preview": "Google önizlemesi",
+    "preview": "Önizleme",
+    "body_help": "## Başlık · ### Alt başlık · - liste · **kalın** · [bağlantı](https://…) · iki paragraf arasında boş bir satır.",
+    "fields": {
+      "title": "Başlık",
+      "metaTitle": "SEO başlığı",
+      "metaDescription": "Meta açıklama",
+      "excerpt": "Özet",
+      "body": "İçerik"
+    }
   }
 }

@@ -77,7 +77,8 @@
   "sections": {
     "salons": "Salons",
     "deposits": "Acomptes",
-    "marketplace": "Marketplace"
+    "marketplace": "Marketplace",
+    "blog": "Blog"
   },
   "deposits": {
     "load_error": "Impossible de charger les acomptes.",
@@ -127,5 +128,43 @@
     "payout_error": "Enregistrement du versement impossible.",
     "payout_done": "Versement enregistré pour {{salon}}.",
     "disabled_notice": "Acomptes en ligne désactivés sur ce serveur : aucune réservation ne demande de paiement. Définissez DEPOSITS_ENABLED=1 une fois les identifiants SATIM de production en place."
+  },
+  "blog": {
+    "title": "Articles du blog",
+    "description": "Chaque article a une page par langue traduite sur saloneo.app/blog.",
+    "new": "Nouvel article",
+    "edit_title": "Modifier l'article",
+    "empty": "Aucun article",
+    "empty_body": "Écrivez un premier article : il apparaît sur le blog dès qu'il est publié.",
+    "load_error": "Impossible de charger les articles.",
+    "delete": "Supprimer",
+    "delete_title": "Supprimer l'article ?",
+    "delete_confirm": "« {{title}} » sera retiré du blog dans toutes les langues. Cette action est définitive.",
+    "deleted": "Article supprimé.",
+    "delete_error": "Impossible de supprimer l'article.",
+    "saved": "Article enregistré.",
+    "save_error": "Impossible d'enregistrer l'article.",
+    "status": "Statut",
+    "status_draft": "Brouillon",
+    "status_published": "Publié",
+    "not_published": "Non publié",
+    "slug": "Adresse (slug)",
+    "slug_help": "Minuscules, chiffres et tirets ; la même dans toutes les langues.",
+    "cover": "Image de couverture (URL)",
+    "missing": "À traduire",
+    "required": "Obligatoire",
+    "fr_required": "Le français est obligatoire (titre et contenu). Les autres langues sont facultatives : une langue vide n'a pas de page.",
+    "meta_fallback": "Vide : le titre ou le résumé sera utilisé.",
+    "too_long": "trop long, Google coupera le texte",
+    "google_preview": "Aperçu dans Google",
+    "preview": "Aperçu",
+    "body_help": "## Titre · ### Sous-titre · - liste · **gras** · [lien](https://…) · une ligne vide entre deux paragraphes.",
+    "fields": {
+      "title": "Titre",
+      "metaTitle": "Titre SEO",
+      "metaDescription": "Méta-description",
+      "excerpt": "Résumé",
+      "body": "Contenu"
+    }
   }
 }

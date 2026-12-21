@@ -11,6 +11,7 @@ import {
 import api from '../../services/api';
 import { Badge, BadgeTone, EmptyState, IconButton, PageHeader, Panel, Segmented, StatGroup } from '../../components/ui';
 import AdminDeposits from './AdminDeposits';
+import AdminBlog from './AdminBlog';
 import AdminMarketplace from '../marketplace/admin/AdminMarketplace';
 
 const labelClass = 'block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1.5';
@@ -192,7 +193,7 @@ const AdminPage: React.FC = () => {
   const [showEditModal, setShowEditModal] = useState(false);
   const [sendingFeedback, setSendingFeedback] = useState<string | null>(null);
   // ?section=marketplace from the admin emails (disputes, applications, failed refunds)
-  const [section, setSection] = useState<'salons' | 'deposits' | 'marketplace'>(() => (new URLSearchParams(window.location.search).get('section') === 'marketplace' ? 'marketplace' : 'salons'));
+  const [section, setSection] = useState<'salons' | 'deposits' | 'marketplace' | 'blog'>(() => (new URLSearchParams(window.location.search).get('section') === 'marketplace' ? 'marketplace' : 'salons'));
 
   useEffect(() => {
     fetchUsers();
@@ -274,10 +275,10 @@ const AdminPage: React.FC = () => {
         className="mb-6"
         value={section}
         onChange={setSection}
-        options={[{ value: 'salons', label: t('sections.salons') }, { value: 'deposits', label: t('sections.deposits') }, { value: 'marketplace', label: t('sections.marketplace') }]}
+        options={[{ value: 'salons', label: t('sections.salons') }, { value: 'deposits', label: t('sections.deposits') }, { value: 'marketplace', label: t('sections.marketplace') }, { value: 'blog', label: t('sections.blog') }]}
       />
 
-      {section === 'deposits' ? <AdminDeposits /> : section === 'marketplace' ? <AdminMarketplace /> : <>
+      {section === 'deposits' ? <AdminDeposits /> : section === 'marketplace' ? <AdminMarketplace /> : section === 'blog' ? <AdminBlog /> : <>
 
       {platformStats && (
         <StatGroup

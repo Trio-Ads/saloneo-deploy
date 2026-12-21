@@ -77,7 +77,8 @@
   "sections": {
     "salons": "Salons",
     "deposits": "Deposits",
-    "marketplace": "Supplier marketplace"
+    "marketplace": "Supplier marketplace",
+    "blog": "Blog"
   },
   "deposits": {
     "load_error": "Deposits could not be loaded.",
@@ -127,5 +128,43 @@
     "payout_error": "The payout could not be recorded.",
     "payout_done": "Payout recorded for {{salon}}.",
     "disabled_notice": "Online deposits are off on this server: no booking asks for a payment. Set DEPOSITS_ENABLED=1 once the production SATIM credentials are in place."
+  },
+  "blog": {
+    "title": "Blog posts",
+    "description": "Each post has one page per translated language on saloneo.app/blog.",
+    "new": "New post",
+    "edit_title": "Edit post",
+    "empty": "No posts yet",
+    "empty_body": "Write a first post: it shows on the blog as soon as it is published.",
+    "load_error": "Couldn't load the posts.",
+    "delete": "Delete",
+    "delete_title": "Delete this post?",
+    "delete_confirm": "“{{title}}” will be removed from the blog in every language. This can't be undone.",
+    "deleted": "Post deleted.",
+    "delete_error": "Couldn't delete the post.",
+    "saved": "Post saved.",
+    "save_error": "Couldn't save the post.",
+    "status": "Status",
+    "status_draft": "Draft",
+    "status_published": "Published",
+    "not_published": "Not published",
+    "slug": "Address (slug)",
+    "slug_help": "Lowercase letters, digits and hyphens; the same in every language.",
+    "cover": "Cover image (URL)",
+    "missing": "To translate",
+    "required": "Required",
+    "fr_required": "French is required (title and content). Other languages are optional: an empty language has no page.",
+    "meta_fallback": "Empty: the title or the excerpt is used.",
+    "too_long": "too long, Google will cut it",
+    "google_preview": "Google preview",
+    "preview": "Preview",
+    "body_help": "## Heading · ### Subheading · - list · **bold** · [link](https://…) · a blank line between paragraphs.",
+    "fields": {
+      "title": "Title",
+      "metaTitle": "SEO title",
+      "metaDescription": "Meta description",
+      "excerpt": "Excerpt",
+      "body": "Content"
+    }
   }
 }

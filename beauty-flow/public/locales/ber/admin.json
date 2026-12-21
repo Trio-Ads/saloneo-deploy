@@ -77,7 +77,8 @@
   "sections": {
     "salons": "Isaluna",
     "deposits": "Lɛerbunat",
-    "marketplace": "Asuq n yimsewwqen"
+    "marketplace": "Asuq n yimsewwqen",
+    "blog": "Ablug"
   },
   "deposits": {
     "load_error": "D awezɣi asali n lɛerbunat.",
@@ -127,5 +128,43 @@
     "payout_error": "D awezɣi asekles n usiweḍ.",
     "payout_done": "Asiweḍ yettwasekles i {{salon}}.",
     "disabled_notice": "Lɛerbunat srid nsan deg uqeddac-a: ulac asqam ara yessutren axelleṣ. Sbedd DEPOSITS_ENABLED=1 mi ara heggint tnekcamin n SATIM n ufares."
+  },
+  "blog": {
+    "title": "Imagraden n ublug",
+    "description": "Yal amagrad ɣur-s asebter i yal tutlayt yettwasuqqlen deg saloneo.app/blog.",
+    "new": "Amagrad amaynut",
+    "edit_title": "Ẓreg amagrad",
+    "empty": "Ulac imagraden",
+    "empty_body": "Aru amagrad amezwaru: ad d-iban deg ublug mi ara yettwasuffeɣ.",
+    "load_error": "Ur zmireɣ ara ad d-saliɣ imagraden.",
+    "delete": "Kkes",
+    "delete_title": "Ad tekkseḍ amagrad-a?",
+    "delete_confirm": "«{{title}}» ad yettwakkes seg ublug deg tutlayin meṛṛa. Ur yettuɣal ara.",
+    "deleted": "Amagrad yettwakkes.",
+    "delete_error": "Ur zmireɣ ara ad kkseɣ amagrad.",
+    "saved": "Amagrad yettwasekles.",
+    "save_error": "Ur zmireɣ ara ad sekelseɣ amagrad.",
+    "status": "Addad",
+    "status_draft": "Arewway",
+    "status_published": "Yettwasuffeɣ",
+    "not_published": "Ur yettwasuffeɣ ara",
+    "slug": "Tansa (slug)",
+    "slug_help": "Isekkilen imeẓyanen, uṭṭunen d yijerriden; yiwet deg tutlayin meṛṛa.",
+    "cover": "Tugna n tduli (URL)",
+    "missing": "Ad yettwasuqqel",
+    "required": "Yettwaḥtam",
+    "fr_required": "Tafransist tettwaḥtam (azwel d ugbur). Tutlayin nniḍen d tifrayanin: tutlayt tilemt ulac ɣur-s asebter.",
+    "meta_fallback": "D ilem: ad yettwaseqdec uzwel neɣ agzul.",
+    "too_long": "ɣezzif aṭas, Google ad t-yegzem",
+    "google_preview": "Taskant deg Google",
+    "preview": "Taskant",
+    "body_help": "## Azwel · ### Azwel amaruz · - tabdart · **azuran** · [aseɣwen](https://…) · izirig ilem gar sin n yiseddaren.",
+    "fields": {
+      "title": "Azwel",
+      "metaTitle": "Azwel SEO",
+      "metaDescription": "Aglam SEO",
+      "excerpt": "Agzul",
+      "body": "Agbur"
+    }
   }
 }

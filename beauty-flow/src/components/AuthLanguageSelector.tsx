@@ -4,7 +4,7 @@ import { useTranslation } from 'react-i18next';
 import { LANG_KEY, localePath, publicLang, stripLang } from '../utils/locale';
 import { LanguageIcon } from '@heroicons/react/24/outline';
 
-const LANGUAGES: [string, string][] = [
+export const LANGUAGES: [string, string][] = [
   ['fr', 'Français'],
   ['ar', 'العربية'],
   ['en', 'English'],

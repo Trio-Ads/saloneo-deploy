@@ -203,7 +203,8 @@
       "faq": "FAQ",
       "rights": "All rights reserved.",
       "privacy": "Privacy",
-      "guides": "Guides"
+      "guides": "Guides",
+      "blog": "Blog"
     }
   },
   "directory": {
@@ -441,5 +442,20 @@
         ]
       }
     }
+  },
+  "blog": {
+    "h1": "The Saloneo blog",
+    "intro": "Tips, product news and real-world advice for running your hair salon, barbershop or beauty institute in Algeria.",
+    "empty": "No posts published yet. Check back soon.",
+    "read": "Read the post",
+    "back": "All posts",
+    "notFoundTitle": "This post doesn't exist",
+    "notFoundBody": "It may have been removed, or it isn't translated into this language yet.",
+    "otherLangs": "Also available in:",
+    "loading": "Loading…",
+    "related": "Read next",
+    "ctaTitle": "Try Saloneo in your salon",
+    "ctaBody": "Free plan, no bank card. Your booking page can be online today.",
+    "ctaButton": "Create my salon"
   }
 }

@@ -203,7 +203,8 @@
       "faq": "Preguntas frecuentes",
       "rights": "Todos los derechos reservados.",
       "privacy": "Privacidad",
-      "guides": "Guías"
+      "guides": "Guías",
+      "blog": "Blog"
     }
   },
   "directory": {
@@ -441,5 +442,20 @@
         ]
       }
     }
+  },
+  "blog": {
+    "h1": "El blog de Saloneo",
+    "intro": "Consejos, novedades y experiencias reales para hacer funcionar su peluquería, barbería o salón de belleza en Argelia.",
+    "empty": "Todavía no hay artículos publicados. Vuelva pronto.",
+    "read": "Leer el artículo",
+    "back": "Todos los artículos",
+    "notFoundTitle": "Este artículo no existe",
+    "notFoundBody": "Puede que se haya retirado o que aún no esté traducido a este idioma.",
+    "otherLangs": "También disponible en:",
+    "loading": "Cargando…",
+    "related": "Siga leyendo",
+    "ctaTitle": "Pruebe Saloneo en su salón",
+    "ctaBody": "Plan gratuito, sin tarjeta bancaria. Su página de reservas puede estar en línea hoy mismo.",
+    "ctaButton": "Crear mi salón"
   }
 }

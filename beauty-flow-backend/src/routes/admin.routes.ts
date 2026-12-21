@@ -10,6 +10,7 @@ import {
 import {
   createPayout, depositEvents, exportBalancesCsv, getBalances, listPayouts, markRefunded, retryRefund, updateDepositSettings,
 } from '../controllers/deposit.controller';
+import * as blog from '../controllers/blog.controller';
 
 const router = Router();
 
@@ -60,5 +61,14 @@ router.put('/deposits/settings', updateDepositSettings);
 router.get('/deposits/:id/events', depositEvents);
 router.post('/deposits/:id/refund', retryRefund);
 router.post('/deposits/:id/mark-refunded', markRefunded);
+
+/**
+ * Blog posts (all statuses, all translations).
+ * @access Admin only
+ */
+router.get('/blog', blog.adminList);
+router.post('/blog', blog.create);
+router.put('/blog/:id', blog.update);
+router.delete('/blog/:id', blog.remove);
 
 export default router;

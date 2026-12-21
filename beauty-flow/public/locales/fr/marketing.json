@@ -203,7 +203,8 @@
       "faq": "Questions fréquentes",
       "rights": "Tous droits réservés.",
       "privacy": "Confidentialité",
-      "guides": "Guides"
+      "guides": "Guides",
+      "blog": "Blog"
     }
   },
   "directory": {
@@ -441,5 +442,20 @@
         ]
       }
     }
+  },
+  "blog": {
+    "h1": "Le blog Saloneo",
+    "intro": "Conseils, nouveautés et retours d'expérience pour faire tourner votre salon de coiffure, barbier ou institut de beauté en Algérie.",
+    "empty": "Aucun article publié pour l'instant. Revenez bientôt.",
+    "read": "Lire l'article",
+    "back": "Tous les articles",
+    "notFoundTitle": "Cet article n'existe pas",
+    "notFoundBody": "Il a peut-être été retiré, ou il n'est pas encore traduit dans cette langue.",
+    "otherLangs": "Aussi disponible en :",
+    "loading": "Chargement…",
+    "related": "À lire aussi",
+    "ctaTitle": "Essayez Saloneo dans votre salon",
+    "ctaBody": "Plan gratuit, sans carte bancaire. Votre page de réservation peut être en ligne aujourd'hui.",
+    "ctaButton": "Créer mon salon"
   }
 }

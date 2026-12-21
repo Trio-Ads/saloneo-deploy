@@ -77,7 +77,8 @@
   "sections": {
     "salons": "Salones",
     "deposits": "Señales",
-    "marketplace": "Marketplace de proveedores"
+    "marketplace": "Marketplace de proveedores",
+    "blog": "Blog"
   },
   "deposits": {
     "load_error": "No se han podido cargar las señales.",
@@ -127,5 +128,43 @@
     "payout_error": "No se ha podido registrar el pago.",
     "payout_done": "Pago registrado para {{salon}}.",
     "disabled_notice": "Las señales en línea están desactivadas en este servidor: ninguna reserva pide pago. Define DEPOSITS_ENABLED=1 cuando estén listas las credenciales SATIM de producción."
+  },
+  "blog": {
+    "title": "Artículos del blog",
+    "description": "Cada artículo tiene una página por idioma traducido en saloneo.app/blog.",
+    "new": "Nuevo artículo",
+    "edit_title": "Editar el artículo",
+    "empty": "Ningún artículo",
+    "empty_body": "Escriba un primer artículo: aparece en el blog en cuanto se publica.",
+    "load_error": "No se han podido cargar los artículos.",
+    "delete": "Eliminar",
+    "delete_title": "¿Eliminar este artículo?",
+    "delete_confirm": "«{{title}}» se retirará del blog en todos los idiomas. Esta acción es definitiva.",
+    "deleted": "Artículo eliminado.",
+    "delete_error": "No se ha podido eliminar el artículo.",
+    "saved": "Artículo guardado.",
+    "save_error": "No se ha podido guardar el artículo.",
+    "status": "Estado",
+    "status_draft": "Borrador",
+    "status_published": "Publicado",
+    "not_published": "No publicado",
+    "slug": "Dirección (slug)",
+    "slug_help": "Minúsculas, cifras y guiones; la misma en todos los idiomas.",
+    "cover": "Imagen de portada (URL)",
+    "missing": "Por traducir",
+    "required": "Obligatorio",
+    "fr_required": "El francés es obligatorio (título y contenido). Los demás idiomas son opcionales: un idioma vacío no tiene página.",
+    "meta_fallback": "Vacío: se usará el título o el resumen.",
+    "too_long": "demasiado largo, Google lo cortará",
+    "google_preview": "Vista previa en Google",
+    "preview": "Vista previa",
+    "body_help": "## Título · ### Subtítulo · - lista · **negrita** · [enlace](https://…) · una línea vacía entre dos párrafos.",
+    "fields": {
+      "title": "Título",
+      "metaTitle": "Título SEO",
+      "metaDescription": "Metadescripción",
+      "excerpt": "Resumen",
+      "body": "Contenido"
+    }
   }
 }

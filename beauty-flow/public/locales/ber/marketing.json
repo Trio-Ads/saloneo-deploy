@@ -203,7 +203,8 @@
       "faq": "Isteqsiyen yettuɣalen",
       "rights": "Akk izerfan ttwaḥerzen.",
       "privacy": "Tabaḍnit",
-      "guides": "Imniren"
+      "guides": "Imniren",
+      "blog": "Ablug"
     }
   },
   "directory": {
@@ -441,5 +442,20 @@
         ]
       }
     }
+  },
+  "blog": {
+    "h1": "Ablug n Saloneo",
+    "intro": "Iwellihen, isallen d tirmitin i usefrek n usalun-ik n ucebbeḥ, n tḥeffaft neɣ n ccbaḥa di Lezzayer.",
+    "empty": "Ulac imagraden yettwasuffɣen akka tura. Uɣal-d ticki.",
+    "read": "Ɣeṛ amagrad",
+    "back": "Imagraden meṛṛa",
+    "notFoundTitle": "Amagrad-a ulac-it",
+    "notFoundBody": "Ahat yettwakkes, neɣ mazal ur yettwasuqqel ara ɣer tutlayt-a.",
+    "otherLangs": "Yella daɣen s:",
+    "loading": "Asali…",
+    "related": "Ɣeṛ daɣen",
+    "ctaTitle": "Ɛreḍ Saloneo deg usalun-ik",
+    "ctaBody": "Aɣawas Baṭel, war takarḍa n lbanka. Asebter-ik n uḥeǧǧez yezmer ad yili srid ass-a.",
+    "ctaButton": "Rnu asalun-iw"
   }
 }

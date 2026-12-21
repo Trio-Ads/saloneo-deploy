@@ -10,11 +10,13 @@ import { WILAYAS, wilayaSlug } from '../utils/wilayas';
 import { siteUrl } from '../utils/siteUrl';
 import { PLAN_LIMITS } from '../middleware/checkLimits';
 import { DURATION_DISCOUNTS, PlanType, PriceCalculator, SubscriptionDuration } from '../utils/priceCalculator';
+import { LANGS, Lang } from '../utils/langs';
+import { BlogPost } from '../models/BlogPost';
+import { BlogDoc, PublicPost, blogLangs, findPublished, publicPost, publishedList } from '../controllers/blog.controller';
 
 /** Server-side head + crawlable snapshot for the SPA shell, robots.txt and sitemap.xml. */
 
-export const LANGS = ['fr', 'en', 'ar', 'ber', 'es', 'pt', 'tr'] as const;
-type Lang = (typeof LANGS)[number];
+export { LANGS };
 const OG_LOCALES: Record<Lang, string> = { fr: 'fr_DZ', en: 'en_US', ar: 'ar_DZ', ber: 'ber_DZ', es: 'es_ES', pt: 'pt_PT', tr: 'tr_TR' };
 const LANG_NAMES: Record<Lang, string> = { fr: 'Français', en: 'English', ar: 'العربية', ber: 'Tamaziɣt', es: 'Español', pt: 'Português', tr: 'Türkçe' };
 const DEFAULT_PRIVACY = 'dz'; // mirrors DEFAULT_PRIVACY_POLICY in beauty-flow/src/features/marketing/privacy.ts
@@ -74,9 +76,14 @@ export interface Page {
   path?: string;
   /** Has the 7 language versions (hreflang). */
   localized?: boolean;
+  /** Languages it exists in when not all 7 (blog posts). */
+  langs?: readonly Lang[];
   robots?: string;
   type?: 'website' | 'article';
   image?: string;
+  /** ISO dates, article pages. */
+  published?: string;
+  modified?: string;
   jsonLd?: object[];
   /** Snapshot inside #root, already escaped; React replaces it on mount. */
   body?: string;
@@ -118,6 +125,7 @@ export async function resolvePage(rawPath: string): Promise<Page> {
   if (seg[0] === 'privacy' && seg.length <= 2) return privacy(lng, seg[1]);
   if (seg[0] === 'salons' && seg.length <= 3) return directory(lng, seg[1], seg[2]);
   if (seg[0] === 'guides' && seg.length <= 2) return seg[1] ? guide(lng, seg[1]) : guides(lng);
+  if (seg[0] === 'blog' && seg.length <= 2) return seg[1] ? blogPostPage(lng, await findPublished(seg[1]).then((d) => d && publicPost(d, lng))) : blog(lng);
   if (m) return notFound(lng); // the other routes have no language prefix
   if (seg[0] === 'salon' && seg.length === 2 && seg[1]) return salon(seg[1]);
   if (PRIVATE_ROUTES.some((re) => re.test(p))) return { status: 200, lng, ...meta(), robots: 'noindex,nofollow' };
@@ -127,14 +135,15 @@ export async function resolvePage(rawPath: string): Promise<Page> {
 
 // ---- snapshot pieces ----
 const link = (href: string, label: string, attrs = '') => `<a href="${esc(href)}"${attrs}>${esc(label)}</a>`;
-function nav(lng: Lang, p?: string) {
+function nav(lng: Lang, p?: string, available: readonly Lang[] = LANGS) {
   const items = [
     link(localePath(lng, '/'), 'Saloneo'),
     link(localePath(lng, '/pricing'), txt(lng, 'marketing', 'site.nav.pricing') || 'Tarifs'),
     link(localePath(lng, '/salons'), txt(lng, 'marketing', 'site.nav.directory') || 'Salons'),
     link(localePath(lng, '/guides'), txt(lng, 'guides', 'index.h1') || 'Guides'),
+    link(localePath(lng, '/blog'), txt(lng, 'marketing', 'site.footer.blog') || 'Blog'),
   ];
-  const langs = p === undefined ? '' : `<ul>${LANGS.map((l) => `<li>${link(localePath(l, p), LANG_NAMES[l], ` hreflang="${l}" lang="${l}"`)}</li>`).join('')}</ul>`;
+  const langs = p === undefined ? '' : `<ul>${available.map((l) => `<li>${link(localePath(l, p), LANG_NAMES[l], ` hreflang="${l}" lang="${l}"`)}</li>`).join('')}</ul>`;
   return `<nav>${items.join(' · ')}${langs}</nav>`;
 }
 const wrap = (inner: string) => `<div style="max-width:44rem;margin:0 auto;padding:2rem 1rem;font:16px/1.6 system-ui,sans-serif;color:#374151">${inner}</div>`;
@@ -143,7 +152,7 @@ const paragraphs = (list: unknown) => (Array.isArray(list) ? list.map((x) => `<p
 function page(lng: Lang, p: string, head: { title: string; description: string }, h1: string, intro: string, extra = '', more: Partial<Page> = {}): Page {
   return {
     status: 200, lng, ...head, path: p, localized: true,
-    body: wrap(`${nav(lng, p)}<h1>${esc(h1 || head.title)}</h1>${intro ? `<p>${esc(intro)}</p>` : ''}${extra}`),
+    body: wrap(`${nav(lng, p, more.langs)}<h1>${esc(h1 || head.title)}</h1>${intro ? `<p>${esc(intro)}</p>` : ''}${extra}`),
     ...more,
   };
 }
@@ -217,6 +226,67 @@ function guide(lng: Lang, slug: string): Page {
         { '@type': 'ListItem', position: 1, name: 'Saloneo', item: siteUrl() + localePath(lng, '/') },
         { '@type': 'ListItem', position: 2, name: guidesTitle, item: siteUrl() + localePath(lng, '/guides') },
         { '@type': 'ListItem', position: 3, name: a.title, item: url },
+      ] },
+    ],
+  });
+}
+
+// ---- blog: posts from the database, body in a Markdown subset ----
+const SAFE_HREF = /^(https?:\/\/|\/)/i; // http(s) or site-relative; anything else (javascript:, data:…) stays plain text
+const inline = (s: string) => esc(s)
+  .replace(/\*\*(.+?)\*\*/g, (_m, b) => `<strong>${b}</strong>`)
+  .replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (m, label, href) => (SAFE_HREF.test(href) ? `<a href="${href}">${label}</a>` : label));
+
+/** `## ` h2, `### ` h3, `- ` list items, **bold**, [text](url), blank-line paragraphs; everything else is text (escaped). */
+export function renderMarkdown(md: string): string {
+  const out: string[] = [];
+  let para: string[] = [];
+  let list: string[] = [];
+  const flush = () => {
+    if (para.length) out.push(`<p>${inline(para.join(' '))}</p>`);
+    if (list.length) out.push(`<ul>${list.map((i) => `<li>${inline(i)}</li>`).join('')}</ul>`);
+    para = []; list = [];
+  };
+  for (const raw of String(md || '').split(/\r?\n/)) {
+    const line = raw.trim();
+    const h = /^(#{2,3}) (.+)$/.exec(line);
+    if (!line || h) flush();
+    if (h) out.push(`<h${h[1].length}>${inline(h[2])}</h${h[1].length}>`);
+    else if (line.startsWith('- ')) { if (para.length) flush(); list.push(line.slice(2)); }
+    else if (line) { if (list.length) flush(); para.push(line); }
+  }
+  flush();
+  return out.join('');
+}
+
+const blogTitle = (lng: Lang) => txt(lng, 'marketing', 'blog.h1') || 'Blog'; // keys of beauty-flow/src/features/blog
+
+async function blog(lng: Lang): Promise<Page> {
+  const list = (await publishedList(lng))
+    .map((p) => `<li>${link(localePath(lng, `/blog/${p.slug}`), p.title)}${p.excerpt ? ` — ${esc(p.excerpt)}` : ''}</li>`).join('');
+  const head = seoMeta(lng, 'blog', 'Blog | Saloneo', 'Conseils et actualités pour les salons de beauté, coiffure et esthétique — Saloneo.');
+  return page(lng, '/blog', head, blogTitle(lng), txt(lng, 'marketing', 'blog.intro') || head.description, list && `<ul>${list}</ul>`);
+}
+
+/** Post page from its public data (null: no such post in that language); pure so it can be checked without a database. */
+export function blogPostPage(lng: Lang, post: PublicPost | null): Page {
+  if (!post) return notFound(lng);
+  const p = `/blog/${post.slug}`;
+  const url = siteUrl() + localePath(lng, p);
+  const image = absolute(post.coverImage);
+  const published = post.publishedAt && new Date(post.publishedAt).toISOString();
+  const modified = post.updatedAt && new Date(post.updatedAt).toISOString();
+  const description = post.metaDescription || post.excerpt || '';
+  return page(lng, p, { title: post.metaTitle || post.title, description }, post.title, post.excerpt || '', `<article>${renderMarkdown(post.body)}</article>`, {
+    type: 'article', langs: post.langs, image, published, modified,
+    jsonLd: [
+      { '@context': 'https://schema.org', '@type': 'BlogPosting', headline: post.title, description, datePublished: published, dateModified: modified || published,
+        inLanguage: lng, image: image || `${siteUrl()}/images/og-cover.png`, author: organization(), publisher: organization(),
+        mainEntityOfPage: { '@type': 'WebPage', '@id': url }, url },
+      { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Saloneo', item: siteUrl() + localePath(lng, '/') },
+        { '@type': 'ListItem', position: 2, name: blogTitle(lng), item: siteUrl() + localePath(lng, '/blog') },
+        { '@type': 'ListItem', position: 3, name: post.title, item: url },
       ] },
     ],
   });
@@ -328,7 +398,7 @@ export function renderPage(html: string, p: Page): string {
     p.robots && `<meta name="robots" content="${p.robots}">`,
     url && `<link rel="canonical" href="${esc(url)}">`,
     ...(p.localized && p.path !== undefined
-      ? [...LANGS.map((l) => `<link rel="alternate" hreflang="${l}" href="${esc(base + localePath(l, p.path!))}">`),
+      ? [...(p.langs || LANGS).map((l) => `<link rel="alternate" hreflang="${l}" href="${esc(base + localePath(l, p.path!))}">`),
         `<link rel="alternate" hreflang="x-default" href="${esc(base + p.path)}">`]
       : []),
     `<meta property="og:type" content="${p.type || 'website'}">`,
@@ -336,6 +406,8 @@ export function renderPage(html: string, p: Page): string {
     `<meta property="og:title" content="${esc(p.title)}">`,
     `<meta property="og:description" content="${esc(p.description)}">`,
     url && `<meta property="og:url" content="${esc(url)}">`,
+    p.published && `<meta property="article:published_time" content="${esc(p.published)}">`,
+    p.modified && `<meta property="article:modified_time" content="${esc(p.modified)}">`,
     `<meta property="og:image" content="${esc(image)}">`,
     cover && '<meta property="og:image:width" content="1200">',
     cover && '<meta property="og:image:height" content="630">',
@@ -384,12 +456,12 @@ export const robots = (_req: Request, res: Response): void => {
   ].join('\n'));
 };
 
-/** GET /sitemap.xml — every language version of the marketing pages, guides and directory filters, then every listed salon. */
+/** GET /sitemap.xml — every language version of the marketing pages, guides, directory filters and blog posts, then every listed salon. */
 export const sitemap = async (_req: Request, res: Response): Promise<void> => {
   try {
     const base = siteUrl();
     const cards = await listedCards();
-    const localized = new Set(['/', '/pricing', '/privacy', '/salons', '/guides']);
+    const localized = new Set(['/', '/pricing', '/privacy', '/salons', '/guides', '/blog']);
     for (const c of Object.keys(tr('fr', 'marketing', 'privacy.policies') || {})) if (c !== DEFAULT_PRIVACY) localized.add(`/privacy/${c}`);
     for (const s of guideSlugs()) localized.add(`/guides/${s}`);
     for (const c of cards) {
@@ -398,9 +470,15 @@ export const sitemap = async (_req: Request, res: Response): Promise<void> => {
       localized.add(`/salons/${c.wilayaSlug}`);
       for (const k of c.categories) localized.add(`/salons/${c.wilayaSlug}/${k}`);
     }
-    const alternates = (p: string) => [...LANGS.map((l) => [l, base + localePath(l, p)]), ['x-default', base + p]]
+    const alternates = (p: string, langs: readonly Lang[] = LANGS) => [...langs.map((l) => [l, base + localePath(l, p)]), ['x-default', base + p]]
       .map(([l, href]) => `    <xhtml:link rel="alternate" hreflang="${l}" href="${xml(href)}"/>`).join('\n');
     const urls = [...localized].flatMap((p) => LANGS.map((l) => `  <url><loc>${xml(base + localePath(l, p))}</loc>\n${alternates(p)}\n  </url>`));
+    const posts = await BlogPost.find({ status: 'published' }).select('slug translations updatedAt').lean<BlogDoc[]>();
+    for (const post of posts) {
+      const p = `/blog/${post.slug}`, langs = blogLangs(post);
+      const lastmod = post.updatedAt ? `\n    <lastmod>${new Date(post.updatedAt).toISOString()}</lastmod>` : '';
+      for (const l of langs) urls.push(`  <url><loc>${xml(base + localePath(l, p))}</loc>${lastmod}\n${alternates(p, langs)}\n  </url>`);
+    }
     for (const c of cards) urls.push(`  <url><loc>${xml(salonUrl(c.slug))}</loc></url>`);
     res.type('application/xml').set('Cache-Control', 'public, max-age=3600').send(
       '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'

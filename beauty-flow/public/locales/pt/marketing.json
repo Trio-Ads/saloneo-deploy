@@ -203,7 +203,8 @@
       "faq": "Perguntas frequentes",
       "rights": "Todos os direitos reservados.",
       "privacy": "Privacidade",
-      "guides": "Guias"
+      "guides": "Guias",
+      "blog": "Blog"
     }
   },
   "directory": {
@@ -441,5 +442,20 @@
         ]
       }
     }
+  },
+  "blog": {
+    "h1": "O blog Saloneo",
+    "intro": "Conselhos, novidades e experiências reais para gerir o seu cabeleireiro, barbearia ou instituto de beleza na Argélia.",
+    "empty": "Ainda não há artigos publicados. Volte em breve.",
+    "read": "Ler o artigo",
+    "back": "Todos os artigos",
+    "notFoundTitle": "Este artigo não existe",
+    "notFoundBody": "Pode ter sido retirado ou ainda não estar traduzido para esta língua.",
+    "otherLangs": "Também disponível em:",
+    "loading": "A carregar…",
+    "related": "Continue a ler",
+    "ctaTitle": "Experimente o Saloneo no seu salão",
+    "ctaBody": "Plano gratuito, sem cartão bancário. A sua página de reservas pode estar online hoje.",
+    "ctaButton": "Criar o meu salão"
   }
 }
