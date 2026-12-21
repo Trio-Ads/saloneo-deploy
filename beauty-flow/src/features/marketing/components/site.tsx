@@ -19,18 +19,18 @@ export function SiteNav() {
   const lp = useLocalePath();
   const [open, setOpen] = useState(false);
   const loggedIn = !!localStorage.getItem('token');
-  const links = [[lp('/#features'), t('nav.features')], [lp('/pricing'), t('nav.pricing')], [lp('/salons'), t('nav.directory')]];
+  const links = [[lp('/#features'), t('nav.features')], [lp('/pricing'), t('nav.pricing')], [lp('/salons'), t('nav.directory')], [lp('/blog'), t('footer.blog')]];
 
   return (
     <header className="fixed inset-x-0 top-0 z-50 border-b border-gray-200 bg-white dark:border-gray-800 dark:bg-[#0F1419]">
       <nav className={clsx(container, 'flex h-16 items-center justify-between gap-4')}>
         <Link to={lp('/')} aria-label="Saloneo" className="shrink-0"><SaloneoLogo size="sm" /></Link>
-        <div className="hidden md:flex items-center gap-1">
+        <div className="hidden lg:flex items-center gap-1">
           {links.map(([href, label]) => (
             <a key={href} href={href} className="rounded-lg px-3 py-2 text-sm font-medium text-gray-600 transition-colors duration-150 ease-out hover:text-gray-900 dark:text-gray-300 dark:hover:text-gray-50">{label}</a>
           ))}
         </div>
-        <div className="hidden md:flex items-center gap-2">
+        <div className="hidden lg:flex items-center gap-2">
           <AuthLanguageSelector />
           {loggedIn ? (
             <Link to="/dashboard" className="btn-primary">{t('nav.dashboard')}</Link>
@@ -41,12 +41,12 @@ export function SiteNav() {
             </>
           )}
         </div>
-        <IconButton label={t('nav.menu')} className="md:hidden size-10" aria-expanded={open} onClick={() => setOpen(!open)}>
+        <IconButton label={t('nav.menu')} className="lg:hidden size-10" aria-expanded={open} onClick={() => setOpen(!open)}>
           {open ? <XMarkIcon className="size-6" /> : <Bars3Icon className="size-6" />}
         </IconButton>
       </nav>
       {open && (
-        <div className="md:hidden border-t border-gray-200 bg-white px-4 pb-5 pt-2 dark:border-gray-800 dark:bg-[#0F1419]">
+        <div className="lg:hidden border-t border-gray-200 bg-white px-4 pb-5 pt-2 dark:border-gray-800 dark:bg-[#0F1419]">
           {links.map(([href, label]) => (
             <a key={href} href={href} onClick={() => setOpen(false)} className="block rounded-lg px-2 py-3 text-base font-medium text-gray-900 dark:text-gray-50">{label}</a>
           ))}
