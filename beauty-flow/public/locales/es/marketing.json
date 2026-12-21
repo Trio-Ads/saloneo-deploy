@@ -21,7 +21,8 @@
       "captionAdmin": "Arriba: su panel.",
       "captionSalon": "A la derecha: la página donde sus clientes reservan.",
       "altDashboard": "Panel de Saloneo: citas del día, ingresos, equipo",
-      "altSalon": "Página de reservas de un salón, vista en un teléfono"
+      "altSalon": "Página de reservas de un salón, vista en un teléfono",
+      "eyebrow": "Software de gestión para peluquerías y salones de belleza en Argelia"
     },
     "trades": {
       "lead": "Para",
@@ -147,7 +148,8 @@
       "compareTitle": "Comparar los planes",
       "feature": "Plan",
       "enterprise": "¿Varios salones o necesidades específicas? El plan Empresa es bajo presupuesto.",
-      "contactUs": "Escríbanos"
+      "contactUs": "Escríbanos",
+      "eyebrow": "Precios del software de gestión de salones"
     },
     "faq": {
       "title": "Preguntas frecuentes",
@@ -200,14 +202,15 @@
       "register": "Crear una cuenta",
       "faq": "Preguntas frecuentes",
       "rights": "Todos los derechos reservados.",
-      "privacy": "Privacidad"
+      "privacy": "Privacidad",
+      "guides": "Guías"
     }
   },
   "directory": {
     "nav": "Directorio de salones",
     "breadcrumb": "Ruta de navegación",
     "heading": {
-      "all": "Encuentra un salón y reserva en línea",
+      "all": "Peluquerías y salones de belleza en Argelia: reserva en línea",
       "wilaya": "Salones de belleza en {{wilaya}}",
       "category": "{{what}} en Argelia",
       "both": "{{what}} en {{wilaya}}"
@@ -285,6 +288,11 @@
       "salonTitleShort": "{{name}} | Reserva en línea",
       "salonDescription": "Reserva en línea en {{name}}, {{city}}: servicios, precios y disponibilidad.",
       "salonDescriptionShort": "Reserva en línea en {{name}}: servicios, precios y disponibilidad."
+    },
+    "intro": {
+      "wilaya": "Peluquería, barbería, uñas, estética: los salones de {{wilaya}} inscritos en Saloneo, con sus precios, opiniones y próximos huecos libres.",
+      "category": "{{what}} en toda Argelia: compara servicios, precios y opiniones, y reserva tu cita en línea en segundos.",
+      "both": "{{what}} en {{wilaya}}: compara servicios, precios y opiniones, y reserva tu hora en línea sin llamar."
     }
   },
   "privacy": {

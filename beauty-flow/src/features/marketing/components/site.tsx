@@ -8,6 +8,7 @@ import SaloneoLogo from '../../../components/SaloneoLogo';
 import AuthLanguageSelector from '../../../components/AuthLanguageSelector';
 import { Badge, IconButton, Segmented } from '../../../components/ui';
 import { formatPrice } from '../../../utils/currency';
+import { useLocalePath } from '../../../utils/locale';
 import { PlanType, PLAN_LIMITS, DURATION_PRICES, DURATION_DISCOUNTS } from '../../subscription/types';
 
 export const CONTACT_EMAIL = 'contact@saloneo.app';
@@ -15,14 +16,15 @@ export const container = 'mx-auto max-w-7xl px-4 sm:px-6 lg:px-8';
 
 export function SiteNav() {
   const { t } = useTranslation('marketing', { keyPrefix: 'site' });
+  const lp = useLocalePath();
   const [open, setOpen] = useState(false);
   const loggedIn = !!localStorage.getItem('token');
-  const links = [['/#features', t('nav.features')], ['/pricing', t('nav.pricing')], ['/salons', t('nav.directory')]];
+  const links = [[lp('/#features'), t('nav.features')], [lp('/pricing'), t('nav.pricing')], [lp('/salons'), t('nav.directory')]];
 
   return (
     <header className="fixed inset-x-0 top-0 z-50 border-b border-gray-200 bg-white dark:border-gray-800 dark:bg-[#0F1419]">
       <nav className={clsx(container, 'flex h-16 items-center justify-between gap-4')}>
-        <Link to="/" aria-label="Saloneo" className="shrink-0"><SaloneoLogo size="sm" /></Link>
+        <Link to={lp('/')} aria-label="Saloneo" className="shrink-0"><SaloneoLogo size="sm" /></Link>
         <div className="hidden md:flex items-center gap-1">
           {links.map(([href, label]) => (
             <a key={href} href={href} className="rounded-lg px-3 py-2 text-sm font-medium text-gray-600 transition-colors duration-150 ease-out hover:text-gray-900 dark:text-gray-300 dark:hover:text-gray-50">{label}</a>
@@ -67,6 +69,7 @@ export function SiteNav() {
 
 export function SiteFooter() {
   const { t } = useTranslation('marketing', { keyPrefix: 'site' });
+  const lp = useLocalePath();
   const col = 'space-y-2 text-sm text-gray-600 dark:text-gray-400';
   const link = 'transition-colors duration-150 ease-out hover:text-gray-900 dark:hover:text-gray-50';
   return (
@@ -79,10 +82,11 @@ export function SiteFooter() {
         <div>
           <p className="text-sm font-semibold text-gray-900 dark:text-gray-50">{t('footer.product')}</p>
           <ul className={clsx(col, 'mt-3')}>
-            <li><a href="/#features" className={link}>{t('nav.features')}</a></li>
-            <li><Link to="/pricing" className={link}>{t('nav.pricing')}</Link></li>
-            <li><a href="/pricing#faq" className={link}>{t('footer.faq')}</a></li>
-            <li><Link to="/salons" className={link}>{t('nav.directory')}</Link></li>
+            <li><a href={lp('/#features')} className={link}>{t('nav.features')}</a></li>
+            <li><Link to={lp('/pricing')} className={link}>{t('nav.pricing')}</Link></li>
+            <li><a href={lp('/pricing#faq')} className={link}>{t('footer.faq')}</a></li>
+            <li><Link to={lp('/salons')} className={link}>{t('nav.directory')}</Link></li>
+            <li><Link to={lp('/guides')} className={link}>{t('footer.guides')}</Link></li>
           </ul>
         </div>
         <div>
@@ -96,7 +100,7 @@ export function SiteFooter() {
           <p className="text-sm font-semibold text-gray-900 dark:text-gray-50">{t('footer.contact')}</p>
           <ul className={clsx(col, 'mt-3')}>
             <li><a href={`mailto:${CONTACT_EMAIL}`} className={link}>{CONTACT_EMAIL}</a></li>
-            <li><Link to="/privacy" className={link}>{t('footer.privacy')}</Link></li>
+            <li><Link to={lp('/privacy')} className={link}>{t('footer.privacy')}</Link></li>
           </ul>
         </div>
       </div>

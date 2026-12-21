@@ -9,6 +9,9 @@ import { formatPrice } from '../../../utils/currency';
 import { PlanType, DURATION_PRICES } from '../../subscription/types';
 import { allTemplates } from '../../templates';
 import DirectoryShowcase from '../../directory/DirectoryShowcase';
+import { useLocalePath } from '../../../utils/locale';
+import { useSeoMeta } from '../../directory/seo';
+import Faq from '../../guides/Faq';
 import { SiteNav, SiteFooter, BrowserFrame, PhoneFrame, PlanCards, BillingToggle, Billing, CONTACT_EMAIL, container } from '../components/site';
 
 const IMG = '/images/marketing';
@@ -16,6 +19,8 @@ const IMG = '/images/marketing';
 const LandingPage: React.FC = () => {
   const { t } = useTranslation('marketing', { keyPrefix: 'site' });
   const navigate = useNavigate();
+  const lp = useLocalePath();
+  useSeoMeta('home');
   const { stats } = usePublicStats();
   const [email, setEmail] = useState('');
   const [loading, setLoading] = useState(false);
@@ -56,6 +61,7 @@ const LandingPage: React.FC = () => {
         <section className="pt-28 sm:pt-36">
           <div className={clsx(container, 'grid gap-8 lg:grid-cols-12 lg:items-end')}>
             <h1 className="lg:col-span-7 font-display text-[2.5rem] leading-[1.05] sm:text-6xl lg:text-[4.25rem] font-semibold tracking-[-0.035em] text-gray-900 dark:text-gray-50">
+              <span className="mb-4 block font-sans text-sm font-semibold leading-snug tracking-normal text-orange-600 sm:text-base dark:text-orange-400">{t('hero.eyebrow')}</span>{' '}
               {t('hero.title')}
             </h1>
             <div className="lg:col-span-5 lg:pb-2">
@@ -77,7 +83,7 @@ const LandingPage: React.FC = () => {
                 </button>
               </form>
               <p className="mt-3 text-sm text-gray-500 dark:text-gray-400">
-                {t('hero.note')} · <Link to="/pricing" className="font-medium text-gray-900 underline decoration-gray-300 underline-offset-4 hover:decoration-gray-900 dark:text-gray-50">{t('hero.secondary')}</Link>
+                {t('hero.note')} · <Link to={lp('/pricing')} className="font-medium text-gray-900 underline decoration-gray-300 underline-offset-4 hover:decoration-gray-900 dark:text-gray-50">{t('hero.secondary')}</Link>
               </p>
             </div>
           </div>
@@ -211,7 +217,7 @@ const LandingPage: React.FC = () => {
             <div className="mt-10"><PlanCards billing={billing} /></div>
             <div className="mt-8 flex flex-col gap-3 text-sm text-gray-600 sm:flex-row sm:items-center sm:justify-between dark:text-gray-400">
               <p>{t('pricing.startFree')} {t('pricing.payment')}</p>
-              <Link to="/pricing" className="inline-flex items-center gap-1 font-semibold text-orange-600 hover:text-orange-700 dark:text-orange-400">
+              <Link to={lp('/pricing')} className="inline-flex items-center gap-1 font-semibold text-orange-600 hover:text-orange-700 dark:text-orange-400">
                 {t('pricing.compare')} <ArrowRightIcon className="size-4 rtl:rotate-180" />
               </Link>
             </div>
@@ -230,6 +236,8 @@ const LandingPage: React.FC = () => {
             </div>
           </div>
         </section>
+
+        <Faq />
 
         {/* Closing call to action */}
         <section className="bg-orange-500">

@@ -1,0 +1,244 @@
+{
+  "index": {
+    "title": "Guides pour gérer un salon de beauté en Algérie | Saloneo",
+    "description": "Conseils pratiques pour les salons de coiffure et instituts en Algérie : logiciel de gestion, rendez-vous manqués, réservation en ligne, planning et visibilité.",
+    "h1": "Guides pour les salons",
+    "intro": "Des conseils concrets pour les gérantes et gérants de salons de coiffure, barbiers, onglerie et instituts de beauté en Algérie : mieux remplir l'agenda, perdre moins de rendez-vous et se faire trouver par de nouvelles clientes."
+  },
+  "articles": {
+    "choisir-logiciel-gestion-salon": {
+      "title": "Logiciel de gestion de salon en Algérie : bien choisir",
+      "description": "Agenda, fichier clients, équipe, prix en dinars, paiement CIB ou Edahabia : les critères pour choisir un logiciel de gestion adapté à votre salon en Algérie.",
+      "sections": [
+        {
+          "h2": "Ce qu'un logiciel doit régler au quotidien",
+          "paragraphs": [
+            "Un salon de coiffure ou un institut de beauté tourne autour de trois choses : un agenda fiable, un fichier clients à jour et une équipe qui sait qui fait quoi. Le cahier de rendez-vous et les messages WhatsApp suffisent tant que le salon est petit. Dès que deux ou trois personnes travaillent en même temps, les doublons, les oublis et les créneaux perdus coûtent cher.",
+            "Avant de comparer des logiciels, notez ce qui vous fait perdre du temps aujourd'hui : les appels pendant une prestation, les clientes qui ne viennent pas, le planning refait chaque semaine. Le bon outil est celui qui règle ces problèmes-là, pas celui qui affiche la plus longue liste de fonctions."
+          ]
+        },
+        {
+          "h2": "Les critères qui comptent pour un salon en Algérie",
+          "paragraphs": [
+            "Les prix doivent s'afficher en dinars, et l'abonnement doit pouvoir se payer localement, par carte CIB ou Edahabia, sans carte internationale. La langue compte aussi : votre équipe et vos clientes doivent pouvoir utiliser l'outil en français ou en arabe. Et l'agenda doit connaître votre vraie semaine, avec le vendredi fermé si c'est votre cas et les jours d'Aïd.",
+            "Vérifiez enfin que le logiciel fonctionne bien sur téléphone. Dans un salon, on consulte l'agenda debout, entre deux clientes, rarement assis devant un ordinateur. Un outil pensé d'abord pour le bureau sera vite abandonné par l'équipe."
+          ]
+        },
+        {
+          "h2": "Agenda, clients, équipe : l'essentiel",
+          "paragraphs": [
+            "Un agenda sérieux relie chaque rendez-vous à une prestation et à une personne, affiche son statut et refuse les chevauchements. Le fichier clients garde les coordonnées, l'historique des visites et des notes, par exemple une formule de couleur. Côté équipe, chaque membre a ses horaires et ses absences, et l'agenda ne propose que les créneaux où il est vraiment disponible.",
+            "La réservation en ligne est devenue un critère à part entière. Une page à votre nom, où vos clientes voient vos prestations et vos prix et choisissent elles-mêmes leur créneau, vous évite une bonne partie des appels et des messages."
+          ]
+        },
+        {
+          "h2": "Tester avant de s'engager",
+          "paragraphs": [
+            "Méfiez-vous des engagements longs signés sans essai. Un plan gratuit permet de saisir quelques prestations, de prendre de vrais rendez-vous et de voir si l'équipe adopte l'outil. Demandez aussi qui a accès à vos données et ce qu'elles deviennent si vous arrêtez.",
+            "Saloneo a été conçu pour les salons d'Algérie : agenda, fichier clients, équipe, stock et page de réservation en ligne, en dinars, avec un abonnement payable par CIB ou Edahabia. Chaque compte démarre sur le plan Gratuit, sans carte bancaire, pour juger sur pièce."
+          ]
+        }
+      ]
+    },
+    "reduire-rendez-vous-manques": {
+      "title": "Rendez-vous manqués au salon : 5 façons de les réduire",
+      "description": "Rappels avant le rendez-vous, annulation facile, liste d'attente, acompte en ligne : cinq méthodes simples pour réduire les absences dans votre salon de beauté.",
+      "sections": [
+        {
+          "h2": "Ce que coûte un rendez-vous non honoré",
+          "paragraphs": [
+            "Une cliente qui ne vient pas, c'est un créneau payé en temps de travail mais pas en recette, et souvent une autre cliente refusée pour ce même créneau. Pour une prestation longue, comme une couleur, un lissage ou une pose d'ongles, la perte peut représenter une demi-journée.",
+            "La plupart des absences ne sont pas de la mauvaise volonté : un oubli, un empêchement de dernière minute, ou une cliente qui n'ose pas appeler pour annuler. Chaque méthode ci-dessous répond à l'une de ces causes."
+          ]
+        },
+        {
+          "h2": "1. Rappeler le rendez-vous au bon moment",
+          "paragraphs": [
+            "Le rappel reste l'arme la plus simple contre l'oubli. Un message la veille laisse le temps de s'organiser ; un second quelques heures avant rattrape les distraites. Dans Saloneo, chaque rendez-vous confirmé déclenche un rappel par e-mail la veille, puis un autre environ deux heures avant, dès que la cliente a laissé son adresse.",
+            "Pour les clientes sans e-mail, gardez l'habitude d'un message rapide la veille. L'important est la régularité : une cliente qui sait qu'on la rappellera prend son rendez-vous plus au sérieux."
+          ]
+        },
+        {
+          "h2": "2. Rendre l'annulation facile",
+          "paragraphs": [
+            "Plus il est facile d'annuler, moins il y a d'absences : une cliente qui peut libérer son créneau en deux clics le fait, au lieu de ne simplement pas venir. Avec Saloneo, chaque réservation en ligne est accompagnée d'un lien qui permet à la cliente de déplacer ou d'annuler son rendez-vous elle-même."
+          ]
+        },
+        {
+          "h2": "3. Remplir les créneaux libérés",
+          "paragraphs": [
+            "Un créneau libéré n'est perdu que si personne ne le reprend. La liste d'attente de Saloneo permet aux clientes intéressées d'être prévenues quand une place se libère, pour qu'elle trouve preneuse rapidement au lieu de rester vide."
+          ]
+        },
+        {
+          "h2": "4. Demander un acompte pour les prestations longues",
+          "paragraphs": [
+            "Pour les prestations qui bloquent plusieurs heures, l'acompte est le moyen le plus efficace : une cliente qui a déjà payé une partie vient, ou prévient. Dans Saloneo, vous choisissez prestation par prestation un acompte fixe ou en pourcentage du prix, avec un délai d'annulation gratuite. Avant ce délai, la cliente est remboursée ; après, ou en cas d'absence, l'acompte revient au salon.",
+            "La cliente paie par carte CIB ou Edahabia, via SATIM. Si le paiement d'acompte en ligne n'est pas encore activé sur votre compte, Saloneo l'indique dans le réglage de la prestation, et vos réglages restent enregistrés."
+          ]
+        },
+        {
+          "h2": "5. Suivre ses absences",
+          "paragraphs": [
+            "Marquez systématiquement les absences dans l'agenda. Vous saurez combien de rendez-vous sont perdus chaque mois, quelles prestations sont touchées et quelles clientes reviennent souvent. C'est sur ces informations que vous déciderez où exiger un acompte, plutôt que de l'imposer à tout le monde et de décourager vos fidèles."
+          ]
+        }
+      ]
+    },
+    "reservation-en-ligne-salon": {
+      "title": "Réservation en ligne pour salon : des rendez-vous 24h/24",
+      "description": "Une page de réservation ouverte jour et nuit, avec vos prestations et vos prix en dinars : comment la mettre en place et la faire connaître à vos clientes.",
+      "sections": [
+        {
+          "h2": "Pourquoi vos clientes veulent réserver en ligne",
+          "paragraphs": [
+            "Beaucoup de clientes pensent à prendre rendez-vous le soir, une fois la journée finie, quand le salon est fermé. D'autres n'aiment pas appeler, ou tombent sur une ligne occupée pendant que vous êtes au fauteuil. Une page de réservation ouverte jour et nuit capte ces demandes au lieu de les laisser partir vers un autre salon.",
+            "Pour le salon, c'est aussi moins d'interruptions : chaque appel pris pendant une prestation, c'est une cliente présente qu'on fait attendre.",
+            "La page sert aussi de vitrine. Une cliente qui hésite entre deux salons voit tout de suite vos prix, vos photos et vos disponibilités, sans avoir à demander. Un tarif clair rassure, surtout pour une première visite, et vous évite de répéter les mêmes réponses par message toute la journée."
+          ]
+        },
+        {
+          "h2": "Ce qu'une bonne page de réservation montre",
+          "paragraphs": [
+            "La cliente doit trouver en quelques secondes vos prestations, leur durée et leur prix en dinars, puis les créneaux réellement libres. Sur Saloneo, les créneaux proposés tiennent compte de vos horaires d'ouverture, de vos pauses, de vos jours de fermeture et des horaires de chaque membre de l'équipe. Avec les plans Starter et Pro, vous personnalisez la page : modèle, couleurs et photos.",
+            "Résultat : aucun rendez-vous pris à une heure où personne n'est là, et aucun chevauchement avec un rendez-vous saisi au salon."
+          ]
+        },
+        {
+          "h2": "Mettre la page en ligne en un après-midi",
+          "paragraphs": [
+            "Commencez par la liste de vos prestations, avec leur durée et leur prix, puis vos horaires d'ouverture et vos fermetures, comme l'Aïd ou les congés. Ajoutez les membres de l'équipe et les prestations que chacun réalise. Choisissez enfin votre logo et quelques photos du salon.",
+            "Faites ensuite un essai depuis un téléphone, comme le ferait une cliente : choisir une prestation, un créneau, confirmer. Vous verrez tout de suite ce qui manque ou ce qui n'est pas clair."
+          ]
+        },
+        {
+          "h2": "Faire connaître votre lien",
+          "paragraphs": [
+            "Une page de réservation ne sert que si on la trouve. Mettez le lien dans votre bio Instagram, sur votre page Facebook, dans votre statut WhatsApp et sur votre fiche Google. Quand une cliente demande un rendez-vous par message, envoyez-lui le lien plutôt que de proposer des horaires un par un.",
+            "La cliente reçoit ensuite un lien pour modifier ou annuler, et le rendez-vous apparaît directement dans votre agenda, sur tous vos appareils. Sur Saloneo, la page de réservation est comprise dans tous les plans, y compris le plan Gratuit."
+          ]
+        }
+      ]
+    },
+    "planning-equipe-salon": {
+      "title": "Planning d'équipe en salon : horaires, congés, commissions",
+      "description": "Horaires de chaque membre, absences, rendez-vous attribués, commissions : comment organiser le planning de votre équipe de salon sans tensions ni oublis.",
+      "sections": [
+        {
+          "h2": "Un planning clair évite bien des tensions",
+          "paragraphs": [
+            "Dans un salon, les frictions viennent souvent du planning : qui travaille samedi, qui part plus tôt jeudi, qui prend la cliente arrivée sans rendez-vous. Quand ces règles vivent dans la tête de la gérante ou sur un papier au mur, elles changent selon les jours et chacun a l'impression d'être lésé.",
+            "Un planning écrit, visible de tous et relié à l'agenda règle le problème : chacun sait quand il travaille, et les clientes ne peuvent réserver que sur les heures où quelqu'un est vraiment là."
+          ]
+        },
+        {
+          "h2": "Horaires de chaque membre et absences",
+          "paragraphs": [
+            "Commencez par les horaires d'ouverture du salon, avec les pauses, puis les horaires de chaque personne, qui peuvent varier d'un jour à l'autre. Dans Saloneo, les créneaux proposés en ligne croisent les deux : une coiffeuse qui commence à 11 h ne reçoit pas de rendez-vous à 9 h.",
+            "Les absences se saisissent à l'avance, sur une journée entière ou quelques heures, pour un congé, une maladie ou un rendez-vous médical : aucun rendez-vous n'est proposé sur ces créneaux. Vous pouvez aussi inviter chaque membre de l'équipe à consulter son planning et à faire ses demandes de congé depuis son téléphone."
+          ]
+        },
+        {
+          "h2": "Attribuer chaque rendez-vous à quelqu'un",
+          "paragraphs": [
+            "Un rendez-vous sans responsable est un rendez-vous que personne ne prépare. Attribuez chaque rendez-vous à une personne qui réalise la prestation. Les clientes fidèles ont souvent leur coiffeuse attitrée : notez-le dans leur fiche pour ne pas les décevoir.",
+            "Quand une cliente réserve en ligne, les créneaux proposés dépendent des disponibilités des membres qui réalisent la prestation choisie : vous n'avez rien à vérifier à la main.",
+            "Cette attribution sert aussi à mesurer l'activité : le tableau de bord de Saloneo montre, pour chaque membre, ses rendez-vous, ceux qui sont terminés et le chiffre d'affaires des prestations réalisées."
+          ]
+        },
+        {
+          "h2": "Commissions : une règle simple et écrite",
+          "paragraphs": [
+            "La plupart des salons rémunèrent avec un fixe, une commission sur les prestations, ou un mélange des deux. Quel que soit votre système, écrivez la règle : le pourcentage, ce qui compte (prestations seulement, ou ventes de produits aussi), la base de calcul (prix affiché ou prix encaissé après remise) et la date du calcul.",
+            "Saloneo ne calcule pas les commissions à votre place, mais il vous donne la base : le chiffre réalisé par chaque membre. Une fois la règle fixée, le calcul prend quelques minutes en fin de mois, et chacun peut le vérifier."
+          ]
+        }
+      ]
+    },
+    "salon-visible-google-annuaire": {
+      "title": "Rendre son salon visible sur Google et dans un annuaire",
+      "description": "Fiche Google, avis, annuaire des salons, informations cohérentes : les étapes pour que les clientes de votre wilaya trouvent votre salon et réservent en ligne.",
+      "sections": [
+        {
+          "h2": "Où vos futures clientes vous cherchent",
+          "paragraphs": [
+            "Quand une cliente cherche « salon de coiffure Oran » ou « onglerie près de moi », elle regarde d'abord la carte Google et les premiers résultats, puis Instagram. Si votre salon n'y apparaît pas avec une adresse, des horaires et des photos à jour, elle choisit le salon d'à côté, sans même savoir que vous existez.",
+            "Être visible ne demande pas de budget publicitaire au départ. Il faut surtout des informations complètes, identiques partout, et un moyen simple de réserver."
+          ]
+        },
+        {
+          "h2": "La fiche Google de votre établissement",
+          "paragraphs": [
+            "Créez ou revendiquez la fiche de votre salon sur Google Business Profile. Choisissez la bonne catégorie (salon de coiffure, institut de beauté, barbier), indiquez l'adresse exacte, le téléphone et vos horaires, fermetures exceptionnelles comprises. Ajoutez de vraies photos : la façade pour qu'on vous reconnaisse, l'intérieur et vos réalisations.",
+            "Les avis comptent beaucoup dans les résultats locaux. Demandez-les simplement aux clientes satisfaites, au moment de payer, et répondez à chacun, critiques comprises. Dans le champ « site web » ou « réservation » de la fiche, mettez l'adresse de votre page de réservation.",
+            "Publiez de temps en temps sur la fiche : une nouvelle prestation, une photo de réalisation, vos horaires pendant les fêtes. Une fiche vivante inspire plus confiance qu'une fiche oubliée depuis deux ans."
+          ]
+        },
+        {
+          "h2": "L'annuaire des salons Saloneo",
+          "paragraphs": [
+            "L'annuaire Saloneo permet aux clientes de chercher un salon par wilaya et par activité : coiffure, barbier, ongles, esthétique, spa et hammam, maquillage et mariée. Votre salon y apparaît dès qu'une de vos prestations est réservable en ligne. Depuis votre compte, vous choisissez d'y figurer ou non, et vous indiquez votre wilaya et votre ville.",
+            "Chaque salon a sa propre page, avec un titre qui reprend son nom, son activité et sa ville, et des informations structurées que Google sait lire. Cela aide votre page à sortir quand quelqu'un cherche votre salon par son nom."
+          ]
+        },
+        {
+          "h2": "Les mêmes informations partout",
+          "paragraphs": [
+            "Le nom, l'adresse et le téléphone doivent être écrits de la même façon sur Google, Instagram, Facebook et votre page de réservation. Des informations contradictoires brouillent à la fois les moteurs de recherche et les clientes. Pensez aussi à mettre vos horaires à jour partout avant le Ramadan et les fêtes.",
+            "Enfin, mettez votre lien de réservation dans vos messages, vos publications et votre bio. Une cliente qui a réservé facilement une première fois revient par le même chemin."
+          ]
+        }
+      ]
+    }
+  },
+  "faq": {
+    "title": "Questions fréquentes",
+    "items": [
+      {
+        "q": "Saloneo est-il gratuit ?",
+        "a": "Chaque compte démarre sur le plan Gratuit, sans carte bancaire : {{freeAppointments}} rendez-vous par mois, {{freeClients}} clients, {{freeServices}} services et la page de réservation en ligne. Quand votre salon grandit, le plan Starter coûte {{starter}} par mois et le plan Pro {{pro}} par mois ; en paiement annuel, vous payez {{discount}} % de moins."
+      },
+      {
+        "q": "Comment payer l'abonnement ?",
+        "a": "Par carte CIB ou Edahabia, via la passerelle sécurisée SATIM, depuis la page Abonnement de votre compte. Aucune carte internationale n'est nécessaire."
+      },
+      {
+        "q": "Dans quelles langues Saloneo est-il disponible ?",
+        "a": "En français, en arabe, en kabyle, en anglais, en espagnol, en portugais et en turc. Vous, votre équipe et vos clientes choisissez chacun votre langue, à tout moment."
+      },
+      {
+        "q": "Existe-t-il une application mobile ?",
+        "a": "Saloneo fonctionne dans le navigateur de n'importe quel téléphone, tablette ou ordinateur. Sur téléphone, vous pouvez l'ajouter à l'écran d'accueil comme une application et activer les notifications. Les applications iOS et Android sont en préparation."
+      },
+      {
+        "q": "Comment fonctionne la page de réservation ?",
+        "a": "Votre salon a une page à son nom, avec vos prestations, vos prix en dinars et vos créneaux libres. Vous partagez le lien sur Instagram, Facebook ou WhatsApp, et les rendez-vous arrivent directement dans votre agenda. Elle est comprise dans tous les plans ; le choix du modèle et des couleurs est inclus à partir de Starter."
+      },
+      {
+        "q": "Mes clientes doivent-elles créer un compte pour réserver ?",
+        "a": "Non. Elles choisissent une prestation et un créneau, laissent leurs coordonnées, et reçoivent un lien pour modifier ou annuler leur rendez-vous."
+      },
+      {
+        "q": "Qui a accès aux données de mon salon ?",
+        "a": "Vous et les membres de votre équipe. Les échanges sont chiffrés (HTTPS) et les données sont traitées conformément à la loi n° 18-07 sur la protection des données personnelles, comme l'explique notre politique de confidentialité. Vous pouvez supprimer votre compte depuis votre profil."
+      },
+      {
+        "q": "Comment obtenir de l'aide ?",
+        "a": "Écrivez-nous à {{email}}. C'est l'équipe qui construit Saloneo qui vous répond, y compris pour vous aider à installer votre salon : prestations, équipe et page de réservation."
+      }
+    ]
+  },
+  "ui": {
+    "breadcrumb": "Guides",
+    "back": "Tous les guides",
+    "read": "Lire le guide",
+    "related": "À lire aussi",
+    "ctaTitle": "Essayez Saloneo dans votre salon",
+    "ctaBody": "Plan gratuit, sans carte bancaire. Votre page de réservation peut être en ligne aujourd'hui.",
+    "ctaButton": "Créer mon salon",
+    "faqMore": "Une autre question ? Écrivez-nous :",
+    "notFoundTitle": "Ce guide n'existe pas",
+    "notFoundBody": "Le lien est peut-être ancien ou mal recopié.",
+    "loading": "Chargement…"
+  }
+}

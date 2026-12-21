@@ -2,6 +2,7 @@
  * Email Templates for Saloneo
  * All HTML email templates with Handlebars syntax
  */
+import { siteUrl } from '../utils/siteUrl';
 
 export class EmailTemplates {
   private static getBaseStyles(): string {
@@ -47,7 +48,7 @@ export class EmailTemplates {
 <body>
   <div class="container">
     <div class="header">
-      <img src="https://saloneo.app/images/logos/Salon%C3%A9o%20Logo%20-%20White.png" alt="Saloneo" class="logo">
+      <img src="${siteUrl()}/images/logos/Salon%C3%A9o%20Logo%20-%20White.png" alt="Saloneo" class="logo">
     </div>
     <div class="content">
       ${content}

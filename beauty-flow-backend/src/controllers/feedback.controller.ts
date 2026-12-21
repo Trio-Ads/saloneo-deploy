@@ -2,6 +2,7 @@ import { Request, Response } from 'express';
 import { emailService } from '../services/emailService';
 import { logger } from '../utils/logger';
 import { User } from '../models/User';
+import { siteUrl } from '../utils/siteUrl';
 
 export class FeedbackController {
   /**
@@ -22,7 +23,7 @@ export class FeedbackController {
         return;
       }
 
-      const feedbackSubmitUrl = `https://saloneo.app/api/feedback/submit`;
+      const feedbackSubmitUrl = `${siteUrl()}/api/feedback/submit`;
 
       try {
         await emailService.sendTemplateEmail(

@@ -1,6 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { createPortal } from 'react-dom';
 import { useTranslation } from 'react-i18next';
+import { LANG_KEY } from '../utils/locale';
 import { ChevronDownIcon, CheckIcon } from '@heroicons/react/24/outline';
 
 interface LanguageSelectorProps {
@@ -70,7 +71,7 @@ const LanguageSelector: React.FC<LanguageSelectorProps> = ({
 
   const handleLanguageChange = (languageCode: string) => {
     try {
-      localStorage.setItem('saloneo-language', languageCode);
+      localStorage.setItem(LANG_KEY, languageCode);
       i18n.changeLanguage(languageCode);
       setIsOpen(false);
       console.log('Language changed to:', languageCode);

@@ -10,7 +10,7 @@ interface AuthRequest extends Request {
 }
 
 // Définition des limites par plan
-const PLAN_LIMITS = {
+export const PLAN_LIMITS = {
   FREE: {
     appointments: 20,
     clients: 10,

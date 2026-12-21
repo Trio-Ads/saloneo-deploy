@@ -1,0 +1,22 @@
+{
+  "home": {
+    "title": "Software de gestão para cabeleireiros e salões de beleza",
+    "description": "Agenda, fichas de clientes, stock e reservas online para o seu cabeleireiro, barbearia ou instituto de beleza na Argélia. Experimente grátis, sem cartão."
+  },
+  "pricing": {
+    "title": "Preços do Saloneo: software para salões, em dinares",
+    "description": "Compare os planos Saloneo para cabeleireiros e salões de beleza na Argélia: plano gratuito, preços em dinares, sem fidelização. Crie a sua conta em 2 minutos."
+  },
+  "privacy": {
+    "title": "Política de privacidade | Saloneo, software para salões",
+    "description": "Como o Saloneo recolhe, utiliza e protege os dados dos salões e dos seus clientes, segundo a lei argelina 18-07. Conheça os seus direitos e fale connosco."
+  },
+  "directory": {
+    "title": "Diretório de cabeleireiros e salões de beleza na Argélia",
+    "description": "Encontre um cabeleireiro, barbearia, salão de unhas ou instituto de beleza perto de si na Argélia: preços, avaliações e horários livres. Reserve online, grátis."
+  },
+  "guides": {
+    "title": "Guias para gerir e fazer crescer o seu salão de beleza",
+    "description": "Conselhos práticos para gerir um cabeleireiro ou salão de beleza na Argélia: marcações, clientes, preços, equipa e stock. Leia os nossos guias e aplique-os."
+  }
+}

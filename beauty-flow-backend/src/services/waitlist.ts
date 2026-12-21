@@ -20,6 +20,7 @@ import { emailService } from './emailService';
 import { smsService } from './smsService';
 import { salonBaseSlug } from '../utils/slug';
 import { logger } from '../utils/logger';
+import { siteUrl } from '../utils/siteUrl';
 
 /* ── rules (pure) ────────────────────────────────────────────── */
 
@@ -149,7 +150,7 @@ export async function notify(channel: Channel, template: 'waitlist-offer', data:
   }
 }
 
-const frontendUrl = () => process.env.FRONTEND_URL || 'https://saloneo.app';
+const frontendUrl = siteUrl;
 export const salonSlug = (salon: any) => salon.slug || salonBaseSlug(salon);
 export const offerLink = (salon: any, token: string) => `${frontendUrl()}/salon/${salonSlug(salon)}?offer=${token}`;
 export const manageLink = (token: string) => `${frontendUrl()}/waitlist/${token}`;

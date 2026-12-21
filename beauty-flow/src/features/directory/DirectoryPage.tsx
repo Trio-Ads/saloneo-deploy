@@ -8,6 +8,7 @@ import { SiteNav, SiteFooter, container } from '../marketing/components/site';
 import { EmptyState } from '../../components/ui';
 import { SalonCard, SalonCardSkeleton } from './SalonCard';
 import { usePageMeta, salonLd } from './seo';
+import { useLocalePath } from '../../utils/locale';
 import {
   CATEGORIES, Category, DirectoryCard, DirectoryFacets, directoryPath, fetchDirectory, fetchFacets, isCategory, wilayaBySlug,
 } from './api';
@@ -18,6 +19,7 @@ const PAGE = 12;
 export default function DirectoryPage() {
   const { t, i18n } = useTranslation('marketing', { keyPrefix: 'directory' });
   const navigate = useNavigate();
+  const lp = useLocalePath();
   const { a, b } = useParams<{ a?: string; b?: string }>();
   const [params, setParams] = useSearchParams();
 
@@ -75,6 +77,11 @@ export default function DirectoryPage() {
     : what ? t('heading.category', { what })
     : wilayaName ? t('heading.wilaya', { wilaya: wilayaName })
     : t('heading.all');
+  // One sentence per filter combination, so each /salons/:wilaya/:category page reads as its own page
+  const intro = what && wilayaName ? t('intro.both', { what, wilaya: wilayaName })
+    : what ? t('intro.category', { what })
+    : wilayaName ? t('intro.wilaya', { wilaya: wilayaName })
+    : t('subtitle');
   const ld = useMemo(() => salons.length ? JSON.stringify({
     '@context': 'https://schema.org',
     '@type': 'ItemList',
@@ -97,7 +104,7 @@ export default function DirectoryPage() {
   const filtered = !!(q || wilaya || category);
   const nf = new Intl.NumberFormat(i18n.language);
 
-  if (invalid) return <Navigate to="/salons" replace />;
+  if (invalid) return <Navigate to={lp('/salons')} replace />;
 
   const chip = (active: boolean) => clsx(
     'inline-flex h-10 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border px-4 text-sm font-medium transition-colors duration-150 ease-out',
@@ -115,12 +122,12 @@ export default function DirectoryPage() {
           <div className={container}>
             {filtered && (
               <nav aria-label={t('breadcrumb')} className="mb-3 text-sm text-gray-500 dark:text-gray-400">
-                <Link to="/salons" className="hover:text-gray-900 dark:hover:text-gray-50">{t('nav')}</Link>
-                {wilayaName && category && <> <span aria-hidden>/</span> <Link to={directoryPath(wilaya)} className="hover:text-gray-900 dark:hover:text-gray-50">{wilayaName}</Link></>}
+                <Link to={lp('/salons')} className="hover:text-gray-900 dark:hover:text-gray-50">{t('nav')}</Link>
+                {wilayaName && category && <> <span aria-hidden>/</span> <Link to={lp(directoryPath(wilaya))} className="hover:text-gray-900 dark:hover:text-gray-50">{wilayaName}</Link></>}
               </nav>
             )}
             <h1 className="max-w-3xl font-display text-[2.25rem] font-semibold leading-[1.08] tracking-[-0.03em] sm:text-5xl">{heading}</h1>
-            <p className="mt-3 max-w-2xl text-lg text-gray-600 dark:text-gray-300">{t('subtitle')}</p>
+            <p className="mt-3 max-w-2xl text-lg text-gray-600 dark:text-gray-300">{intro}</p>
 
             <div className="mt-8 grid gap-2 sm:grid-cols-[1fr_16rem]">
               <label className="relative block">
@@ -140,7 +147,7 @@ export default function DirectoryPage() {
                 <MapPinIcon className="pointer-events-none absolute start-3.5 top-1/2 size-5 -translate-y-1/2 text-gray-400" aria-hidden />
                 <select
                   value={wilaya || ''}
-                  onChange={(e) => navigate(directoryPath(e.target.value || undefined, category) + keepQuery)}
+                  onChange={(e) => navigate(lp(directoryPath(e.target.value || undefined, category)) + keepQuery)}
                   className="field h-12 w-full appearance-none pe-10 ps-11 text-base sm:text-[0.9375rem] dark:border-gray-700 dark:bg-gray-900"
                 >
                   <option value="">{t('wilaya.all')}</option>
@@ -155,10 +162,10 @@ export default function DirectoryPage() {
             {shownCategories.length > 0 && (
               <div className="-mx-4 mt-3 overflow-x-auto px-4 pb-1 sm:mx-0 sm:px-0 [scrollbar-width:none]">
                 <ul className="flex gap-2 sm:flex-wrap" aria-label={t('categoriesLabel')}>
-                  <li><Link to={directoryPath(wilaya) + keepQuery} className={chip(!category)} aria-current={!category ? 'page' : undefined}>{t('allCategories')}</Link></li>
+                  <li><Link to={lp(directoryPath(wilaya)) + keepQuery} className={chip(!category)} aria-current={!category ? 'page' : undefined}>{t('allCategories')}</Link></li>
                   {shownCategories.map((c) => (
                     <li key={c}>
-                      <Link to={directoryPath(wilaya, c) + keepQuery} className={chip(c === category)} aria-current={c === category ? 'page' : undefined}>
+                      <Link to={lp(directoryPath(wilaya, c)) + keepQuery} className={chip(c === category)} aria-current={c === category ? 'page' : undefined}>
                         {t(`categories.${c}`)}
                       </Link>
                     </li>
@@ -194,7 +201,7 @@ export default function DirectoryPage() {
                   icon={MagnifyingGlassIcon}
                   title={wilayaName && !q ? t('empty.wilayaTitle', { wilaya: wilayaName }) : t('empty.title')}
                   body={t('empty.body')}
-                  action={<Link to="/salons" className="btn-secondary">{t('empty.reset')}</Link>}
+                  action={<Link to={lp('/salons')} className="btn-secondary">{t('empty.reset')}</Link>}
                 />
               ) : (
                 <EmptyState

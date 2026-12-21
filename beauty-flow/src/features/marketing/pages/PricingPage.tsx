@@ -5,6 +5,7 @@ import clsx from 'clsx';
 import { CheckIcon, MinusIcon, ChevronDownIcon } from '@heroicons/react/20/solid';
 import { PlanType, PLAN_LIMITS, DURATION_DISCOUNTS } from '../../subscription/types';
 import { formatPrice } from '../../../utils/currency';
+import { useSeoMeta } from '../../directory/seo';
 import { SiteNav, SiteFooter, PlanCards, BillingToggle, Billing, CONTACT_EMAIL, container, planKey, planPrice, formatLimit } from '../components/site';
 
 const TABLE_PLANS = [PlanType.FREE, PlanType.STARTER, PlanType.PRO, PlanType.ENTERPRISE];
@@ -15,6 +16,7 @@ const FAQ = ['free', 'payment', 'change', 'limit', 'yearly', 'data'];
 const PricingPage: React.FC = () => {
   const { t } = useTranslation('marketing', { keyPrefix: 'site' });
   const [billing, setBilling] = useState<Billing>('monthly');
+  useSeoMeta('pricing');
 
   const planHead = (plan: PlanType) =>
     plan === PlanType.ENTERPRISE ? t('pricing.onQuote') : `${formatPrice(planPrice(plan, billing).perMonth, 'DZD')}${t('pricing.perMonth')}`;
@@ -28,7 +30,10 @@ const PricingPage: React.FC = () => {
           <div className={container}>
             <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
               <div className="max-w-2xl">
-                <h1 className="font-display text-[2.5rem] sm:text-6xl font-semibold leading-[1.05] tracking-[-0.035em]">{t('pricing.title')}</h1>
+                <h1 className="font-display text-[2.5rem] sm:text-6xl font-semibold leading-[1.05] tracking-[-0.035em]">
+                  <span className="mb-4 block font-sans text-sm font-semibold leading-snug tracking-normal text-orange-600 sm:text-base dark:text-orange-400">{t('pricing.eyebrow')}</span>{' '}
+                  {t('pricing.title')}
+                </h1>
                 <p className="mt-4 text-lg text-gray-600 dark:text-gray-300">{t('pricing.subtitle')}</p>
               </div>
               <BillingToggle value={billing} onChange={setBilling} />

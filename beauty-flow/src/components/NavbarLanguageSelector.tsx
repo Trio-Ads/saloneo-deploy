@@ -1,5 +1,6 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { useTranslation } from 'react-i18next';
+import { LANG_KEY } from '../utils/locale';
 import { CheckIcon, LanguageIcon } from '@heroicons/react/24/outline';
 
 const languages = [
@@ -35,6 +36,7 @@ const NavbarLanguageSelector: React.FC = () => {
 
   const handleLanguageChange = async (languageCode: string) => {
     try {
+      localStorage.setItem(LANG_KEY, languageCode);
       await i18n.changeLanguage(languageCode);
       setIsOpen(false);
       // Recharger pour appliquer la direction (RTL) et les namespaces partout

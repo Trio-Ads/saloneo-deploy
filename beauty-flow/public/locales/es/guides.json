@@ -1,0 +1,244 @@
+{
+  "index": {
+    "title": "Guías para gestionar un salón de belleza en Argelia | Saloneo",
+    "description": "Consejos prácticos para peluquerías y centros de belleza en Argelia: software de gestión, citas perdidas, reservas en línea, horarios del equipo y visibilidad.",
+    "h1": "Guías para salones",
+    "intro": "Consejos concretos para quienes dirigen peluquerías, barberías, salones de uñas y centros de belleza en Argelia: llenar mejor la agenda, perder menos citas y que nuevas clientas encuentren el salón."
+  },
+  "articles": {
+    "choisir-logiciel-gestion-salon": {
+      "title": "Software de gestión para salones en Argelia: cómo elegir",
+      "description": "Agenda, fichas de clientes, equipo, precios en dinares, pago con CIB o Edahabia: los criterios para elegir un software de gestión adaptado a su salón en Argelia.",
+      "sections": [
+        {
+          "h2": "Lo que un software debe resolver cada día",
+          "paragraphs": [
+            "Una peluquería o un centro de belleza funciona con tres cosas: una agenda fiable, unas fichas de clientes al día y un equipo que sabe quién hace qué. La libreta de citas y los mensajes de WhatsApp bastan mientras el salón es pequeño. En cuanto dos o tres personas trabajan a la vez, las citas duplicadas, los olvidos y los huecos perdidos salen caros.",
+            "Antes de comparar programas, anote lo que hoy le hace perder tiempo: las llamadas en mitad de un servicio, las clientas que no vienen, el horario que se rehace cada semana. La herramienta adecuada es la que resuelve esos problemas, no la que muestra la lista de funciones más larga."
+          ]
+        },
+        {
+          "h2": "Los criterios que cuentan para un salón en Argelia",
+          "paragraphs": [
+            "Los precios deben mostrarse en dinares, y la suscripción debe poder pagarse localmente, con tarjeta CIB o Edahabia, sin tarjeta internacional. El idioma también importa: su equipo y sus clientas deben poder usar la herramienta en francés o en árabe. Y la agenda tiene que conocer su semana real, con el viernes cerrado si es su caso y los días de Aíd.",
+            "Por último, compruebe que el software funciona bien en el teléfono. En un salón, la agenda se consulta de pie, entre dos clientas, casi nunca sentado delante de un ordenador. Una herramienta pensada primero para la oficina acabará abandonada por el equipo."
+          ]
+        },
+        {
+          "h2": "Agenda, clientes, equipo: lo esencial",
+          "paragraphs": [
+            "Una agenda seria vincula cada cita a un servicio y a una persona, muestra su estado y rechaza las citas que se solapan. Las fichas de clientes guardan los datos de contacto, el historial de visitas y notas, por ejemplo una fórmula de color. En cuanto al equipo, cada miembro tiene sus horarios y sus ausencias, y la agenda solo propone los huecos en los que está realmente disponible.",
+            "La reserva en línea se ha convertido en un criterio por sí misma. Una página con el nombre de su salón, donde sus clientas ven sus servicios y precios y eligen ellas mismas la hora, le ahorra buena parte de las llamadas y los mensajes."
+          ]
+        },
+        {
+          "h2": "Probar antes de comprometerse",
+          "paragraphs": [
+            "Desconfíe de los compromisos largos firmados sin prueba. Un plan gratuito permite introducir algunos servicios, tomar citas reales y ver si el equipo adopta la herramienta. Pregunte también quién tiene acceso a sus datos y qué pasa con ellos si deja de usarla.",
+            "Saloneo se diseñó para los salones de Argelia: agenda, fichas de clientes, equipo, stock y página de reservas en línea, en dinares, con una suscripción que se paga con CIB o Edahabia. Cada cuenta empieza en el plan Gratuito, sin tarjeta bancaria, para que juzgue por sí misma."
+          ]
+        }
+      ]
+    },
+    "reduire-rendez-vous-manques": {
+      "title": "Citas perdidas en el salón: 5 formas de reducirlas",
+      "description": "Recordatorios antes de la cita, cancelación sencilla, lista de espera, anticipo en línea: cinco métodos simples para reducir las ausencias en su salón de belleza.",
+      "sections": [
+        {
+          "h2": "Lo que cuesta una cita no atendida",
+          "paragraphs": [
+            "Una clienta que no viene es un hueco pagado en tiempo de trabajo pero no en ingresos, y a menudo otra clienta rechazada para ese mismo hueco. En un servicio largo, como un color, un alisado o unas uñas, la pérdida puede llegar a media jornada.",
+            "La mayoría de las ausencias no son mala fe: un olvido, un imprevisto de última hora o una clienta que no se atreve a llamar para cancelar. Cada método de esta guía responde a una de esas causas."
+          ]
+        },
+        {
+          "h2": "1. Recordar la cita en el momento justo",
+          "paragraphs": [
+            "El recordatorio sigue siendo el arma más sencilla contra el olvido. Un mensaje la víspera deja tiempo para organizarse; otro unas horas antes recupera a las despistadas. En Saloneo, cada cita confirmada envía un recordatorio por correo electrónico la víspera y otro unas dos horas antes, siempre que la clienta haya dejado su dirección.",
+            "Con las clientas sin correo electrónico, mantenga la costumbre de un mensaje rápido la víspera. Lo importante es la regularidad: una clienta que sabe que se le recordará la cita se la toma más en serio."
+          ]
+        },
+        {
+          "h2": "2. Facilitar la cancelación",
+          "paragraphs": [
+            "Cuanto más fácil es cancelar, menos ausencias hay: una clienta que puede liberar su hueco en dos clics lo hace, en lugar de simplemente no venir. Con Saloneo, cada reserva en línea va acompañada de un enlace con el que la clienta puede mover o cancelar la cita ella misma."
+          ]
+        },
+        {
+          "h2": "3. Llenar los huecos que se liberan",
+          "paragraphs": [
+            "Un hueco liberado solo se pierde si nadie lo aprovecha. La lista de espera de Saloneo permite avisar a las clientas interesadas cuando queda una plaza libre, para que se ocupe rápido en lugar de quedarse vacía."
+          ]
+        },
+        {
+          "h2": "4. Pedir un anticipo en los servicios largos",
+          "paragraphs": [
+            "En los servicios que ocupan varias horas, el anticipo es el medio más eficaz: una clienta que ya ha pagado una parte viene, o avisa. En Saloneo, usted elige servicio por servicio un anticipo fijo o un porcentaje del precio, con un plazo de cancelación gratuita. Antes de ese plazo, se le devuelve el dinero a la clienta; después, o si no se presenta, el anticipo es para el salón.",
+            "La clienta paga con tarjeta CIB o Edahabia, a través de SATIM. Si el pago de anticipos en línea aún no está activado en su cuenta, Saloneo lo indica en los ajustes del servicio, y su configuración queda guardada."
+          ]
+        },
+        {
+          "h2": "5. Llevar la cuenta de las ausencias",
+          "paragraphs": [
+            "Marque siempre las ausencias en la agenda. Sabrá cuántas citas se pierden cada mes, qué servicios se ven afectados y qué clientas repiten. Con esa información decidirá dónde exigir un anticipo, en lugar de imponerlo a todo el mundo y desanimar a sus clientas fieles."
+          ]
+        }
+      ]
+    },
+    "reservation-en-ligne-salon": {
+      "title": "Reservas en línea para salones: citas las 24 horas del día",
+      "description": "Una página de reservas abierta día y noche, con sus servicios y precios en dinares: cómo ponerla en marcha y cómo darla a conocer entre sus clientas habituales.",
+      "sections": [
+        {
+          "h2": "Por qué sus clientas quieren reservar en línea",
+          "paragraphs": [
+            "Muchas clientas piensan en pedir cita por la noche, al terminar el día, cuando el salón está cerrado. A otras no les gusta llamar, o encuentran la línea ocupada mientras usted atiende. Una página de reservas abierta día y noche recoge esas peticiones en lugar de dejar que se vayan a otro salón.",
+            "Para el salón también significa menos interrupciones: cada llamada atendida durante un servicio hace esperar a la clienta que está en el sillón.",
+            "La página sirve además de escaparate. Una clienta que duda entre dos salones ve enseguida sus precios, sus fotos y su disponibilidad, sin tener que preguntar. Unas tarifas claras dan confianza, sobre todo en una primera visita, y le evitan repetir las mismas respuestas por mensaje todo el día."
+          ]
+        },
+        {
+          "h2": "Lo que muestra una buena página de reservas",
+          "paragraphs": [
+            "En pocos segundos, la clienta debe encontrar sus servicios, su duración y su precio en dinares, y después los huecos realmente libres. En Saloneo, los huecos propuestos tienen en cuenta su horario de apertura, sus pausas, sus días de cierre y el horario de cada miembro del equipo. Con los planes Starter y Pro, usted personaliza la página: plantilla, colores y fotos.",
+            "Resultado: ninguna cita reservada a una hora en la que no hay nadie, y ningún solapamiento con una cita apuntada en el salón."
+          ]
+        },
+        {
+          "h2": "Publicar la página en una tarde",
+          "paragraphs": [
+            "Empiece por la lista de sus servicios, con su duración y su precio, y después su horario de apertura y sus cierres, como el Aíd o las vacaciones. Añada a los miembros del equipo y los servicios que realiza cada uno. Por último, elija su logotipo y algunas fotos del salón.",
+            "Haga después una prueba desde un teléfono, como lo haría una clienta: elegir un servicio, una hora, confirmar. Verá enseguida lo que falta o lo que no queda claro."
+          ]
+        },
+        {
+          "h2": "Dar a conocer su enlace",
+          "paragraphs": [
+            "Una página de reservas solo sirve si la encuentran. Ponga el enlace en la biografía de Instagram, en su página de Facebook, en su estado de WhatsApp y en su ficha de Google. Cuando una clienta pida cita por mensaje, envíele el enlace en lugar de proponerle horas una a una.",
+            "La clienta recibe luego un enlace para modificar o cancelar, y la cita aparece directamente en su agenda, en todos sus dispositivos. En Saloneo, la página de reservas está incluida en todos los planes, también en el plan Gratuito."
+          ]
+        }
+      ]
+    },
+    "planning-equipe-salon": {
+      "title": "Horario del equipo en un salón: turnos, ausencias, comisiones",
+      "description": "Horario de cada miembro, ausencias, citas asignadas, comisiones: cómo organizar el horario del equipo de su salón sin tensiones ni olvidos de última hora.",
+      "sections": [
+        {
+          "h2": "Un horario claro evita muchas tensiones",
+          "paragraphs": [
+            "En un salón, los roces suelen venir del horario: quién trabaja el sábado, quién se va antes el jueves, quién atiende a la clienta que llega sin cita. Cuando esas reglas viven en la cabeza de la encargada o en un papel en la pared, cambian según el día y todos sienten que salen perdiendo.",
+            "Un horario escrito, visible para todos y conectado a la agenda, resuelve el problema: cada uno sabe cuándo trabaja, y las clientas solo pueden reservar en las horas en que de verdad hay alguien."
+          ]
+        },
+        {
+          "h2": "Horario de cada miembro y ausencias",
+          "paragraphs": [
+            "Empiece por el horario de apertura del salón, con las pausas, y después el horario de cada persona, que puede variar de un día a otro. En Saloneo, los huecos propuestos en línea cruzan ambos: una peluquera que empieza a las 11 no recibe citas a las 9.",
+            "Las ausencias se apuntan con antelación, para un día entero o unas horas, por vacaciones, enfermedad o una cita médica: no se propone ninguna cita en esos huecos. También puede invitar a cada miembro del equipo a consultar su horario y hacer sus solicitudes de vacaciones desde el teléfono."
+          ]
+        },
+        {
+          "h2": "Asignar cada cita a alguien",
+          "paragraphs": [
+            "Una cita sin responsable es una cita que nadie prepara. Asigne cada cita a una persona que realice el servicio. Las clientas fieles suelen tener su peluquera de confianza: anótelo en su ficha para no decepcionarlas.",
+            "Cuando una clienta reserva en línea, los huecos propuestos dependen de la disponibilidad de los miembros que realizan el servicio elegido: no hay nada que comprobar a mano.",
+            "Esta asignación también sirve para medir la actividad: el panel de Saloneo muestra, para cada miembro, sus citas, las terminadas y la facturación de los servicios realizados."
+          ]
+        },
+        {
+          "h2": "Comisiones: una regla sencilla y por escrito",
+          "paragraphs": [
+            "La mayoría de los salones pagan con un fijo, una comisión sobre los servicios o una mezcla de ambos. Sea cual sea su sistema, ponga la regla por escrito: el porcentaje, lo que cuenta (solo servicios, o también venta de productos), la base de cálculo (precio de tarifa o precio cobrado tras un descuento) y la fecha del cálculo.",
+            "Saloneo no calcula las comisiones por usted, pero le da la base: la facturación de cada miembro. Una vez fijada la regla, el cálculo lleva unos minutos a final de mes, y cada uno puede comprobarlo."
+          ]
+        }
+      ]
+    },
+    "salon-visible-google-annuaire": {
+      "title": "Hacer visible su salón en Google y en un directorio",
+      "description": "Ficha de Google, reseñas, directorio de salones, datos coherentes: los pasos para que las clientas de su wilaya encuentren su salón y reserven en línea sin esfuerzo.",
+      "sections": [
+        {
+          "h2": "Dónde la buscan sus futuras clientas",
+          "paragraphs": [
+            "Cuando alguien busca «peluquería Orán» o «salón de uñas cerca de mí», mira primero el mapa de Google y los primeros resultados, y después Instagram. Si su salón no aparece allí con dirección, horario y fotos recientes, elige el salón de al lado sin saber siquiera que usted existe.",
+            "Ser visible no exige presupuesto publicitario al principio. Hace falta sobre todo información completa, idéntica en todas partes, y una forma sencilla de reservar."
+          ]
+        },
+        {
+          "h2": "La ficha de Google de su negocio",
+          "paragraphs": [
+            "Cree o reclame la ficha de su salón en Google Business Profile. Elija la categoría correcta (peluquería, centro de belleza, barbería), indique la dirección exacta, el teléfono y su horario, incluidos los cierres excepcionales. Añada fotos reales: la fachada para que la reconozcan, el interior y sus trabajos.",
+            "Las reseñas pesan mucho en los resultados locales. Pídalas simplemente a las clientas satisfechas, en el momento de pagar, y responda a cada una, también a las críticas. En el campo «sitio web» o «reservas» de la ficha, ponga la dirección de su página de reservas.",
+            "Publique de vez en cuando en la ficha: un servicio nuevo, una foto de un trabajo, su horario en días festivos. Una ficha viva inspira más confianza que una olvidada desde hace dos años."
+          ]
+        },
+        {
+          "h2": "El directorio de salones de Saloneo",
+          "paragraphs": [
+            "El directorio de Saloneo permite a las clientas buscar un salón por wilaya y por actividad: peluquería, barbería, uñas, estética, spa y hammam, maquillaje y novias. Su salón aparece en él en cuanto uno de sus servicios se puede reservar en línea. Desde su cuenta, usted decide si quiere figurar o no, e indica su wilaya y su ciudad.",
+            "Cada salón tiene su propia página, con un título que recoge su nombre, su actividad y su ciudad, e información estructurada que Google sabe leer. Eso ayuda a que su página aparezca cuando alguien busca su salón por su nombre."
+          ]
+        },
+        {
+          "h2": "Los mismos datos en todas partes",
+          "paragraphs": [
+            "El nombre, la dirección y el teléfono deben escribirse igual en Google, Instagram, Facebook y su página de reservas. Los datos contradictorios confunden tanto a los buscadores como a las clientas. Acuérdese también de actualizar su horario en todas partes antes del Ramadán y de las fiestas.",
+            "Por último, ponga su enlace de reservas en sus mensajes, sus publicaciones y su biografía. Una clienta que reservó con facilidad la primera vez vuelve por el mismo camino."
+          ]
+        }
+      ]
+    }
+  },
+  "faq": {
+    "title": "Preguntas frecuentes",
+    "items": [
+      {
+        "q": "¿Saloneo es gratis?",
+        "a": "Cada cuenta empieza en el plan Gratuito, sin tarjeta bancaria: {{freeAppointments}} citas al mes, {{freeClients}} clientes, {{freeServices}} servicios y la página de reservas en línea. Cuando su salón crezca, el plan Starter cuesta {{starter}} al mes y el plan Pro {{pro}} al mes; con pago anual, paga un {{discount}} % menos."
+      },
+      {
+        "q": "¿Cómo se paga la suscripción?",
+        "a": "Con tarjeta CIB o Edahabia, a través de la pasarela segura SATIM, desde la página Suscripción de su cuenta. No hace falta tarjeta internacional."
+      },
+      {
+        "q": "¿En qué idiomas está disponible Saloneo?",
+        "a": "En francés, árabe, cabileño, inglés, español, portugués y turco. Usted, su equipo y sus clientas eligen cada uno su idioma, en cualquier momento."
+      },
+      {
+        "q": "¿Hay una aplicación móvil?",
+        "a": "Saloneo funciona en el navegador de cualquier teléfono, tableta u ordenador. En el teléfono, puede añadirlo a la pantalla de inicio como una aplicación y activar las notificaciones. Las aplicaciones para iOS y Android están en preparación."
+      },
+      {
+        "q": "¿Cómo funciona la página de reservas?",
+        "a": "Su salón tiene una página con su nombre, sus servicios, sus precios en dinares y sus huecos libres. Usted comparte el enlace en Instagram, Facebook o WhatsApp, y las citas llegan directamente a su agenda. Está incluida en todos los planes; la elección de plantilla y colores se incluye a partir de Starter."
+      },
+      {
+        "q": "¿Mis clientas necesitan una cuenta para reservar?",
+        "a": "No. Eligen un servicio y una hora, dejan sus datos de contacto y reciben un enlace para modificar o cancelar la cita."
+      },
+      {
+        "q": "¿Quién tiene acceso a los datos de mi salón?",
+        "a": "Usted y los miembros de su equipo. Las conexiones están cifradas (HTTPS) y los datos se tratan conforme a la ley argelina 18-07 de protección de datos personales, como explica nuestra política de privacidad. Puede eliminar su cuenta desde su perfil."
+      },
+      {
+        "q": "¿Cómo consigo ayuda?",
+        "a": "Escríbanos a {{email}}. Le responde el equipo que construye Saloneo, también para ayudarle a configurar su salón: servicios, equipo y página de reservas."
+      }
+    ]
+  },
+  "ui": {
+    "breadcrumb": "Guías",
+    "back": "Todas las guías",
+    "read": "Leer la guía",
+    "related": "Siga leyendo",
+    "ctaTitle": "Pruebe Saloneo en su salón",
+    "ctaBody": "Plan gratuito, sin tarjeta bancaria. Su página de reservas puede estar en línea hoy mismo.",
+    "ctaButton": "Crear mi salón",
+    "faqMore": "¿Otra pregunta? Escríbanos:",
+    "notFoundTitle": "Esta guía no existe",
+    "notFoundBody": "Puede que el enlace sea antiguo o esté mal copiado.",
+    "loading": "Cargando…"
+  }
+}

@@ -1,5 +1,7 @@
-import React, { useEffect } from 'react';
+import React from 'react';
+import { useLocation, useNavigate } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
+import { LANG_KEY, localePath, publicLang, stripLang } from '../utils/locale';
 import { LanguageIcon } from '@heroicons/react/24/outline';
 
 const LANGUAGES: [string, string][] = [
@@ -17,15 +19,14 @@ const AuthLanguageSelector: React.FC<{ className?: string }> = ({ className = ''
   const { i18n } = useTranslation();
   const current = (i18n.resolvedLanguage || i18n.language || 'fr').split('-')[0];
 
-  // Charger la langue depuis localStorage au démarrage
-  useEffect(() => {
-    const saved = localStorage.getItem('saloneo-language');
-    if (saved && saved !== i18n.language) i18n.changeLanguage(saved);
-  }, [i18n]);
+  const { pathname, search, hash } = useLocation();
+  const navigate = useNavigate();
 
+  // Public pages carry the language in the URL: switch the prefix (App applies it); other pages switch in place
   const change = (code: string) => {
-    localStorage.setItem('saloneo-language', code);
-    i18n.changeLanguage(code);
+    localStorage.setItem(LANG_KEY, code);
+    if (publicLang(pathname)) navigate(localePath(stripLang(pathname), code) + search + hash);
+    else i18n.changeLanguage(code);
   };
 
   return (

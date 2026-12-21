@@ -4,7 +4,8 @@ import { AuthState, AuthCredentials, RegisterData, UserProfile } from './types';
 import { authAPI } from '../../services/api';
 import { AxiosError } from 'axios';
 import { disablePush } from '../pwa/pwa';
-import { socketService } from '../../services/socket';
+// Loaded on demand: socket.io and the stores it feeds stay out of the public pages' bundle
+const socket = () => import('../../services/socket').then((m) => m.socketService);
 
 interface AuthStore extends AuthState {
   login: (credentials: AuthCredentials) => Promise<void>;
@@ -134,7 +135,7 @@ export const useAuthStore = create<AuthStore>()(
           });
           
           // Connect to WebSocket
-          socketService.connect(token);
+          socket().then((s) => s.connect(token));
         } catch (error) {
           const message = error instanceof AxiosError 
             ? error.response?.data?.error || 'Identifiants invalides'
@@ -153,7 +154,7 @@ export const useAuthStore = create<AuthStore>()(
         localStorage.setItem('token', token);
         localStorage.setItem('refreshToken', refreshToken);
         set({ isAuthenticated: true, user: mapUserFromAPI(user), token, error: null });
-        socketService.connect(token);
+        socket().then((s) => s.connect(token));
         const { useProfileStore } = await import('../profile/store');
         useProfileStore.getState().loadProfile().catch(() => undefined);
       },
@@ -246,7 +247,7 @@ export const useAuthStore = create<AuthStore>()(
           });
           
           // Disconnect from WebSocket
-          socketService.disconnect();
+          socket().then((s) => s.disconnect());
       },
 
       checkAuth: async () => {

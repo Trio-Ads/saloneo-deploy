@@ -287,7 +287,7 @@ function getThankYouPageHTML(): string {
 <body>
     <div class="container">
         <div class="header">
-            <img src="https://saloneo.app/images/logos/Salon%C3%A9o%20Logo%20-%20White.png" alt="Saloneo" class="logo">
+            <img src="/images/logos/Salon%C3%A9o%20Logo%20-%20White.png" alt="Saloneo" class="logo">
         </div>
 
         <div class="content">
@@ -315,7 +315,7 @@ function getThankYouPageHTML(): string {
             <p><strong>Nous faisons toujours de notre mieux pour vous satisfaire</strong> et votre succès est notre priorité. Chaque commentaire que vous partagez nous rapproche de notre objectif : créer la meilleure plateforme de gestion de salon au monde.</p>
 
             <div style="margin: 30px 0;">
-                <a href="https://saloneo.app/dashboard" class="cta-button">Retour au tableau de bord</a>
+                <a href="/dashboard" class="cta-button">Retour au tableau de bord</a>
                 <a href="mailto:donotreply@saloneo.app?subject=Demande de support - Saloneo&body=Bonjour,%0A%0AJe souhaite contacter le support concernant Saloneo.%0A%0AMerci." class="cta-button" style="background: linear-gradient(135deg, #28a745 0%, #20c997 100%); box-shadow: 0 4px 15px rgba(40, 167, 69, 0.3);">Contacter le support</a>
             </div>
         </div>
@@ -326,8 +326,8 @@ function getThankYouPageHTML(): string {
             
             <div class="social-links">
                 <a href="mailto:donotreply@saloneo.app">Contact</a>
-                <a href="https://saloneo.app/privacy">Confidentialité</a>
-                <a href="https://saloneo.app/terms">Conditions</a>
+                <a href="/privacy">Confidentialité</a>
+                <a href="/terms">Conditions</a>
             </div>
             
             <p style="margin-top: 20px; font-size: 12px; color: #999;">
@@ -339,7 +339,7 @@ function getThankYouPageHTML(): string {
     <script>
         // Auto-redirect after 30 seconds
         setTimeout(function() {
-            window.location.href = 'https://saloneo.app/dashboard';
+            window.location.href = '/dashboard';
         }, 30000);
 
         // Add some interactivity

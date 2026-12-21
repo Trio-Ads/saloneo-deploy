@@ -28,6 +28,7 @@ import { WILAYAS, findWilaya } from '../utils/wilayas';
 import { generateSalonSlug } from '../utils/slug';
 import { logger } from '../utils/logger';
 import { pushTo } from './push';
+import { siteUrl } from '../utils/siteUrl';
 
 /**
  * Production gate: online payment of orders runs only with MARKETPLACE_PAYMENTS_ENABLED=1.
@@ -519,7 +520,7 @@ async function transition(id: string, from: OrderStatus[], to: OrderStatus, acto
   return MarketOrder.findById(id).lean() as any;
 }
 
-const frontend = () => process.env.FRONTEND_URL || 'https://saloneo.app';
+const frontend = siteUrl;
 const ascii = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^\x20-\x7e]/g, '').trim();
 const orderNumber = () => `CF-${Date.now().toString(36).slice(-4).toUpperCase()}${crypto.randomBytes(2).toString('hex').toUpperCase()}`;
 

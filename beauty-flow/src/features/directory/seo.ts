@@ -17,13 +17,23 @@ export function usePageMeta(title?: string, description?: string, jsonLd?: strin
     document.title = title;
     if (description) meta.content = description;
     const script = jsonLd ? Object.assign(document.createElement('script'), { type: 'application/ld+json', text: jsonLd }) : null;
-    if (script) document.head.appendChild(script);
+    if (script) {
+      // The server already put this page's JSON-LD in the HTML: ours replaces it, two copies would be flagged as duplicates
+      document.querySelectorAll('script[data-seo]').forEach((s) => s.remove());
+      document.head.appendChild(script);
+    }
     return () => {
       document.title = prevTitle;
       meta!.content = prevDescription;
       script?.remove();
     };
   }, [title, description, jsonLd]);
+}
+
+/** Title and description of a public page from seo.json (the same text the server puts in the HTML). */
+export function useSeoMeta(page: 'home' | 'pricing' | 'privacy' | 'directory' | 'guides') {
+  const { t, ready } = useTranslation('seo');
+  usePageMeta(ready ? t(`${page}.title`) : undefined, ready ? t(`${page}.description`) : undefined);
 }
 
 const absolute = (url?: string) => (url ? new URL(url, window.location.origin).href : undefined);

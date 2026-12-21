@@ -21,6 +21,7 @@ import { emailService } from './emailService';
 import { onCapacityFreed } from './waitlist';
 import { pushSalon } from './push';
 import { logger } from '../utils/logger';
+import { siteUrl } from '../utils/siteUrl';
 import {
   AvailabilityError, BookingSettings, bookWithLock, dateKey, dayNum, fmt, keyOf, normalizeBooking, nowIn, staffName, toMin, withSlotLock,
 } from './availability';
@@ -166,7 +167,7 @@ export function capacityFreed(salonId: string, date: string, stylistId?: string)
   onCapacityFreed(salonId, date, stylistId).catch((e) => logger.error('onCapacityFreed failed', e));
 }
 
-const frontend = () => process.env.FRONTEND_URL || 'https://saloneo.app';
+const frontend = siteUrl;
 const ascii = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^\x20-\x7e]/g, '').trim();
 
 /** New SATIM order for the deposit (each attempt needs its own order number). */

@@ -136,7 +136,7 @@ async function buildCards(userFilter: Record<string, unknown>): Promise<Director
 const TTL = 60_000;
 let cache: { at: number; cards: Promise<DirectoryCard[]> } | null = null;
 export const clearDirectoryCache = () => { cache = null; slotCache.clear(); };
-function listedCards(): Promise<DirectoryCard[]> {
+export function listedCards(): Promise<DirectoryCard[]> {
   if (!cache || Date.now() - cache.at > TTL) {
     const cards = buildCards(listedFilter);
     cache = { at: Date.now(), cards };
@@ -144,6 +144,9 @@ function listedCards(): Promise<DirectoryCard[]> {
   }
   return cache.cards;
 }
+
+/** Card of one salon (listed or not), undefined when it has no online service. */
+export const salonCard = async (slug: string): Promise<DirectoryCard | undefined> => (await buildCards({ slug, isActive: true }))[0];
 
 const publicCard = ({ _id, _text, _score, createdAt, servicesCount, ...card }: DirectoryCard) => card;
 
@@ -218,7 +221,7 @@ export const directoryFacets = async (req: Request, res: Response): Promise<void
 /** GET /api/public/directory/salon/:slug — the card of one salon (listed or not), for its page's title and JSON-LD. */
 export const directoryCard = async (req: Request, res: Response): Promise<void> => {
   try {
-    const [card] = await buildCards({ slug: req.params.slug, isActive: true });
+    const card = await salonCard(req.params.slug);
     if (!card) {
       res.status(404).json({ error: 'Salon not found' });
       return;
@@ -227,30 +230,5 @@ export const directoryCard = async (req: Request, res: Response): Promise<void> 
   } catch (error) {
     logger.error('Directory card error:', error);
     res.status(500).json({ error: 'Server error' });
-  }
-};
-
-const xml = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
-
-/** GET /sitemap.xml — marketing pages, directory filters and every listed salon. */
-export const sitemap = async (_req: Request, res: Response): Promise<void> => {
-  try {
-    const base = (process.env.FRONTEND_URL || 'https://www.saloneo.app').replace(/\/$/, '');
-    const cards = await listedCards();
-    const paths = new Set(['/', '/pricing', '/salons']);
-    for (const c of cards) {
-      for (const k of c.categories) paths.add(`/salons/${k}`);
-      if (!c.wilayaSlug) continue;
-      paths.add(`/salons/${c.wilayaSlug}`);
-      for (const k of c.categories) paths.add(`/salons/${c.wilayaSlug}/${k}`);
-    }
-    for (const c of cards) paths.add(`/salon/${encodeURIComponent(c.slug)}`);
-    res.type('application/xml').set('Cache-Control', 'public, max-age=3600').send(
-      '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-      + [...paths].map(p => `  <url><loc>${xml(base + p)}</loc></url>`).join('\n')
-      + '\n</urlset>\n');
-  } catch (error) {
-    logger.error('Sitemap error:', error);
-    res.status(500).send('');
   }
 };

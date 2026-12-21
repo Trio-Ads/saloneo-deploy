@@ -21,7 +21,8 @@
       "captionAdmin": "S ufella: tafelwit-ik n usenqed.",
       "captionSalon": "S yefus: asebter anida ṭṭfen imsaɣen-ik timlilin.",
       "altDashboard": "Tafelwit n usenqed n Saloneo: timlilin n wass-a, idrimen, tarbaɛt",
-      "altSalon": "Asebter n uḥeǧǧez n usalun, deg tiliɣri"
+      "altSalon": "Asebter n uḥeǧǧez n usalun, deg tiliɣri",
+      "eyebrow": "Ahil n usefrek i yisalunen n ucebbeḥ d ccbaḥa di Lezzayer"
     },
     "trades": {
       "lead": "I",
@@ -147,7 +148,8 @@
       "compareTitle": "Serwes iɣawasen",
       "feature": "Aɣawas",
       "enterprise": "Aṭas n yisalunen neɣ tuttriwin tiẓlayin? Aɣawas Tasbeddit yella s usuter.",
-      "contactUs": "Aru-yaɣ-d"
+      "contactUs": "Aru-yaɣ-d",
+      "eyebrow": "Ssumat n uhil n usefrek n usalun"
     },
     "faq": {
       "title": "Isteqsiyen yettuɣalen",
@@ -200,14 +202,15 @@
       "register": "Rnu amiḍan",
       "faq": "Isteqsiyen yettuɣalen",
       "rights": "Akk izerfan ttwaḥerzen.",
-      "privacy": "Tabaḍnit"
+      "privacy": "Tabaḍnit",
+      "guides": "Imniren"
     }
   },
   "directory": {
     "nav": "Akaram n yisalunen",
     "breadcrumb": "Abrid n tunigin",
     "heading": {
-      "all": "Af-d asalun, ṭṭef timlilit srid",
+      "all": "Isalunen n ucebbeḥ d ccbaḥa di Lezzayer: ṭṭef timlilit srid",
       "wilaya": "Isalunen n ccbaḥa deg {{wilaya}}",
       "category": "{{what}} di Lezzayer",
       "both": "{{what}} deg {{wilaya}}"
@@ -285,6 +288,11 @@
       "salonTitleShort": "{{name}} | Aḥeǧǧez srid",
       "salonDescription": "Ṭṭef timlilit srid ɣer {{name}}, {{city}}: imeẓla, ssumat d wakud ilelli.",
       "salonDescriptionShort": "Ṭṭef timlilit srid ɣer {{name}}: imeẓla, ssumat d wakud ilelli."
+    },
+    "intro": {
+      "wilaya": "Acebbeḥ, tameẓẓint, iccaren, ccbaḥa: isalunen n {{wilaya}} yettwajerden deg Saloneo, s ssumat-nsen, tiwenniwin-nsen d wakud-nsen ilelli.",
+      "category": "{{what}} deg Lezzayer meṛṛa: serwes imeẓla, ssumat d tiwenniwin, syin ṭṭef timlilit-ik srid deg kra n tsinin.",
+      "both": "{{what}} deg {{wilaya}}: serwes imeẓla, ssumat d tiwenniwin, syin ṭṭef timlilit-ik srid, war tiliɣri."
     }
   },
   "privacy": {

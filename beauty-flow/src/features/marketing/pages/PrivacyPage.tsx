@@ -6,6 +6,8 @@ import AuthLanguageSelector from '../../../components/AuthLanguageSelector';
 import SaloneoLogo from '../../../components/SaloneoLogo';
 import { isNativeApp } from '../../../native';
 import { CONTACT_EMAIL } from '../components/site';
+import { useLocalePath } from '../../../utils/locale';
+import { useSeoMeta } from '../../directory/seo';
 import { PolicySection, PRIVACY_FACTS, fillPolicy, privacyPolicyFor } from '../privacy';
 
 /** Public privacy policy: /privacy (default country) and /privacy/:country. The URL given to the App Store and Google Play; no login, reachable in the native app. */
@@ -16,7 +18,9 @@ const PrivacyPage: React.FC = () => {
   const navigate = useNavigate();
   const raw = t('sections', { returnObjects: true, skipInterpolation: true }) as unknown as PolicySection[];
   const sections = Array.isArray(raw) ? fillPolicy(raw) : [];
-  const home = isNativeApp ? '/auth/login' : '/';
+  const lp = useLocalePath();
+  useSeoMeta('privacy');
+  const home = isNativeApp ? '/auth/login' : lp('/');
   // Opened from a link inside the app: go back there; opened directly (store listing): go home
   const back = () => (window.history.state?.idx > 0 ? navigate(-1) : navigate(home));
 

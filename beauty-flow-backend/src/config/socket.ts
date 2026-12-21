@@ -3,6 +3,7 @@ import { Server as SocketServer, Socket } from 'socket.io';
 import jwt from 'jsonwebtoken';
 import { logger } from '../utils/logger';
 import { User } from '../models/User';
+import { siteUrl } from '../utils/siteUrl';
 
 interface AuthenticatedSocket extends Socket {
   userId?: string;
@@ -19,6 +20,7 @@ export const initializeSocket = (httpServer: HttpServer): SocketServer => {
   if (process.env.FRONTEND_URL) {
     allowedOrigins.push(process.env.FRONTEND_URL);
   }
+  allowedOrigins.push(siteUrl());
 
   const io = new SocketServer(httpServer, {
     cors: {

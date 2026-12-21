@@ -21,7 +21,8 @@
       "captionAdmin": "Üstte: gösterge paneliniz.",
       "captionSalon": "Sağda: müşterilerinizin randevu aldığı sayfa.",
       "altDashboard": "Saloneo gösterge paneli: günün randevuları, ciro, ekip",
-      "altSalon": "Bir salonun randevu sayfası, telefonda görünüm"
+      "altSalon": "Bir salonun randevu sayfası, telefonda görünüm",
+      "eyebrow": "Cezayir'deki kuaför ve güzellik salonları için yönetim yazılımı"
     },
     "trades": {
       "lead": "Şunlar için:",
@@ -147,7 +148,8 @@
       "compareTitle": "Planları karşılaştırın",
       "feature": "Plan",
       "enterprise": "Birden fazla salonunuz veya özel ihtiyaçlarınız mı var? Kurumsal plan teklif üzerinedir.",
-      "contactUs": "Bize yazın"
+      "contactUs": "Bize yazın",
+      "eyebrow": "Salon yönetim yazılımı fiyatları"
     },
     "faq": {
       "title": "Sık sorulan sorular",
@@ -200,14 +202,15 @@
       "register": "Hesap oluştur",
       "faq": "Sık sorulan sorular",
       "rights": "Tüm hakları saklıdır.",
-      "privacy": "Gizlilik"
+      "privacy": "Gizlilik",
+      "guides": "Rehberler"
     }
   },
   "directory": {
     "nav": "Salon rehberi",
     "breadcrumb": "Gezinme yolu",
     "heading": {
-      "all": "Bir salon bulun, çevrimiçi randevu alın",
+      "all": "Cezayir'deki kuaför ve güzellik salonları: online randevu alın",
       "wilaya": "{{wilaya}} güzellik salonları",
       "category": "Cezayir'de {{what}}",
       "both": "{{wilaya}} — {{what}}"
@@ -285,6 +288,11 @@
       "salonTitleShort": "{{name}} | Çevrimiçi randevu",
       "salonDescription": "{{name}}, {{city}} için çevrimiçi randevu alın: hizmetler, fiyatlar ve uygun saatler.",
       "salonDescriptionShort": "{{name}} için çevrimiçi randevu alın: hizmetler, fiyatlar ve uygun saatler."
+    },
+    "intro": {
+      "wilaya": "Kuaför, berber, tırnak, güzellik: {{wilaya}} bölgesinde Saloneo'ya kayıtlı salonlar; fiyatları, yorumları ve en yakın boş saatleriyle.",
+      "category": "Cezayir genelinde {{what}}: hizmetleri, fiyatları ve yorumları karşılaştırın, randevunuzu saniyeler içinde online alın.",
+      "both": "{{wilaya}} — {{what}}: hizmetleri, fiyatları ve yorumları karşılaştırın, telefon etmeden online randevu alın."
     }
   },
   "privacy": {

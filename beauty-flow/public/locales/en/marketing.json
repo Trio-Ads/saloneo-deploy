@@ -21,7 +21,8 @@
       "captionAdmin": "Top: your dashboard.",
       "captionSalon": "Right: the page where your clients book.",
       "altDashboard": "Saloneo dashboard: today's appointments, revenue, team",
-      "altSalon": "A salon's booking page on a phone"
+      "altSalon": "A salon's booking page on a phone",
+      "eyebrow": "Management software for hair and beauty salons in Algeria"
     },
     "trades": {
       "lead": "For",
@@ -147,7 +148,8 @@
       "compareTitle": "Compare plans",
       "feature": "Plan",
       "enterprise": "Several salons or special needs? The Enterprise plan is priced on request.",
-      "contactUs": "Write to us"
+      "contactUs": "Write to us",
+      "eyebrow": "Salon management software pricing"
     },
     "faq": {
       "title": "Frequently asked questions",
@@ -200,14 +202,15 @@
       "register": "Create an account",
       "faq": "FAQ",
       "rights": "All rights reserved.",
-      "privacy": "Privacy"
+      "privacy": "Privacy",
+      "guides": "Guides"
     }
   },
   "directory": {
     "nav": "Salon directory",
     "breadcrumb": "Breadcrumb",
     "heading": {
-      "all": "Find a salon and book online",
+      "all": "Hair and beauty salons in Algeria: book online",
       "wilaya": "Beauty salons in {{wilaya}}",
       "category": "{{what}} in Algeria",
       "both": "{{what}} in {{wilaya}}"
@@ -285,6 +288,11 @@
       "salonTitleShort": "{{name}} | Online booking",
       "salonDescription": "Book online at {{name}}, {{city}}: services, prices and availability.",
       "salonDescriptionShort": "Book online at {{name}}: services, prices and availability."
+    },
+    "intro": {
+      "wilaya": "Hair, barber, nails, beauty: the salons in {{wilaya}} listed on Saloneo, with their prices, reviews and next free slots.",
+      "category": "{{what}} across Algeria: compare services, prices and reviews, then book your appointment online in seconds.",
+      "both": "{{what}} in {{wilaya}}: compare services, prices and reviews, then book your slot online, no phone call needed."
     }
   },
   "privacy": {

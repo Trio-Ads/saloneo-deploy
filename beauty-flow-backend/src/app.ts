@@ -27,7 +27,7 @@ import adminRoutes from './routes/admin.routes';
 import feedbackRoutes from './routes/feedback.routes';
 import reviewRoutes from './routes/review.routes';
 import { emailService } from './services/emailService';
-import { sitemap } from './controllers/directory.controller';
+import { robots, sitemap, spaPage } from './services/seo';
 import waitlistRoutes from './routes/waitlist.routes';
 import { startWaitlistCron } from './services/waitlist';
 import depositRoutes from './routes/deposit.routes';
@@ -37,6 +37,7 @@ import { adminMarketRoutes, marketRoutes, supplierRoutes } from './routes/market
 import { startMarketplaceJobs } from './services/marketplace';
 import pushRoutes from './routes/push.routes';
 import { startAccountDeletionCron } from './services/accountDeletion';
+import { siteUrl } from './utils/siteUrl';
 
 // Load environment variables
 dotenv.config();
@@ -86,6 +87,7 @@ const allowedOrigins = [
   'http://127.0.0.1:3001',
   'http://127.0.0.1:5173',
   process.env.FRONTEND_URL,
+  siteUrl(),
   ...(process.env.CORS_ORIGIN || '').split(',').map(o => o.trim()),
 ].filter(Boolean);
 
@@ -200,6 +202,7 @@ app.get('/health', (_req: Request, res: Response) => {
 });
 
 app.get('/sitemap.xml', sitemap);
+app.get('/robots.txt', robots);
 
 // Debug middleware for feedback routes
 app.use('/api/feedback', (req, res, next) => {
@@ -247,12 +250,15 @@ if (process.env.NODE_ENV === 'production') {
   
   // Configuration pour servir les fichiers statiques avec les bons headers
   app.use(express.static(publicPath, {
+    index: false, // "/" goes to spaPage like every other page
     maxAge: '1d',
     etag: true,
     lastModified: true,
     setHeaders: (res, path) => {
       // index.html must never be cached: it references hashed bundles that change on every deploy
       if (/(index\.html|sw\.js|\.webmanifest)$/.test(path)) res.setHeader('Cache-Control', 'no-cache');
+      // Vite bundles are content-hashed: a new deploy means new file names
+      else if (/[\\/]assets[\\/]/.test(path)) res.setHeader('Cache-Control', 'public, max-age=31536000, immutable');
       // Définir les types MIME corrects
       if (path.endsWith('.css')) {
         res.setHeader('Content-Type', 'text/css');
@@ -279,8 +285,7 @@ if (process.env.NODE_ENV === 'production') {
       return;
     }
     
-    res.setHeader('Cache-Control', 'no-cache');
-    res.sendFile(path.join(publicPath, 'index.html'));
+    spaPage(req, res);
   });
 } else {
   // 404 handler for development

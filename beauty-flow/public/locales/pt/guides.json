@@ -1,0 +1,244 @@
+{
+  "index": {
+    "title": "Guias para gerir um salão de beleza na Argélia | Saloneo",
+    "description": "Conselhos práticos para cabeleireiros e institutos de beleza na Argélia: software de gestão, faltas a marcações, reservas online, horários da equipa e visibilidade.",
+    "h1": "Guias para salões",
+    "intro": "Conselhos concretos para quem gere cabeleireiros, barbearias, salões de unhas e institutos de beleza na Argélia: encher melhor a agenda, perder menos marcações e ser encontrado por novas clientes."
+  },
+  "articles": {
+    "choisir-logiciel-gestion-salon": {
+      "title": "Software de gestão para salões na Argélia: como escolher",
+      "description": "Agenda, fichas de clientes, equipa, preços em dinares, pagamento por CIB ou Edahabia: os critérios para escolher um software de gestão adequado ao seu salão.",
+      "sections": [
+        {
+          "h2": "O que um software tem de resolver no dia a dia",
+          "paragraphs": [
+            "Um cabeleireiro ou um instituto de beleza assenta em três coisas: uma agenda fiável, fichas de clientes atualizadas e uma equipa que sabe quem faz o quê. O caderno de marcações e as mensagens de WhatsApp chegam enquanto o salão é pequeno. Assim que duas ou três pessoas trabalham ao mesmo tempo, as marcações duplicadas, os esquecimentos e os horários perdidos saem caros.",
+            "Antes de comparar programas, anote o que hoje lhe faz perder tempo: as chamadas a meio de um serviço, as clientes que faltam, o horário refeito todas as semanas. A ferramenta certa é a que resolve esses problemas, não a que apresenta a lista de funcionalidades mais longa."
+          ]
+        },
+        {
+          "h2": "Os critérios que contam para um salão na Argélia",
+          "paragraphs": [
+            "Os preços devem aparecer em dinares, e a assinatura deve poder ser paga localmente, com cartão CIB ou Edahabia, sem cartão internacional. A língua também conta: a sua equipa e as suas clientes devem poder usar a ferramenta em francês ou em árabe. E a agenda tem de conhecer a sua semana real, com a sexta-feira fechada se for o seu caso e os dias de Aid.",
+            "Por fim, confirme que o software funciona bem no telemóvel. Num salão, a agenda consulta-se de pé, entre duas clientes, raramente sentado ao computador. Uma ferramenta pensada primeiro para o escritório acaba depressa abandonada pela equipa."
+          ]
+        },
+        {
+          "h2": "Agenda, clientes, equipa: o essencial",
+          "paragraphs": [
+            "Uma agenda séria liga cada marcação a um serviço e a uma pessoa, mostra o seu estado e recusa sobreposições. As fichas de clientes guardam os contactos, o histórico de visitas e notas, por exemplo uma fórmula de coloração. Do lado da equipa, cada membro tem os seus horários e as suas ausências, e a agenda só propõe os horários em que essa pessoa está mesmo disponível.",
+            "A reserva online tornou-se um critério por direito próprio. Uma página com o nome do seu salão, onde as clientes veem os seus serviços e preços e escolhem elas próprias o horário, poupa-lhe boa parte das chamadas e das mensagens."
+          ]
+        },
+        {
+          "h2": "Experimentar antes de se comprometer",
+          "paragraphs": [
+            "Desconfie de compromissos longos assinados sem experimentar. Um plano gratuito permite registar alguns serviços, fazer marcações reais e ver se a equipa adota a ferramenta. Pergunte também quem tem acesso aos seus dados e o que lhes acontece se deixar de usar o serviço.",
+            "O Saloneo foi pensado para os salões da Argélia: agenda, fichas de clientes, equipa, stock e página de reservas online, em dinares, com uma assinatura paga por CIB ou Edahabia. Cada conta começa no plano Gratuito, sem cartão bancário, para poder avaliar por si."
+          ]
+        }
+      ]
+    },
+    "reduire-rendez-vous-manques": {
+      "title": "Faltas às marcações no salão: 5 formas de as reduzir",
+      "description": "Lembretes antes da marcação, cancelamento fácil, lista de espera, sinal online: cinco métodos simples para reduzir as faltas às marcações no seu salão de beleza.",
+      "sections": [
+        {
+          "h2": "Quanto custa uma marcação falhada",
+          "paragraphs": [
+            "Uma cliente que não aparece é um horário pago em tempo de trabalho mas não em receita, e muitas vezes outra cliente recusada para esse mesmo horário. Num serviço longo, como uma coloração, um alisamento ou unhas de gel, a perda pode chegar a meio dia.",
+            "A maioria das faltas não é má vontade: um esquecimento, um imprevisto de última hora ou uma cliente que não se atreve a ligar para cancelar. Cada método abaixo responde a uma dessas causas."
+          ]
+        },
+        {
+          "h2": "1. Lembrar a marcação no momento certo",
+          "paragraphs": [
+            "O lembrete continua a ser a arma mais simples contra o esquecimento. Uma mensagem na véspera dá tempo para a cliente se organizar; outra umas horas antes apanha as distraídas. No Saloneo, cada marcação confirmada envia um lembrete por e-mail na véspera e outro cerca de duas horas antes, desde que a cliente tenha deixado o endereço.",
+            "Para as clientes sem e-mail, mantenha o hábito de uma mensagem rápida na véspera. O importante é a regularidade: uma cliente que sabe que vai ser lembrada leva a marcação mais a sério."
+          ]
+        },
+        {
+          "h2": "2. Facilitar o cancelamento",
+          "paragraphs": [
+            "Quanto mais fácil é cancelar, menos faltas há: uma cliente que pode libertar o horário em dois cliques fá-lo, em vez de simplesmente não aparecer. Com o Saloneo, cada reserva online vem com uma ligação que permite à cliente mudar ou cancelar a marcação sozinha."
+          ]
+        },
+        {
+          "h2": "3. Preencher os horários que ficam livres",
+          "paragraphs": [
+            "Um horário libertado só se perde se ninguém o aproveitar. A lista de espera do Saloneo permite avisar as clientes interessadas quando surge uma vaga, para que seja ocupada depressa em vez de ficar vazia."
+          ]
+        },
+        {
+          "h2": "4. Pedir um sinal nos serviços longos",
+          "paragraphs": [
+            "Nos serviços que ocupam várias horas, o sinal é o meio mais eficaz: uma cliente que já pagou uma parte aparece, ou avisa. No Saloneo, escolhe serviço a serviço um sinal fixo ou uma percentagem do preço, com um prazo de cancelamento gratuito. Antes desse prazo, a cliente é reembolsada; depois, ou em caso de falta, o sinal fica para o salão.",
+            "A cliente paga com cartão CIB ou Edahabia, através da SATIM. Se o pagamento de sinais online ainda não estiver ativo na sua conta, o Saloneo indica-o nas definições do serviço, e as suas definições ficam guardadas."
+          ]
+        },
+        {
+          "h2": "5. Acompanhar as faltas",
+          "paragraphs": [
+            "Registe sempre as faltas na agenda. Saberá quantas marcações se perdem por mês, que serviços são afetados e que clientes faltam com frequência. É com essa informação que vai decidir onde exigir um sinal, em vez de o impor a toda a gente e desencorajar as clientes fiéis."
+          ]
+        }
+      ]
+    },
+    "reservation-en-ligne-salon": {
+      "title": "Reservas online para salões: marcações 24 horas por dia",
+      "description": "Uma página de reservas aberta dia e noite, com os seus serviços e preços em dinares: como a pôr a funcionar e como a dar a conhecer às suas clientes habituais.",
+      "sections": [
+        {
+          "h2": "Porque é que as suas clientes querem reservar online",
+          "paragraphs": [
+            "Muitas clientes lembram-se de marcar à noite, no fim do dia, quando o salão está fechado. Outras não gostam de telefonar, ou encontram a linha ocupada enquanto está a atender. Uma página de reservas aberta dia e noite recolhe esses pedidos em vez de os deixar ir para outro salão.",
+            "Para o salão, também significa menos interrupções: cada chamada atendida durante um serviço deixa à espera a cliente que está na cadeira.",
+            "A página serve ainda de montra. Uma cliente que hesita entre dois salões vê logo os seus preços, as suas fotos e a sua disponibilidade, sem ter de perguntar. Preços claros dão confiança, sobretudo numa primeira visita, e evitam que repita as mesmas respostas por mensagem o dia inteiro."
+          ]
+        },
+        {
+          "h2": "O que uma boa página de reservas mostra",
+          "paragraphs": [
+            "Em poucos segundos, a cliente deve encontrar os seus serviços, a duração e o preço em dinares, e depois os horários realmente livres. No Saloneo, os horários propostos têm em conta o seu horário de abertura, as pausas, os dias de fecho e o horário de cada membro da equipa. Com os planos Starter e Pro, personaliza a página: modelo, cores e fotos.",
+            "Resultado: nenhuma marcação feita a uma hora em que não está ninguém, e nenhuma sobreposição com uma marcação registada no salão."
+          ]
+        },
+        {
+          "h2": "Pôr a página online numa tarde",
+          "paragraphs": [
+            "Comece pela lista dos seus serviços, com a duração e o preço, e depois o horário de abertura e os períodos de fecho, como o Aid ou as férias. Acrescente os membros da equipa e os serviços que cada um faz. Por fim, escolha o seu logótipo e algumas fotos do salão.",
+            "Faça depois um teste a partir de um telemóvel, como faria uma cliente: escolher um serviço, um horário, confirmar. Verá logo o que falta ou o que não está claro."
+          ]
+        },
+        {
+          "h2": "Dar a conhecer a sua ligação",
+          "paragraphs": [
+            "Uma página de reservas só serve se a encontrarem. Ponha a ligação na bio do Instagram, na página do Facebook, no estado do WhatsApp e na sua ficha do Google. Quando uma cliente pedir uma marcação por mensagem, envie-lhe a ligação em vez de propor horários um a um.",
+            "A cliente recebe depois uma ligação para alterar ou cancelar, e a marcação aparece diretamente na sua agenda, em todos os seus dispositivos. No Saloneo, a página de reservas está incluída em todos os planos, incluindo o plano Gratuito."
+          ]
+        }
+      ]
+    },
+    "planning-equipe-salon": {
+      "title": "Horários da equipa no salão: turnos, ausências e comissões",
+      "description": "Horário de cada membro, ausências, marcações atribuídas, comissões: como organizar os horários da equipa do seu salão sem tensões nem marcações esquecidas.",
+      "sections": [
+        {
+          "h2": "Um horário claro evita muitas tensões",
+          "paragraphs": [
+            "Num salão, os atritos vêm muitas vezes do horário: quem trabalha ao sábado, quem sai mais cedo à quinta-feira, quem atende a cliente que chegou sem marcação. Quando essas regras vivem na cabeça da gerente ou numa folha de papel na parede, mudam de dia para dia e todos se sentem prejudicados.",
+            "Um horário escrito, visível para todos e ligado à agenda, resolve o problema: cada um sabe quando trabalha, e as clientes só podem reservar nas horas em que está mesmo alguém."
+          ]
+        },
+        {
+          "h2": "Horário de cada membro e ausências",
+          "paragraphs": [
+            "Comece pelo horário de abertura do salão, com as pausas, e depois o horário de cada pessoa, que pode variar de um dia para o outro. No Saloneo, os horários propostos online cruzam os dois: uma cabeleireira que começa às 11h não recebe marcações às 9h.",
+            "As ausências registam-se com antecedência, para um dia inteiro ou umas horas, por férias, doença ou uma consulta médica: nenhuma marcação é proposta nesses horários. Pode também convidar cada membro da equipa a consultar o seu horário e a fazer os pedidos de férias a partir do telemóvel."
+          ]
+        },
+        {
+          "h2": "Atribuir cada marcação a alguém",
+          "paragraphs": [
+            "Uma marcação sem responsável é uma marcação que ninguém prepara. Atribua cada marcação a uma pessoa que faça o serviço. As clientes fiéis têm muitas vezes a sua cabeleireira de confiança: anote-o na ficha delas para não as desiludir.",
+            "Quando uma cliente reserva online, os horários propostos dependem da disponibilidade dos membros que fazem o serviço escolhido: não há nada a verificar à mão.",
+            "Esta atribuição também serve para medir a atividade: o painel do Saloneo mostra, para cada membro, as suas marcações, as concluídas e a faturação dos serviços realizados."
+          ]
+        },
+        {
+          "h2": "Comissões: uma regra simples e escrita",
+          "paragraphs": [
+            "A maioria dos salões paga com um fixo, uma comissão sobre os serviços ou uma mistura dos dois. Seja qual for o seu sistema, escreva a regra: a percentagem, o que conta (só serviços, ou também venda de produtos), a base de cálculo (preço de tabela ou preço cobrado depois de um desconto) e a data do cálculo.",
+            "O Saloneo não calcula as comissões por si, mas dá-lhe a base: a faturação de cada membro. Depois de fixada a regra, o cálculo leva poucos minutos no fim do mês, e cada um pode confirmá-lo."
+          ]
+        }
+      ]
+    },
+    "salon-visible-google-annuaire": {
+      "title": "Tornar o seu salão visível no Google e num diretório",
+      "description": "Ficha do Google, avaliações, diretório de salões, dados coerentes: os passos para que as clientes da sua wilaya encontrem o seu salão e façam a reserva online.",
+      "sections": [
+        {
+          "h2": "Onde as suas futuras clientes a procuram",
+          "paragraphs": [
+            "Quando alguém procura «cabeleireiro Orão» ou «salão de unhas perto de mim», olha primeiro para o mapa do Google e para os primeiros resultados, depois para o Instagram. Se o seu salão não aparece lá com morada, horário e fotos recentes, escolhe o salão ao lado sem sequer saber que existe.",
+            "Ser visível não exige orçamento de publicidade no início. É preciso sobretudo informação completa, igual em todo o lado, e uma forma simples de reservar."
+          ]
+        },
+        {
+          "h2": "A ficha Google do seu estabelecimento",
+          "paragraphs": [
+            "Crie ou reivindique a ficha do seu salão no Google Business Profile. Escolha a categoria certa (cabeleireiro, instituto de beleza, barbearia), indique a morada exata, o telefone e o horário, incluindo os fechos excecionais. Acrescente fotos verdadeiras: a fachada para que a reconheçam, o interior e os seus trabalhos.",
+            "As avaliações pesam muito nos resultados locais. Peça-as simplesmente às clientes satisfeitas, no momento de pagar, e responda a cada uma, incluindo às críticas. No campo «website» ou «reservas» da ficha, ponha o endereço da sua página de reservas.",
+            "Publique de vez em quando na ficha: um serviço novo, uma foto de um trabalho, o horário nos feriados. Uma ficha ativa inspira mais confiança do que uma esquecida há dois anos."
+          ]
+        },
+        {
+          "h2": "O diretório de salões do Saloneo",
+          "paragraphs": [
+            "O diretório do Saloneo permite às clientes procurar um salão por wilaya e por atividade: cabeleireiro, barbearia, unhas, estética, spa e hammam, maquilhagem e noivas. O seu salão aparece lá assim que um dos seus serviços pode ser reservado online. Na sua conta, decide se quer figurar ou não, e indica a sua wilaya e a sua cidade.",
+            "Cada salão tem a sua página, com um título que inclui o nome, a atividade e a cidade, e informação estruturada que o Google sabe ler. Isso ajuda a sua página a aparecer quando alguém procura o seu salão pelo nome."
+          ]
+        },
+        {
+          "h2": "Os mesmos dados em todo o lado",
+          "paragraphs": [
+            "O nome, a morada e o telefone devem estar escritos da mesma forma no Google, no Instagram, no Facebook e na sua página de reservas. Dados contraditórios confundem tanto os motores de busca como as clientes. Lembre-se também de atualizar o horário em todo o lado antes do Ramadão e das festas.",
+            "Por fim, ponha a ligação de reservas nas suas mensagens, publicações e bio. Uma cliente que reservou com facilidade da primeira vez volta pelo mesmo caminho."
+          ]
+        }
+      ]
+    }
+  },
+  "faq": {
+    "title": "Perguntas frequentes",
+    "items": [
+      {
+        "q": "O Saloneo é gratuito?",
+        "a": "Cada conta começa no plano Gratuito, sem cartão bancário: {{freeAppointments}} marcações por mês, {{freeClients}} clientes, {{freeServices}} serviços e a página de reservas online. Quando o seu salão crescer, o plano Starter custa {{starter}} por mês e o plano Pro {{pro}} por mês; com pagamento anual, paga menos {{discount}} %."
+      },
+      {
+        "q": "Como se paga a assinatura?",
+        "a": "Com cartão CIB ou Edahabia, através do serviço de pagamento seguro SATIM, na página Assinatura da sua conta. Não é preciso cartão internacional."
+      },
+      {
+        "q": "Em que línguas está disponível o Saloneo?",
+        "a": "Em francês, árabe, cabila, inglês, espanhol, português e turco. Você, a sua equipa e as suas clientes escolhem cada um a sua língua, a qualquer momento."
+      },
+      {
+        "q": "Existe uma aplicação móvel?",
+        "a": "O Saloneo funciona no navegador de qualquer telemóvel, tablet ou computador. No telemóvel, pode adicioná-lo ao ecrã principal como uma aplicação e ativar as notificações. As aplicações para iOS e Android estão em preparação."
+      },
+      {
+        "q": "Como funciona a página de reservas?",
+        "a": "O seu salão tem uma página com o seu nome, os seus serviços, os preços em dinares e os horários livres. Partilha a ligação no Instagram, no Facebook ou no WhatsApp, e as marcações chegam diretamente à sua agenda. Está incluída em todos os planos; a escolha do modelo e das cores está incluída a partir do Starter."
+      },
+      {
+        "q": "As minhas clientes precisam de uma conta para reservar?",
+        "a": "Não. Escolhem um serviço e um horário, deixam os seus contactos e recebem uma ligação para alterar ou cancelar a marcação."
+      },
+      {
+        "q": "Quem tem acesso aos dados do meu salão?",
+        "a": "Você e os membros da sua equipa. As ligações são cifradas (HTTPS) e os dados são tratados de acordo com a lei argelina 18-07 sobre a proteção de dados pessoais, como explica a nossa política de privacidade. Pode eliminar a sua conta a partir do seu perfil."
+      },
+      {
+        "q": "Como obtenho ajuda?",
+        "a": "Escreva-nos para {{email}}. Quem responde é a equipa que constrói o Saloneo, incluindo para ajudar a configurar o seu salão: serviços, equipa e página de reservas."
+      }
+    ]
+  },
+  "ui": {
+    "breadcrumb": "Guias",
+    "back": "Todos os guias",
+    "read": "Ler o guia",
+    "related": "Continue a ler",
+    "ctaTitle": "Experimente o Saloneo no seu salão",
+    "ctaBody": "Plano gratuito, sem cartão bancário. A sua página de reservas pode estar online hoje.",
+    "ctaButton": "Criar o meu salão",
+    "faqMore": "Outra pergunta? Escreva-nos:",
+    "notFoundTitle": "Este guia não existe",
+    "notFoundBody": "A ligação pode ser antiga ou estar mal copiada.",
+    "loading": "A carregar…"
+  }
+}

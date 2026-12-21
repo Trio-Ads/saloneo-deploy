@@ -21,7 +21,8 @@
       "captionAdmin": "Em cima: o seu painel.",
       "captionSalon": "À direita: a página onde os seus clientes reservam.",
       "altDashboard": "Painel do Saloneo: marcações do dia, faturação, equipa",
-      "altSalon": "Página de reservas de um salão, vista num telemóvel"
+      "altSalon": "Página de reservas de um salão, vista num telemóvel",
+      "eyebrow": "Software de gestão para cabeleireiros e salões de beleza na Argélia"
     },
     "trades": {
       "lead": "Para",
@@ -147,7 +148,8 @@
       "compareTitle": "Comparar os planos",
       "feature": "Plano",
       "enterprise": "Vários salões ou necessidades específicas? O plano Empresa é sob orçamento.",
-      "contactUs": "Escrever-nos"
+      "contactUs": "Escrever-nos",
+      "eyebrow": "Preços do software de gestão de salões"
     },
     "faq": {
       "title": "Perguntas frequentes",
@@ -200,14 +202,15 @@
       "register": "Criar uma conta",
       "faq": "Perguntas frequentes",
       "rights": "Todos os direitos reservados.",
-      "privacy": "Privacidade"
+      "privacy": "Privacidade",
+      "guides": "Guias"
     }
   },
   "directory": {
     "nav": "Diretório de salões",
     "breadcrumb": "Trilha de navegação",
     "heading": {
-      "all": "Encontre um salão e reserve online",
+      "all": "Cabeleireiros e salões de beleza na Argélia: reserve online",
       "wilaya": "Salões de beleza em {{wilaya}}",
       "category": "{{what}} na Argélia",
       "both": "{{what}} em {{wilaya}}"
@@ -285,6 +288,11 @@
       "salonTitleShort": "{{name}} | Reserva online",
       "salonDescription": "Reserve online em {{name}}, {{city}}: serviços, preços e disponibilidade.",
       "salonDescriptionShort": "Reserve online em {{name}}: serviços, preços e disponibilidade."
+    },
+    "intro": {
+      "wilaya": "Cabeleireiro, barbeiro, unhas, estética: os salões de {{wilaya}} inscritos no Saloneo, com preços, avaliações e próximos horários livres.",
+      "category": "{{what}} em toda a Argélia: compare serviços, preços e avaliações e reserve a sua marcação online em segundos.",
+      "both": "{{what}} em {{wilaya}}: compare serviços, preços e avaliações e reserve o seu horário online, sem telefonar."
     }
   },
   "privacy": {

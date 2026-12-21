@@ -17,6 +17,7 @@ import DepositsTab from './deposits/DepositsTab';
 import { useAuthStore } from '../../auth/store';
 import { profileAPI } from '../../../services/api';
 import { Panel, IconButton, Segmented } from '../../../components/ui';
+import { LANG_KEY } from '../../../utils/locale';
 
 interface ExtendedProfile extends Profile {
   email?: string;
@@ -209,6 +210,7 @@ const ProfileForm: React.FC = () => {
   const handleLanguageChange = async (newLanguage: string) => {
     try {
       // Changer la langue dans i18n immédiatement pour l'interface
+      localStorage.setItem(LANG_KEY, newLanguage);
       i18n.changeLanguage(newLanguage);
       setValue('language', newLanguage as Profile['language']);
 

@@ -21,7 +21,8 @@
       "captionAdmin": "En haut : votre tableau de bord.",
       "captionSalon": "À droite : la page où vos clients réservent.",
       "altDashboard": "Tableau de bord Saloneo : rendez-vous du jour, chiffre d'affaires, équipe",
-      "altSalon": "Page de réservation d'un salon, vue sur téléphone"
+      "altSalon": "Page de réservation d'un salon, vue sur téléphone",
+      "eyebrow": "Logiciel de gestion pour salons de coiffure et de beauté en Algérie"
     },
     "trades": {
       "lead": "Pour les",
@@ -147,7 +148,8 @@
       "compareTitle": "Comparer les plans",
       "feature": "Plan",
       "enterprise": "Plusieurs salons ou besoins particuliers ? Le plan Entreprise est sur devis.",
-      "contactUs": "Nous écrire"
+      "contactUs": "Nous écrire",
+      "eyebrow": "Tarifs du logiciel de gestion de salon"
     },
     "faq": {
       "title": "Questions fréquentes",
@@ -200,14 +202,15 @@
       "register": "Créer un compte",
       "faq": "Questions fréquentes",
       "rights": "Tous droits réservés.",
-      "privacy": "Confidentialité"
+      "privacy": "Confidentialité",
+      "guides": "Guides"
     }
   },
   "directory": {
     "nav": "Annuaire des salons",
     "breadcrumb": "Fil d'Ariane",
     "heading": {
-      "all": "Trouvez un salon et réservez en ligne",
+      "all": "Salons de coiffure et de beauté en Algérie : réservez en ligne",
       "wilaya": "Salons de beauté à {{wilaya}}",
       "category": "{{what}} en Algérie",
       "both": "{{what}} à {{wilaya}}"
@@ -285,6 +288,11 @@
       "salonTitleShort": "{{name}} | Réservation en ligne",
       "salonDescription": "Réservez en ligne chez {{name}}, {{city}} : prestations, prix et disponibilités.",
       "salonDescriptionShort": "Réservez en ligne chez {{name}} : prestations, prix et disponibilités."
+    },
+    "intro": {
+      "wilaya": "Coiffure, barbier, ongles, esthétique : les salons inscrits sur Saloneo à {{wilaya}}, avec leurs prix, leurs avis et leurs prochains créneaux libres.",
+      "category": "{{what}} partout en Algérie : comparez prestations, prix et avis, puis réservez votre rendez-vous en ligne en quelques secondes.",
+      "both": "{{what}} à {{wilaya}} : comparez prestations, prix et avis, puis réservez votre créneau en ligne, sans appeler."
     }
   },
   "privacy": {

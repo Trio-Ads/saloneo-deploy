@@ -1,0 +1,22 @@
+{
+  "home": {
+    "title": "Software de gestión para peluquerías y salones de belleza",
+    "description": "Agenda, fichas de clientes, stock y reservas en línea para tu peluquería, barbería o centro de estética en Argelia. Prueba Saloneo gratis y sin tarjeta."
+  },
+  "pricing": {
+    "title": "Precios de Saloneo: software para salones, en dinares",
+    "description": "Compara los planes de Saloneo para peluquerías y salones de belleza en Argelia: plan gratuito, precios en dinares, sin permanencia. Crea tu cuenta en 2 minutos."
+  },
+  "privacy": {
+    "title": "Política de privacidad | Saloneo, software para salones",
+    "description": "Cómo Saloneo recoge, usa y protege los datos de los salones y de sus clientes, conforme a la ley argelina 18-07. Conoce tus derechos y escríbenos."
+  },
+  "directory": {
+    "title": "Directorio de peluquerías y salones de belleza en Argelia",
+    "description": "Encuentra una peluquería, barbería, salón de uñas o centro de estética cerca de ti en Argelia: precios, opiniones y huecos libres. Reserva en línea gratis."
+  },
+  "guides": {
+    "title": "Guías para gestionar y hacer crecer tu salón de belleza",
+    "description": "Consejos prácticos para gestionar una peluquería o un salón de belleza en Argelia: citas, clientes, precios, equipo y stock. Lee nuestras guías y aplícalas ya."
+  }
+}

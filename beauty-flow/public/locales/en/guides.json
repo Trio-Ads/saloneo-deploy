@@ -1,0 +1,244 @@
+{
+  "index": {
+    "title": "Guides for running a beauty salon in Algeria | Saloneo",
+    "description": "Practical advice for hair and beauty salons in Algeria: management software, missed appointments, online booking, team schedules and getting found online.",
+    "h1": "Guides for salons",
+    "intro": "Hands-on advice for owners of hair salons, barbershops, nail bars and beauty institutes in Algeria: fill the calendar, lose fewer appointments and get found by new clients."
+  },
+  "articles": {
+    "choisir-logiciel-gestion-salon": {
+      "title": "Salon management software in Algeria: how to choose",
+      "description": "Calendar, client records, team, prices in dinars, CIB or Edahabia payment: the criteria for choosing management software that fits your salon in Algeria.",
+      "sections": [
+        {
+          "h2": "What software has to solve day to day",
+          "paragraphs": [
+            "A hair salon or beauty institute runs on three things: a reliable calendar, up-to-date client records and a team that knows who does what. A paper appointment book and WhatsApp messages are enough while the salon is small. As soon as two or three people work at the same time, double bookings, forgotten appointments and lost slots get expensive.",
+            "Before comparing software, write down what wastes your time today: phone calls in the middle of a service, clients who don't turn up, a schedule redone every week. The right tool is the one that fixes those problems, not the one with the longest feature list."
+          ]
+        },
+        {
+          "h2": "The criteria that matter for a salon in Algeria",
+          "paragraphs": [
+            "Prices must be shown in dinars, and the subscription must be payable locally, by CIB or Edahabia card, without an international card. Language matters too: your team and your clients should be able to use the tool in French or Arabic. And the calendar has to know your real week, with Friday closed if that is your case, and the Eid holidays.",
+            "Finally, check that the software works well on a phone. In a salon, people check the calendar standing up, between two clients, rarely sitting at a computer. A tool designed for the office first will soon be dropped by the team."
+          ]
+        },
+        {
+          "h2": "Calendar, clients, team: the essentials",
+          "paragraphs": [
+            "A serious calendar links each appointment to a service and to a person, shows its status and refuses overlaps. Client records keep contact details, visit history and notes, such as a colour formula. On the team side, each member has their own hours and absences, and the calendar only offers slots when that person is really available.",
+            "Online booking has become a criterion in its own right. A page in your salon's name, where clients see your services and prices and pick their own slot, saves you a good share of calls and messages."
+          ]
+        },
+        {
+          "h2": "Try before you commit",
+          "paragraphs": [
+            "Be wary of long commitments signed without a trial. A free plan lets you enter a few services, take real appointments and see whether the team adopts the tool. Also ask who has access to your data and what happens to it if you stop.",
+            "Saloneo was built for salons in Algeria: calendar, client records, team, stock and an online booking page, in dinars, with a subscription payable by CIB or Edahabia. Every account starts on the Free plan, with no bank card, so you can judge for yourself."
+          ]
+        }
+      ]
+    },
+    "reduire-rendez-vous-manques": {
+      "title": "Missed salon appointments: 5 ways to reduce no-shows",
+      "description": "Reminders before the appointment, easy cancellation, a waiting list, an online deposit: five simple methods to reduce no-shows in your hair or beauty salon.",
+      "sections": [
+        {
+          "h2": "What a no-show really costs",
+          "paragraphs": [
+            "A client who doesn't come is a slot paid for in working time but not in revenue, and often another client turned away for that same slot. For a long service, such as a colour, a straightening treatment or a set of nails, the loss can add up to half a day.",
+            "Most no-shows are not bad faith: a client forgot, something came up at the last minute, or they didn't dare call to cancel. Each method below answers one of those causes."
+          ]
+        },
+        {
+          "h2": "1. Send a reminder at the right time",
+          "paragraphs": [
+            "A reminder is still the simplest weapon against forgetting. A message the day before leaves time to get organised; a second one a few hours before catches the distracted. In Saloneo, every confirmed appointment triggers an email reminder the day before, then another about two hours before, as long as the client left an email address.",
+            "For clients without email, keep the habit of a quick message the day before. Consistency is what counts: a client who knows they will be reminded takes the appointment more seriously."
+          ]
+        },
+        {
+          "h2": "2. Make cancelling easy",
+          "paragraphs": [
+            "The easier it is to cancel, the fewer no-shows you get: a client who can free a slot in two clicks will do it, instead of simply not showing up. With Saloneo, every online booking comes with a link that lets the client move or cancel the appointment themselves."
+          ]
+        },
+        {
+          "h2": "3. Fill the slots that open up",
+          "paragraphs": [
+            "A freed slot is only lost if nobody takes it. Saloneo's waiting list lets interested clients be told when a place opens up, so it is quickly taken instead of staying empty."
+          ]
+        },
+        {
+          "h2": "4. Ask for a deposit on long services",
+          "paragraphs": [
+            "For services that block several hours, a deposit is the most effective tool: a client who has already paid part of the price comes, or lets you know. In Saloneo, you choose service by service a fixed deposit or a percentage of the price, with a free cancellation deadline. Before that deadline, the client is refunded; after it, or in case of a no-show, the deposit goes to the salon.",
+            "The client pays by CIB or Edahabia card, through SATIM. If online deposit payment is not yet active on your account, Saloneo says so in the service settings, and your settings are kept."
+          ]
+        },
+        {
+          "h2": "5. Keep track of no-shows",
+          "paragraphs": [
+            "Always mark no-shows in the calendar. You will know how many appointments are lost each month, which services are affected and which clients come back on the list often. That is what you will use to decide where to require a deposit, rather than imposing it on everyone and putting off your regulars."
+          ]
+        }
+      ]
+    },
+    "reservation-en-ligne-salon": {
+      "title": "Online booking for hair salons: take appointments 24/7",
+      "description": "A booking page open day and night, with your services and prices in dinars: how to set it up and how to make sure your clients know about it and use it.",
+      "sections": [
+        {
+          "h2": "Why your clients want to book online",
+          "paragraphs": [
+            "Many clients think of booking in the evening, once the day is over and the salon is closed. Others don't like calling, or get a busy line while you are with a client. A booking page open day and night captures those requests instead of letting them go to another salon.",
+            "For the salon, it also means fewer interruptions: every call taken during a service keeps the client in the chair waiting.",
+            "The page is also a shop window. A client hesitating between two salons sees your prices, your photos and your availability right away, without having to ask. Clear prices are reassuring, especially for a first visit, and they save you from repeating the same answers by message all day long."
+          ]
+        },
+        {
+          "h2": "What a good booking page shows",
+          "paragraphs": [
+            "Within seconds, the client should find your services, their duration and their price in dinars, then the slots that are really free. On Saloneo, the slots offered take into account your opening hours, your breaks, your closing days and the hours of each team member. With the Starter and Pro plans, you customise the page: template, colours and photos.",
+            "The result: no appointment booked at a time when nobody is there, and no overlap with an appointment entered at the salon."
+          ]
+        },
+        {
+          "h2": "Get the page online in one afternoon",
+          "paragraphs": [
+            "Start with the list of your services, with their duration and price, then your opening hours and closures, such as Eid or holidays. Add your team members and the services each one performs. Finally, choose your logo and a few photos of the salon.",
+            "Then test it from a phone, the way a client would: pick a service, a slot, confirm. You will immediately see what is missing or unclear."
+          ]
+        },
+        {
+          "h2": "Get your link known",
+          "paragraphs": [
+            "A booking page only works if people find it. Put the link in your Instagram bio, on your Facebook page, in your WhatsApp status and on your Google listing. When a client asks for an appointment by message, send the link instead of offering times one by one.",
+            "The client then receives a link to change or cancel, and the appointment appears directly in your calendar, on all your devices. On Saloneo, the booking page is included in every plan, the Free plan too."
+          ]
+        }
+      ]
+    },
+    "planning-equipe-salon": {
+      "title": "Salon staff scheduling: working hours, leave, commissions",
+      "description": "Each member's hours, absences, assigned appointments, commissions: how to organise your salon team's schedule without tension or forgotten appointments.",
+      "sections": [
+        {
+          "h2": "A clear schedule prevents a lot of tension",
+          "paragraphs": [
+            "In a salon, friction often comes from the schedule: who works on Saturday, who leaves early on Thursday, who takes the client who walked in without an appointment. When those rules live in the manager's head or on a sheet of paper on the wall, they change from day to day and everyone feels short-changed.",
+            "A written schedule, visible to all and linked to the calendar, solves the problem: everyone knows when they work, and clients can only book during hours when someone is really there."
+          ]
+        },
+        {
+          "h2": "Each member's hours and absences",
+          "paragraphs": [
+            "Start with the salon's opening hours, including breaks, then each person's hours, which can vary from one day to the next. In Saloneo, the slots offered online combine both: a stylist who starts at 11 am gets no appointment at 9 am.",
+            "Absences are entered in advance, for a whole day or a few hours, for leave, illness or a medical appointment: no appointment is offered during those times. You can also invite each team member to see their schedule and send their leave requests from their phone."
+          ]
+        },
+        {
+          "h2": "Assign every appointment to someone",
+          "paragraphs": [
+            "An appointment with nobody in charge is an appointment nobody prepares. Assign each appointment to a person who performs the service. Regular clients often have their own stylist: note it in their client record so you don't disappoint them.",
+            "When a client books online, the slots offered depend on the availability of the team members who perform the chosen service: there is nothing to check by hand.",
+            "Assignment also measures activity: the Saloneo dashboard shows, for each member, their appointments, the completed ones and the revenue from the services performed."
+          ]
+        },
+        {
+          "h2": "Commissions: a simple, written rule",
+          "paragraphs": [
+            "Most salons pay with a fixed wage, a commission on services, or a mix of both. Whatever your system, write the rule down: the percentage, what counts (services only, or product sales too), the basis (listed price or price collected after a discount) and the calculation date.",
+            "Saloneo does not calculate commissions for you, but it gives you the basis: the revenue generated by each member. Once the rule is set, the calculation takes a few minutes at the end of the month, and everyone can check it."
+          ]
+        }
+      ]
+    },
+    "salon-visible-google-annuaire": {
+      "title": "Get your salon found on Google and in a salon directory",
+      "description": "Google listing, reviews, a salon directory, consistent details: the steps that help clients in your wilaya find your salon and book their appointment online.",
+      "sections": [
+        {
+          "h2": "Where your future clients look for you",
+          "paragraphs": [
+            "When someone searches for \"hair salon Oran\" or \"nail salon near me\", they look at the Google map and the first results first, then Instagram. If your salon doesn't show up there with an address, opening hours and recent photos, they choose the salon next door without even knowing you exist.",
+            "Being visible doesn't require an advertising budget to start with. What you mostly need is complete information, identical everywhere, and an easy way to book."
+          ]
+        },
+        {
+          "h2": "Your business's Google listing",
+          "paragraphs": [
+            "Create or claim your salon's listing on Google Business Profile. Pick the right category (hair salon, beauty salon, barber shop), enter the exact address, the phone number and your hours, exceptional closures included. Add real photos: the shopfront so people recognise you, the inside and your work.",
+            "Reviews weigh heavily in local results. Simply ask satisfied clients for one when they pay, and reply to each review, criticism included. In the listing's \"website\" or \"booking\" field, put the address of your booking page.",
+            "Post on the listing from time to time: a new service, a photo of your work, your hours during the holidays. A listing that is kept alive inspires more trust than one forgotten for two years."
+          ]
+        },
+        {
+          "h2": "The Saloneo salon directory",
+          "paragraphs": [
+            "The Saloneo directory lets clients search for a salon by wilaya and by trade: hair, barber, nails, beauty care, spa and hammam, make-up and bridal. Your salon appears there as soon as one of your services can be booked online. From your account, you choose whether to be listed, and you enter your wilaya and city.",
+            "Each salon has its own page, with a title that includes its name, its trade and its city, and structured information that Google can read. This helps your page come up when someone searches for your salon by name."
+          ]
+        },
+        {
+          "h2": "The same details everywhere",
+          "paragraphs": [
+            "Your name, address and phone number must be written the same way on Google, Instagram, Facebook and your booking page. Conflicting details confuse search engines and clients alike. Also remember to update your hours everywhere before Ramadan and the holidays.",
+            "Finally, put your booking link in your messages, your posts and your bio. A client who booked easily the first time comes back the same way."
+          ]
+        }
+      ]
+    }
+  },
+  "faq": {
+    "title": "Frequently asked questions",
+    "items": [
+      {
+        "q": "Is Saloneo free?",
+        "a": "Every account starts on the Free plan, with no bank card: {{freeAppointments}} appointments a month, {{freeClients}} clients, {{freeServices}} services and the online booking page. When your salon grows, the Starter plan costs {{starter}} a month and the Pro plan {{pro}} a month; paid yearly, you pay {{discount}}% less."
+      },
+      {
+        "q": "How do I pay for the subscription?",
+        "a": "By CIB or Edahabia card, through the secure SATIM gateway, from the Subscription page of your account. No international card is needed."
+      },
+      {
+        "q": "Which languages is Saloneo available in?",
+        "a": "French, Arabic, Kabyle, English, Spanish, Portuguese and Turkish. You, your team and your clients each choose your own language, at any time."
+      },
+      {
+        "q": "Is there a mobile app?",
+        "a": "Saloneo works in the browser of any phone, tablet or computer. On a phone, you can add it to the home screen like an app and turn on notifications. The iOS and Android apps are in preparation."
+      },
+      {
+        "q": "How does the booking page work?",
+        "a": "Your salon gets a page in its name, with your services, your prices in dinars and your free slots. You share the link on Instagram, Facebook or WhatsApp, and appointments land directly in your calendar. It is included in every plan; choosing the template and colours is included from Starter up."
+      },
+      {
+        "q": "Do my clients need an account to book?",
+        "a": "No. They choose a service and a slot, leave their contact details, and receive a link to change or cancel their appointment."
+      },
+      {
+        "q": "Who can access my salon's data?",
+        "a": "You and the members of your team. Connections are encrypted (HTTPS) and data is processed in accordance with Algerian law 18-07 on the protection of personal data, as explained in our privacy policy. You can delete your account from your profile."
+      },
+      {
+        "q": "How do I get help?",
+        "a": "Write to us at {{email}}. The team that builds Saloneo answers, including to help you set up your salon: services, team and booking page."
+      }
+    ]
+  },
+  "ui": {
+    "breadcrumb": "Guides",
+    "back": "All guides",
+    "read": "Read the guide",
+    "related": "Read next",
+    "ctaTitle": "Try Saloneo in your salon",
+    "ctaBody": "Free plan, no bank card. Your booking page can be online today.",
+    "ctaButton": "Create my salon",
+    "faqMore": "Another question? Write to us:",
+    "notFoundTitle": "This guide doesn't exist",
+    "notFoundBody": "The link may be old or mistyped.",
+    "loading": "Loading…"
+  }
+}
